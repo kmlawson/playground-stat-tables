@@ -1,0 +1,123 @@
+X01 | done | japan--weights-measures-and-moneys japan--geography japan--earthquakes-volcanoes-and-mineral-springs japan--history japan--population japan--imperial-court
+X02 | done | japan--government-and-politics japan--local-government japan--civil-and-military-service japan--diplomacy-and-foreign-relations japan--army-navy-and-national-defence
+X03 | done | japan--finance
+X04 | done | japan--banking japan--insurance
+X05 | done | japan--agriculture japan--sericulture-and-raw-silk japan--forestry
+X06 | done | japan--fisheries japan--mining
+X07 | done | japan--industry
+X08 | done | japan--public-utilities japan--patents-designs-and-trade-marks japan--home-trade-and-commerce japan--foreign-trade
+X09 | done | japan--communications-post-telegraph-telephone japan--railways-and-land-transport japan--shipping-and-shipbuilding japan--public-works-and-construction
+X10 | done | japan--education japan--religion japan--justice-police-and-prisons
+X11 | done | japan--medicine-and-sanitation japan--charity-relief-and-social-work japan--labour japan--press-and-publications japan--arts-literature-and-music
+X12 | done | japan--sports japan--amusements japan--great-cities japan--korea-chosen japan--taiwan-formosa japan--karafuto-saghalien
+X13 | done | japan--south-manchuria-and-manchoukuo japan--south-sea-islands china--calendar china--general-information-area-and-population china--fauna china--climate-and-meteorology china--people-and-language china--products-and-agriculture
+X14 | done | china--mines-and-minerals china--money-currency-and-banking china--manufactures-and-industry china--commerce china--customs-revenue-and-trade-statistics
+X15 | done | china--customs-tariff china--communications china--government
+X16 | done | china--army-and-navy china--finance china--shipping china--education china--religions china--public-justice china--river-conservancy-and-harbours
+X17 | done | china--public-health china--labour china--colonies-leased-territories-and-concessions china--greater-china china--international-problems china--miscellaneous china-handbook--general-information china-handbook--government-structure china-handbook--political-parties china-handbook--public-finance china-handbook--communications china-handbook--courts-police-and-prisons
+X18 | done | china-handbook--military-affairs-and-defence china-handbook--education china-handbook--industry china-handbook--labour china-handbook--mineral-resources china-handbook--money-and-banking china-handbook--foreign-trade china-handbook--agriculture
+X19 | done | china-handbook--prices china-handbook--public-health-and-medicine china-handbook--the-press china-handbook--relief
+U01 | done | japan-1935 update: japan--industry
+U02 | done | japan-1935 update: japan--south-manchuria-and-manchoukuo japan--progress-of-science japan--religion
+U03 | done | japan-1935 update: japan--great-cities japan--customs-tariff japan--amusements
+U04 | done | japan-1935 update: japan--education japan--press-and-publications japan--arts-literature-and-music
+U05 | done | japan-1935 update: japan--medicine-and-sanitation japan--charity-relief-and-social-work japan--justice-police-and-prisons
+U06 | done | japan-1935 update: japan--communications-post-telegraph-telephone japan--railways-and-land-transport japan--shipping-and-shipbuilding
+U07 | done | japan-1935 update: japan--labour japan--public-utilities japan--sports
+U08 | done | japan-1935 update: japan--korea-chosen japan--taiwan-formosa japan--karafuto-saghalien japan--south-sea-islands
+J01 | done | korea-jijo--reference-statistical-tables
+J02 | done | korea-jijo--agriculture korea-jijo--banking korea-jijo--finance korea-jijo--forestry
+J03 | done | korea-jijo--transport-and-communications korea-jijo--trade korea-jijo--general-survey korea-jijo--education korea-jijo--public-health korea-jijo--military-affairs korea-jijo--monopolies
+J04 | done | korea-jijo--commerce korea-jijo--fisheries korea-jijo--mining korea-jijo--manufacturing-industry korea-jijo--koreans-abroad korea-jijo--map-of-korea-place-list korea-jijo--maps korea-jijo--police korea-jijo--administration
+K01 | done | korea-annual--finance
+K02 | done | korea-annual--currency-and-banking
+K03 | done | korea-annual--government-undertakings-and-monopolies korea-annual--civil-engineering
+K04 | done | korea-annual--communications-and-transport korea-annual--religion-and-charity
+K05 | done | korea-annual--commerce-and-foreign-trade korea-annual--companies-and-manufacturing
+K06 | done | korea-annual--agriculture korea-annual--mining-forestry-and-fishery
+K07 | done | korea-annual--local-administration korea-annual--justice-and-prisons
+K08 | done | korea-annual--general-survey-and-population korea-annual--police-and-peace-and-order korea-annual--sanitation korea-annual--education
+K09 | done | korea-annual--statistical-appendix
+T01 | done | japan-tokei--commerce-and-banking japan-tokei--weights-measures-and-currency japan-tokei--land-and-climate
+T02 | done | japan-tokei--justice japan-tokei--mining-and-industry japan-tokei--social-work-and-welfare
+T03 | done | japan-tokei--public-finance japan-tokei--education-shrines-and-religion
+T04 | done | japan-tokei--population japan-tokei--agriculture-forestry-and-fisheries japan-tokei--police-public-health-and-disasters
+T05 | done | japan-tokei--elections-officials-military-honours-and-pensions japan-tokei--transport-and-communications japan-tokei--foreign-trade
+T06 | done | japan-tokei--labour japan-tokei--international-tables
+N01 | done | nanyo-tokei--justice-and-prisons nanyo-tokei--administration nanyo-tokei--religion nanyo-tokei--social-work nanyo-tokei--appendix
+N02 | done | nanyo-tokei--industry nanyo-tokei--police nanyo-tokei--finance-and-prices
+N03 | done | nanyo-tokei--public-finance nanyo-tokei--transport-and-communications nanyo-tokei--public-health nanyo-tokei--land-and-climate nanyo-tokei--population nanyo-tokei--education nanyo-tokei--trade
+S01 | done | south-seas-mandate (new series 2026-10-28: mandate-report 1925/1930/1931 + gyosei-nenpo 1928/1929): general-remarks, administration-police-and-justice, finance, education
+S02 | done | south-seas-mandate: industry-land-and-labour, religion, laws-and-regulations
+S03 | done | south-seas-mandate: communications-navigation-and-trade, welfare-of-the-islanders-and-population, public-health
+NU1 | done | nanyo-tokei update (1933–36, 1938, 1939 added): population, land-and-climate, administration
+NU2 | done | nanyo-tokei update: police, public-health, justice-and-prisons
+NU3 | done | nanyo-tokei update: education, religion, social-work, appendix
+NU4 | done | nanyo-tokei update: industry, transport-and-communications
+NU5 | done | nanyo-tokei update: finance-and-prices, trade, public-finance
+KU1 | done | korea-annual update (1907, 1908-09, 1909-10, 1910-11 added): general survey, local admin, justice, police, religion, sanitation, education
+KU2 | done | korea-annual update: finance, currency-and-banking, government-undertakings, communications
+KU3 | done | korea-annual update: commerce, agriculture, companies, mining-forestry-fishery, statistical-appendix
+JL  | done | japan: 16 editions added (1906–1924-25, 1937, 1942-43) via topicmaps/japan.json; 46 listings by Sonnet through llm (xl_llm.py), 6 (agriculture, education, finance, foreign-trade, industry, justice) by agents JU1–JU6
+CL  | done | china: 10 editions added (1913–1931-2) via topicmaps/china.json; agents CU1–CU8
+KV/HV | done | korea-annual: 1930-32…1938-39 added (topicmaps/korea-annual.json; Finance and Economy also under banking/trade/undertakings), agents KV1–KV4; china-handbook: 1944 added, agents HV1–HV2
+TW  | done | taiwan-tokei: new series (1925, 1933, 1938, 1942), topicmaps/taiwan-tokei.json, agents TW1–TW3
+JM  | done | japan-manchoukuo: new series (1934, 1936, 1938, 1939, 1940), topicmaps/japan-manchoukuo.json, agents JM1–JM6
+MP  | done | manchuria-progress: new series (1929, 1931, 1936, 1939), agents MP1–MP2
+MY  | done | manchuria-yb: new series (Manchuria Year Book 1931, 1932-33; Manchoukuo Year Book 1934, 1942), agents MY1–MY3
+KN/KT | done | korea-nenkan (1926, 1940) and korea-tokei (統監府統計年報 1908, 朝鮮總督府統計年報 1939): new series, agents KN1, KT1
+FE  | done | japan-fea: new series; IA bub_gb_wYk9AQAAMAAJ split into japan-fea-1904 (p0001–p0180) and japan-fea-1905 (p0181–); agents FE1, FU1
+CY  | done | chinese-yb: new series (Chinese Year Book 1937, 1938-39, 1944-45), agents CY1-CY2
+TU1 | done | taiwan-tokei update (1897, 1898 added): land, population, education, religion, social-work, public-health, courts
+TU2 | done | taiwan-tokei update: police, prisons, agriculture, fisheries, mining, manufacturing
+TU3 | done | taiwan-tokei update: commerce-and-banking, monopolies, foreign-trade, transport, public-finance, officials
+FU  | done | japan-fea: added 1901 (No. I) and 1902 (No. II); topicmaps/japan-fea.json; agents FU2, FU3 (2026-11-01)
+SN  | done | japan-sanitary: 1877 cholera table linked to 1907-08 Tables XV/XXV (hand-made, main session, 2026-11-01)
+ME  | done | japan-education: new series (Mombushō Annual Reports 1891–1906-07, 11 editions), topicmaps/japan-education.json (27 topics), agents ME1–ME5 (2026-11-03)
+JV  | done | japan update (1927, 1928, 1929 added; topicmaps/japan.json extended), agents JV1–JV4 (2026-11-03)
+CT1 | done | china-tongji (new series): all 8 topics — 43 families, 107 tables
+- KB1 (2026-11-10): korea-boeki series (1938, 1939) — new series; families made by script, one per printed table number (identical 76-table layout in both editions); 76 families in families/korea-boeki--*.json. Done.
+- KZ1 (2026-11-10): japan-kenchiku series (建築年鑑 1938, 1940) — new series, 6 topics by chapter; 46 families, 96 tables (Sonnet, families/japan-kenchiku--*.json). Done.
+- KZ2 (2026-11-10): japan-kenchiku update (1942 added; topics mapped by chapter, VIII photo index under Completed buildings but left unlinked); 43 new tables linked (Sonnet). Done.
+SM1–SM6 | done | china-smc: new series (SMC Report 1934, 1936), 12 topics by chapter; agents SM1–SM6 (2026-11-11)
+SU1–SU6 | done | china-smc update: 1932 added (agents SU1–SU6, 2026-11-11)
+| SV1–SV6 | done | china-smc-1928 added to all 12 china-smc topics (update mode) |
+| SW1–SW6 | done | china-smc-1925 added to all 12 china-smc topics (update mode) |
+| SX1–SX6 | done | china-smc-1922 added to all 12 china-smc topics (update mode) |
+| SY1–SY6 | done | china-smc-1921 added to all 12 china-smc topics (update mode) |
+| SZ1–SZ6 | done | china-smc-1919 added to all 12 china-smc topics (update mode) |
+| SA1–SA6 | done | china-smc-1920 added to all 12 china-smc topics (update mode) |
+| SB1–SB6 | done | china-smc-1918 added to all 12 china-smc topics (update mode) |
+| SC1–SC6 | done | china-smc-1917 added to all 12 china-smc topics (update mode) |
+| SD1–SD6 | done | china-smc-1916 added to all 12 china-smc topics (update mode) |
+| SE1–SE6 | done | china-smc-1915 added to all 12 china-smc topics (update mode) |
+| SF1–SF6 | done | china-smc-1914 added to all 12 china-smc topics (update mode) |
+| SG1–SG6 | done | china-smc-1913 added to all 12 china-smc topics (update mode) |
+| SH1–SH6 | done | china-smc-1912 added to all 12 china-smc topics (update mode) |
+| SI1–SI6 | done | china-smc-1911 added to all 12 china-smc topics (update mode); SI1 also fixed 66 china-smc-1912 budget-general ids missing the "p" prefix |
+| SJ1–SJ6 | done | china-smc-1909 added to all 12 china-smc topics (update mode) |
+| SK1–SK6 | done | china-smc-1908 added to all 12 china-smc topics (update mode) |
+| SL1–SL6 | done | china-smc-1905 added to all 12 china-smc topics (update mode; incl. 1905 census tables) |
+| SN1–SN6 | done | china-smc-1904 added to all 12 china-smc topics (update mode) |
+| SO1–SO6 | done | china-smc-1893 added to china-smc topics where matched (update mode; 57 placements) |
+| SP1–SP6 | done | china-smc-1891 added to china-smc topics (update mode; 125 placements, new families paired with 1893) |
+| SQ1–SQ6 | done | china-smc-1890 added to china-smc topics (update mode; 143 placements); population spec b24 |
+| SR1–SR6 | done | china-smc-1889 added to china-smc topics (update mode; 187 placements); population spec b25 (none used) |
+| SS1–SS6 | done | china-smc-1888 added to china-smc topics (update mode) |
+| ST1–ST6 | done | china-smc-1887 added to china-smc topics (update mode; 198 placements) |
+| SU1–SU6 | done | china-smc-1886 added to china-smc topics (update mode; 191 placements); population spec b26 (none used) |
+| SV1–SV6 | done | china-smc-1885 added to china-smc topics (update mode; 194 placements; 24 new families incl. older unplaced tables); population spec b27 (6 used) |
+| SW1–SW6 | done | china-smc-1883 added to china-smc topics (update mode; 174 placements); population spec b28 (none used) |
+| SX1–SX6 | done | china-smc-1882 added to china-smc topics (update mode; 155 placements; 9 new families) |
+| SY1–SY6 | done | china-smc-1881 added to china-smc topics (update mode; 128 placements; 1 new family) |
+| SZ1–SZ6 | done | china-smc-1880 added to china-smc topics (update mode; 173 placements; 4 new families); population spec b29 (4 used) |
+- KZ3 (2026-11-11): japan-kenchiku update (1939 added between 1938 and 1940); 78 new tables linked (Sonnet). Done.
+- KZ4 (2026-11-12): japan-kenchiku update (1941 added); 64 new tables linked (Sonnet). Done.
+- SF1 (2026-11-12): japan-shokugyo-fujin series (1926 女給, 1927 タイピスト等) — new series; 7 families, 38 tables (Sonnet). Done.
+- KS1–KS3 (2026-11-13): japan-keishicho series (1935 第45回, 1942 第52回) — new series, 18 topics from chapters; 170 families, 355 tables linked (Sonnet). Done.
+- KS4–KS6 (2026-11-13): japan-keishicho update — 1925 edition added (update mode); new topics Fires, Public health (1925+1935); 202 1925 tables linked (Sonnet). Done.
+- KK1 (2026-11-17): japan-kakei series (1938–39, 1940–41) — new series, 2 topics; 35 families, 70 tables linked (Sonnet). Done.
+- KK2 (2026-11-17): japan-kakei update mode — added 1937–38; household-budgets 88 families (55 new, 90 new tables), survey-method 4 families (Sonnet). Done.
+- KK3 (2026-11-17): japan-kakei update mode — added 1936–37; household-budgets 88 new tables, survey-method 3 (Sonnet). Done.
+- KK8 (2026-11-17): japan-kakei update mode — added 1934–35; household-budgets 91 new tables, survey-method 4 (Sonnet). Done. (KK4–KK7 = 1939, 1933, 1932, 1931, same day.)
+- KK9 (2026-11-17): japan-kakei update mode — added 1935–36; household-budgets 92 new tables (2 new families), survey-method 4 (Sonnet). Done.

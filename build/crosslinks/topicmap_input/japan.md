@@ -1,0 +1,193 @@
+# Series japan: The Japan Year Book
+Existing editions: japan-1905, japan-1906, japan-1907, japan-1908-09, japan-1910, japan-1911, japan-1912, japan-1913, japan-1914, japan-1915, japan-1916, japan-1917, japan-1918, japan-1919-20, japan-1920-21, japan-1923, japan-1924-25, japan-1930, japan-1935, japan-1937, japan-1939-40, japan-1942-43, japan-1946-48
+New editions: japan-1927, japan-1928, japan-1929
+
+## Existing topics (chapters each existing edition maps to it)
+- Weights, Measures and Moneys: japan-1905: Weights, Measures and Moneys | japan-1910: Weights, Measures and Moneys | japan-1920-21: Weights, Measures and Moneys | japan-1930: Weights, Measures and Moneys
+- Geography: japan-1905: Geography | japan-1910: Geography | japan-1920-21: Geography | japan-1930: Geography
+- Earthquakes, Volcanoes and Mineral Springs: japan-1910: Earthquakes, Volcanoes and Mineral Springs | japan-1920-21: Earthquakes, Volcanoes and Mineral Springs | japan-1930: Geology, Volcanoes and Mineral Springs, Earthquakes in Japan | japan-1906: Earthquakes and Seismic Disasters
+- History: japan-1920-21: Outline of Japanese History | japan-1939-40: Outline of History | japan-1946-48: Outline of the Cultural History | japan-1914: Outline of Japanese History
+- Population: japan-1905: Population | japan-1910: Population | japan-1920-21: Population | japan-1930: Population and Emigration
+- Imperial Court: japan-1905: Imperial Court | japan-1910: Imperial Court | japan-1920-21: Imperial Court | japan-1930: Imperial Court
+- Government and Politics: japan-1905: Politics | japan-1910: Politics | japan-1920-21: Politics | japan-1930: Politics and Local Government
+- Local Government: japan-1905: Local Administration | japan-1910: Local Administration | japan-1920-21: Local Government | japan-1930: Politics and Local Government
+- Civil and Military Service: japan-1920-21: Civil and Military Service | japan-1930: Civil and Military Service | japan-1911: Directory Civil and Military Service | japan-1912: Directory Civil and Military Service
+- Diplomacy and Foreign Relations: japan-1905: Diplomacy and Dip'tic and Consular Services | japan-1910: Diplomacy and Diplomatic Service | japan-1920-21: Diplomacy | japan-1930: Diplomacy
+- Army, Navy and National Defence: japan-1905: Army and the Navy | japan-1910: Army and the Navy | japan-1920-21: The Army, Navy and Aviation | japan-1930: National Defence
+- Finance: japan-1905: Finances, War Finance | japan-1910: Finances | japan-1920-21: Finance | japan-1930: Finance
+- Banking: japan-1905: Banks and Banking Business | japan-1910: Banks and Banking Business | japan-1920-21: Banks and Banking Business | japan-1930: Banks and Banking Business
+- Insurance: japan-1920-21: Insurance | japan-1930: Insurance | japan-1935: Insurance | japan-1939-40: Insurance
+- Agriculture: japan-1905: Agriculture | japan-1910: Agriculture | japan-1920-21: Agriculture | japan-1930: Agriculture
+- Sericulture and Raw Silk: japan-1930: Sericulture | japan-1935: Sericulture and Raw Silk | japan-1939-40: Sericulture and Raw Silk | japan-1946-48: Sericulture and Raw Silk
+- Forestry: japan-1905: Forestry and Fishery | japan-1910: Forestry | japan-1920-21: Forestry | japan-1930: Forestry
+- Fisheries: japan-1905: Forestry and Fishery | japan-1910: Fishery | japan-1920-21: Fishery | japan-1930: Fishery
+- Mining: japan-1905: Mines and Mining | japan-1910: Mines and Mining | japan-1920-21: Mines and Mining | japan-1930: Mines and Mining
+- Industry: japan-1905: Manufacturing Industry | japan-1910: Industry | japan-1920-21: Industry | japan-1930: Industry
+- Public Utilities: japan-1935: Utilities | japan-1939-40: Utilities | japan-1946-48: Public Utilities | japan-1937: XX. Utilities
+- Patents, Designs and Trade-Marks: japan-1905: Patents, Designs and Trade Marks | japan-1910: Patents, Trade-marks and Designs | japan-1920-21: Patents, Designs, Trade-Marks and Utility Models | japan-1906: Patents, Designs and Trade-marks
+- Home Trade and Commerce: japan-1905: Mercantile Establishments | japan-1910: Home Trade, Economic Corporations | japan-1920-21: Trade | japan-1930: Trade
+- Foreign Trade: japan-1905: Foreign Trade | japan-1910: Foreign Trade | japan-1920-21: Foreign Trade | japan-1930: Foreign Trade
+- Communications (Post, Telegraph, Telephone): japan-1905: Communications, Communications (Post, Telegraph and Telephone) | japan-1910: Communications | japan-1920-21: Communications | japan-1930: Post, Telegraph & Telephone
+- Railways and Land Transport: japan-1905: Railways | japan-1910: Railways | japan-1920-21: Railways | japan-1930: Railways
+- Shipping and Shipbuilding: japan-1905: Mercantile Marine | japan-1910: Mercantile Marine | japan-1920-21: Mercantile Marine & Shipbuilding Industry | japan-1930: Shipping and Shipbuilding
+- Public Works and Construction: japan-1910: Construction & Public Works | japan-1920-21: Public Works | japan-1930: Construction | japan-1911: Public Works
+- Education: japan-1905: Education | japan-1910: Education | japan-1920-21: Education | japan-1930: Education
+- Religion: japan-1905: Religions | japan-1910: Religions and Religious Works | japan-1920-21: Religions and Religious Work | japan-1930: Religion and Religious Works
+- Justice, Police and Prisons: japan-1905: Justice, Police and Sanitation | japan-1910: Justice, Prisons, Police and Sanitation | japan-1920-21: Justice, Prisons, Police and Sanitation | japan-1930: Justice, Police and Prisons
+- Medicine and Sanitation: japan-1905: Justice, Police and Sanitation | japan-1910: Justice, Prisons, Police and Sanitation | japan-1920-21: Justice, Prisons, Police and Sanitation | japan-1930: Medicine and Sanitation
+- Charity, Relief and Social Work: japan-1910: Charity and Relief | japan-1920-21: Charity and Relief | japan-1930: Social Problems and Facts | japan-1935: Social Problems and Social Works
+- Labour: japan-1910: Social Politics & Labour Problems | japan-1920-21: Social Politics and Labor Problems | japan-1930: Labor | japan-1935: Labour and Labour Movements
+- Press and Publications: japan-1905: The Press | japan-1910: The Press | japan-1920-21: Press and Publication | japan-1930: Press and Publication
+- Arts, Literature and Music: japan-1910: Arts and Crafts of Modern Japan | japan-1920-21: Arts and Crafts | japan-1930: Arts and Crafts | japan-1935: Literature, Arts and Music
+- Sports: japan-1920-21: Sports and Amusements, Sports and Amusement | japan-1930: Sports | japan-1935: Sports | japan-1939-40: Sports
+- Amusements: japan-1920-21: Sports and Amusements, Sports and Amusement | japan-1930: Amusements | japan-1935: Amusements and Calendar of Annual Events | japan-1939-40: Amusements and Calendar of Annual Events
+- Great Cities: japan-1930: Six Premier Cities | japan-1935: Tokyo, Five Big Cities | japan-1939-40: Tokyo, Five Big Cities | japan-1923: Six Premier Cities
+- Korea (Chosen): japan-1905: Korea | japan-1910: Korea | japan-1920-21: Chosen (Korea) | japan-1930: Chosen (Korea)
+- Taiwan (Formosa): japan-1905: Formosa | japan-1910: Formosa | japan-1920-21: Taiwan (Formosa) | japan-1930: Taiwan (Formosa)
+- Karafuto (Saghalien): japan-1910: Karafuto | japan-1920-21: Karafuto (Saghalien) | japan-1930: Karafuto (Saghalien, Southern Half Below 50°) | japan-1935: Karafuto (Saghalien)
+- South Manchuria and Manchoukuo: japan-1910: South Manchuria | japan-1920-21: South Manchuria, the South Sea Islands and Tsingtao | japan-1930: South Manchuria & South Sea Islands, South Manchuria and the South Sea Islands | japan-1935: Manchoukuo
+- South Sea Islands: japan-1920-21: South Manchuria, the South Sea Islands and Tsingtao | japan-1930: South Manchuria & South Sea Islands, South Manchuria and the South Sea Islands | japan-1935: South Sea Islands under Japan's Mandate | japan-1939-40: South Sea Islands under Japan's Mandate
+- Progress of Science: japan-1935: Progress of Science | japan-1939-40: Progress of Science | japan-1937: XXXIII. Progress of Science | japan-1942-43: XXXII. Progress of Science
+- Customs Tariff: japan-1905: Appendix: Import Tariff List | japan-1935: Appendix: Customs Tariff | japan-1937: Appendix
+- Wars and Expeditions: japan-1917: Japan and the European War | japan-1918: Japan and the European War | japan-1919-20: Siberian Expedition
+- Women's Problems: japan-1919-20: Women Problem | japan-1924-25: Women Problem
+- Textile Industry: japan-1937: XVIII. The Textile Industry | japan-1942-43: XVIII. Textile Industry
+- Machinery and Engineering: japan-1937: XIX. Machinery and Engineering | japan-1942-43: XIX. Machinery and Engineering
+- Chemical and Food Industries: japan-1937: XXI. Foodstuffs | japan-1942-43: XXI. Chemical Industry
+- Miscellaneous Industries: japan-1937: XXII. Miscellaneous Industries, XXIII. Miscellaneous Industries (Continued) | japan-1942-43: XXII. Miscellaneous Industries
+
+## japan-1927: chapters (table count; sample titles)
+- 'Front Matter' (1): Statistical Review of the Reign
+- 'Weights, Measures and Moneys' (5): Distance And Length; Land Measures; Quantity, Capacity And Cubic Measures; Weights
+- 'Addendum' (13): General Budget; Ordinary Revenue; Extraordinary Revenue; Ordinary Expenditure
+- 'Geography' (23): [Area And Coast Line Of Japan's Territories]; Japan Proper; Formosa; [Mountains And Heights]
+- 'Earthquakes, Volcanoes and Mineral Springs' (10): [Seismographical Record]; Number of After-Shocks; [Record of the January 15, 1924 After-Shock]; [Record At The Kobe Marine Observatory]
+- 'Population' (20): Density per Square Kilometre of Cultivated Area.; Returns of “Legal” Population; Population by Ages and Sexes*; Married and Unmarried*
+- 'Imperial Court' (2): Holders of Decorations; [Number of Peers]
+- 'Politics and Local Government' (27): [Original And Revised Election Laws]; Cabinet Changes Since 1885.; [Cabinet Ministers]; [Composition of the House of Peers]
+- 'Civil and Military Service' (22): “Shin-nin” Rank; “Choku-nin” Rank; [Salaries Of Sonin And Hannin Officials]; Diplomatic and Consular Service
+- 'Diplomacy' (21): Foreign Embassies in Tokyo; [Diplomatic Representatives]; [Foreign Embassies in Tokyo]; Foreign Legations in Tokyo
+- 'Army, Navy and Aviation' (46): Stature; Weight; No. of Officers on Active List; Statistics for 1926 (July)
+- 'Religion and Religious Works' (3): Shrines and Priests; Buddhist Temples and Priests; Statistics of Some Leading Churches in Japan for 1
+- 'Education' (58): General Statistics of Educational Institutions in ; [Schools, Instructors, Enrolments and Graduates]; General Statistics of Elementary Schools; Number of Children of School Age under Obligation 
+- 'Labor' (15): [Number And Membership Of Labor Unions]; [Representative Labor Organizations In May 1925]; Number Of Laborers; Factories and Their Workers
+- 'Social Problems and Facts' (10): [Membership Of Consumers' Co-operative Societies B; [Membership And Receipts Of Mutual Aid Association; Allowances; [Women Bread Winners by Occupation]
+- 'Justice, Prisons and Police' (38): [Costs of First Instance]; Composition of Courts at End of 1924; Number of Civil Cases in 1924; Civil Cases Disposed of
+- 'Medicine and Sanitation' (6): [Dentists, Pharmacists, Midwives, Nurses And Acupu; Hospitals; Charity Hospitals; [Inmates At Leper Hospitals]
+- 'Press and Publication' (3): Periodicals Published in Tokyo; [Statistics On Books]; Western Books In Customs Returns
+- 'Arts and Crafts' (2): [Works Submitted And Exhibits Selected]; Painters Of Note In The Meiji Era
+- 'Sports' (15): [Foremost Professional Wrestlers Of Tokyo]; Country Bred; Foreign Bred; [All Japan Swimming Championship Meet Results]
+- 'Amusements' (3): Expenditure Borne by the State; [Expenditures Borne by Local Authorities]; [Expenditure for Roads and Bridges]
+- 'Construction' (7): [Flood Damage and Cost of Repairs]; [Cost of River Works and Sources of Funds]; [River Works Disbursements]; Harbor Works
+- 'Post, Telegraph & Telephone' (28): [Length of Telegraph and Telephone Lines]; Lower Press Rates to U.S.A.; Radio Telegrams; Radio Broadcasting
+- 'Railways' (27): Railway Mileage Open To Traffic; [Railway Capital And Profits]; [Railway Staff]; Mileage
+- 'Shipping and Shipbuilding' (26): [Old And New Tariff Rates]; Number and Tonnage of Registered Vessels; Ships Classified; [Ships By Speed]
+- 'Patents, Designs, Trade-marks and Utility Models' (4): [Fees For An Extended Patent]; Registration of Patent Right; Registration of Designs; Registration of Trade-marks
+- 'Insurance' (18): [Life Insurance Financial Standing]; [Insurance Contracts At The End Of December, 1925]; [Financial Standing Of Property Insurance Companie; [State Life Insurance Policies And Sums Insured]
+- 'Banks and Banking Business' (25): [Number of Banking Organs]; Bank’s Selling T. T. Rate; [Recent Development Of Banking Business]; Loans Classified
+- 'Finance' (60): State Revenue And Expenditure; Average per Capita of Population; [General Budget Revenue and Expenditure]; Revenue
+- 'Agriculture' (50): [Total Area Of Taxable Land]; [Taxable Land Percentages And Per Capita Rates]; [Area Of Arable Land In Japan Proper]; [Number Of Families Engaged In Farming]
+- 'Forestry' (9): [Area of Forests in Japan Proper and Colonies]; [Area of Principal Protection Forests]; Yield of Forests for the Year Ended March; [Timber And Fagots]
+- 'Fishery' (13): Position of Aquatic Products as Classified in Rece; Permanent Fishermen and Occasional Fishermen; Fishing Craft; Principal Catches
+- 'Mines and Mining' (23): Distribution Of Strata; Mineral Production; [Mineral Production]; Mineral Output in Recent Years
+- 'Industry' (93): [Factories And Operatives]; [Factories And Workers By Industry]; Development Of Motive Powers; [Cotton Yarn Output by Counts]
+- 'Trade' (34): New Investment Capacity, Estimated at ¥200 Million; Business Promotion in 1926; [New Promotion And Extension Of Companies]; Companies Classified by Organization
+- 'Foreign Trade' (39): [Exports And Imports]; [Excess Of Imports, 1919–1926]; Customs Tariff (Extract); Import Duties in Chosen
+- 'Six Premier Cities' (22): [Area And Population Of The Six Premier Cities]; [Area And Population Of World Cities]; [Comparative Growth Of Population In The Six Premi; Tax Burdens
+- 'Chosen (Korea)' (33): Temperature; Weather Condition in the Year; Population; Natives
+- 'Taiwan (Formosa)' (30): Temperature (1924); Rainfall (1924); [Rainfall Statistics]; Number of Days of Rainfall
+- 'Karafuto (Saghalien)' (4): Finance; Expenditure; [Value of Marine Products]; [Railway Traffic Results]
+- 'South Manchuria & the South Sea Islands' (14): Population; [Inhabitants In The Railway Zone At The End Of 192; Principal Cities At The End Of 1924; Revenue And Expenditure For 1924-25 And 1925-26
+- 'The Progress of Reconstruction' (15): [Reconstruction Budget]; Arrangement of Exchange Lots; Area of Exchange Lots; Removal of Buildings
+- 'The Population Problem in Japan' (5): [Population Statistics]; [Population Statistics Per Thousand]; [Stillbirths and Births]; Infant Mortality per 1000 Births
+- 'Food Supply in Japan' (11): [Area Under Rice]; [Output of Rice]; [Consumption of Rice in Japan Proper]; Import Returns of Colonial & Foreign Rice to Japan
+- 'Fuel Problem in Japan' (3): Table Showing the Demand and Supply of Coal; Table Showing Demand and Supply of Crude Petroleum; Table Showing the Demand and Supply of Different F
+- 'The Tenantry Disputes' (9): Number of Cases; Parties and Area Involved; Disputes Originating with Tenants for 1925-26; Disputes Originating with Landlords
+- 'The Housing Problem' (5): [Low Interest Funds Advanced and Houses Built]; Relative % Between Size of Houses by Mat and Numbe; [Houses Destroyed By The Great Earthquake]; [Dojun-kai Housing Provisions]
+- 'Appendix E.—Bibliography' (1): Official Guide Book to Eastern Asia
+
+## japan-1928: chapters (table count; sample titles)
+- 'Front Matter' (1): Weights, Measures and Moneys
+- 'Addendum' (4): Result of Polling; Banking Returns; Postal Savings (in 1,000); Customs Returns for 1927
+- 'Geography' (17): [Area of the Empire]; [Principal Mountain Peaks]; [Principal Rivers]; [Circumference of the Principal Lakes]
+- 'Earthquakes, Volcanoes and Mineral Springs' (8): [Seismographic Record at the Central Meteorologica; Number of After-Shocks (Sept. 1st, 1923—Sept. 1st,; [Seismographic Data of the Two Strong Passing Vibr; [Records of the Tajima and Tango Earthquakes]
+- 'Population' (21): Density per Square Kilometre of Cultivated Area; Returns of "Legal" Population; Population by Ages and Sexes (Oct. 1, 1925); [Married and Unmarried Population, Japan Proper]
+- 'Imperial Court' (4): [Acquisition of Japanese Nationality, 1919–1924]; [Foreign Residents in Japan by Nationality, 1923 a; Holders of Decorations (Dec. 31, 1925); [Number of Peers, 1927]
+- 'Politics and Local Government' (21): [Important Features of the Original and Revised El; [Voters and Electoral Districts under the Election; [Numerical Strength of Parties in the House]; Cabinet Changes Since 1885
+- 'Civil and Military Service' (19): "Shin-nin" Rank; "Choku-nin" Rank; New Scale for So-nin and Han-nin Ranks; Diplomatic and Consular Service
+- 'Army, Navy and Aviation' (41): Stature; Weight; No. of Officers on Active List; [Military Education Totals, Continued]
+- 'Religion and Religious Works' (2): Buddhist Temples and Priests; Statistics of Some Leading Churches in Japan for 1
+- 'Education' (41): General Statistics of Educational Institutions in ; General Statistics of Elementary Schools (Mar. 192; Number of Children of School Age under Obligation ; [Blind and Mute Children of School-Age]
+- 'Labor' (18): [Number of Labor Unions and Membership, 1924–26]; [Representative Labor Organizations, December 1926; [Number of Laborers by Industry]; [Factories with Over Five Workmen and Their Labore
+- 'Social Problems and Facts' (9): [Membership of Co-operative Societies by Kind of O; [Mutual Aid Associations of Workmen, 1925]; [Women Breadwinners by Occupation, Japan Proper, 1; [Comparative Figures for Women Workers in Tokyo an
+- 'Justice, Prisons and Police' (31): [Cases Appealed, 1921–25]; [Cases Complained Of and Cases Demanding Revision,; Nature of Civil Cases Settled at 1st Instance; Cases of Bankruptcy and Rehabilitation
+- 'Medicine and Sanitation' (7): [Dentists, Pharmaceutists, Midwives, Nurses and Ac; [Public Hospitals, 1925]; Charity Hospitals; [Inmates of Leper Hospitals, December 1924]
+- 'Press and Publication' (3): Dailies and Periodicals Existing at Year End; Publication Statistics; Western Books in Customs Returns
+- 'Arts and Crafts' (1): [Works Submitted and Exhibits Selected, 1927 Exhib
+- 'Sports' (21): [Foremost Champion Wrestlers of the Association]; Country Bred; Foreign Bred; All Japan Swimming Championship Meet, 1927
+- 'Construction' (9): Expenditure Borne by the State; Expenditure Borne by Prefectures, etc.; [Expenditure on Construction, Reconstruction and R; [Floods: Amount of Damage and Cost of Repairs, 191
+- 'Post, Telegraph & Telephone' (26): [Length of Telegraph and Telephone Lines and Cable; [Press Rates, Japan to United States, November 1, ; [Radio Telegram Fees to Steamers at Sea]; [Broadcasting Stations in Operation]
+- 'Railways' (28): [Capital Invested and Profit Percentage, State and; [Officers and Employees of the Government Railways; [Mileage of Lines Worked and Length of Tracks, 31 ; Main Lines and Mileage under Traffic, End of Mar.,
+- 'Shipping and Shipbuilding' (25): Steamships and Sailing Vessels, 1915 to 1927; Ships Classified by Age, at End of 1925; Ships Classified by Speed, at End of 1925; Leading Shipowners
+- 'Patents, Designs, Trade-marks and Utility Models' (3): Registration of Patent Right; Registration of Designs; Registration of Trade-marks
+- 'Insurance' (21): [Financial Standing of Fourteen Life Insurance Com; [Insurance Contracts Entered Into, End of March 19; [Financial Standing of Property Insurance Companie; [State Life Insurance Policies and Sums Insured, 1
+- 'Banks and Banking Business' (21): [Number of Banking Organs]; [Rate of Increase of Deposits and Loans, First Ter; Bank's Selling T. T. Rate on New York; [Banks in Japan Proper, 1924–1926, including Bank 
+- 'Finance' (63): State Revenue and Expenditure; Average per Capita of Population; Budget for the Year 1927-28, Summary; Revenue (in ¥1,000)
+- 'Agriculture' (47): Areas of Utilized Land; Analysis of Arable Land; Area under Different Kinds of Crops (continued); Growth and Decay of Area under Crops
+- 'Forestry' (8): [Area of Forests by Ownership]; Area of Principal Protection Forests in Japan Prop; Yield of Forests for the Year 1925-26; [Receipts, Expenses and Balance of State Forests, 
+- 'Fishery' (12): Position of Aquatic Products as Classified in Rece; Permanent Fishermen and Occasional Fishermen; Fishing Craft; Principal Catches
+- 'Mines and Mining' (22): Distribution of Strata; [Gold, Silver, Copper and Lead Output, 1922–1926]; [Iron, Iron Pyrite, Antimony and Manganese Output,; [Coal, Sulphur and Petroleum Output, 1922–1926]
+- 'Industry' (92): [Factories Employing Over 5 Operatives, 1922–1925]; [Factories by Nature of Industry, 1925]; Development of Motive Powers; [Quality of Cotton Yarn Output, 1921–1923]
+- 'Trade' (34): [Annual Investment Funds, 1921 to 1925]; New Promotion and Expansion by Kind of Business, 1; Companies Classified by Organization; [Number and Authorized Capital of Economic Corpora
+- 'Foreign Trade' (135): [Excess of Imports, 1920–1927]; Customs Tariff (Extract); Import Duties in Chosen; Tarif Conventionnel Entre le Japon et la France
+- 'Six Premier Cities' (25): [Area, Population and Density of the Six Premier C; [Area, Population and Density of Tokyo, Osaka, Lon; [Households and Population of the Six Premier Citi; [Tax Burdens of the Six Premier Cities, Fiscal Yea
+- 'Chosen (Korea)' (31): Temperature (Average Record); Weather Condition in the Year; Population at the First Decennial Census, Oct. 1, ; Natives: Households and Population at Dec. 31
+- 'Taiwan (Formosa)' (28): Temperature (1925); Rainfall (1925); Number of Days of Rainfall; Population
+- 'Karafuto (Saghalien)' (3): [Revenue of the Administration]; [Value of Marine Products]; [Railway Traffic Results]
+- 'South Manchuria & the South Sea Islands' (14): Population; [Inhabitants of the Railway Zone]; Principal Cities at the End of 1924; Revenue and Expenditure for 1924-25 and 1925-26
+- 'The Progress of Reconstruction' (17): [Reconstruction Budget Revised in 1927]; Progress of Land Readjustment; Removal of Buildings; Main Thoroughfares (as State Undertaking)
+- 'Food Supply in Japan' (13): Density per Gross Area and Cultivated Area; Utilization of Arable Land; [Average Consumption of Principal Food-stuffs per ; [Population, Rate and Consumption of Rice and Mugi
+- 'The Growth of Population' (4): Birthrate per 1,000 People; Deathrate per 1,000 People; [Yearly Increase of Population per 1,000 Inhabitan; [Estimated Population of Japan]
+- 'Emigration' (2): [Japanese Emigrants, Decennial Returns, 1885–1925]; [Principal Destinations of Emigrants, 1925]
+- 'The Tenantry Disputes' (7): Number of Cases, Parties and Area Involved; Number of Cases of Chief Items of Disputes; Disputes Originating with Landlords; Number and Nature of Chief Items
+- 'Appendix E.—Bibliography' (1): [Official Guide Book to Eastern Asia: Volume Price
+
+## japan-1929: chapters (table count; sample titles)
+- 'Weights, Measures and Moneys' (5): Distance and Length; Land Measures; Quantity, Capacity and Cubic Measures; Weights
+- 'Geography' (16): [Area, Percentage of Area and Coast Line of Japane; [Principal Peaks Above 2,640 Metres]; [Principal Rivers]; [Circumference of the Principal Lakes]
+- 'Earthquakes, Volcanoes and Mineral Springs' (9): [Seismographical Record of the Main Shock at the C; Number of After-Shocks; [Intensity Data for Two Strong Passing Vibrations]; Record of the Tajima and Tango Earthquakes
+- 'Population' (25): Density per Square Kilometre of Cultivated Area; Returns of 'Legal' Population; Population by Ages and Sexes*; [Married and Unmarried Population, Japan Proper]
+- 'Imperial Court' (2): Number of Decorations and Holders Thereof; [Number of Peers]
+- 'Politics and Local Government' (24): [Important Features of the Original and Revised El; [Composition of the Tanaka Ministry]; Cabinet Changes Since 1885; Cabinet Changes Since 1885
+- 'Civil and Military Service' (17): “Shin-nin” Rank; “Choku-nin” Rank; Sonin and Hanin Ranks; Diplomatic and Consular Service
+- 'Army, Navy and Aviation' (40): [Results of Physical Examination for Conscription,; Stature; Weight; No. of Officers on Active List
+- 'Religion and Religious Works' (3): Shrines and Priests; Buddhist Temples and Priests; Statistics of Some Leading Churches in Japan for 1
+- 'Education' (51): General Statistics of Educational Institutions in ; General Statistics of Elementary Schools (Mar. 192; Number of Children of School Age under Obligation ; [Blind and Deaf-Mute Children of School Age, March
+- 'Labor' (27): Number and Membership of Labor Unions; Number of Laborers by Industry; Factories with Over 5 Workmen and Their Operatives; Index Numbers of Factories and Laborers, and Perce
+- 'Social Problems and Facts' (8): [Co-operative Societies by Kind of Membership, 192; [Mutual Aid Associations of Workmen: Summary Figur; Number of Insured; [Estimated Premium Receipts and Benefits Payable, 
+- 'Justice, Prisons and Police' (34): [Costs of First Instance in Civil Procedure]; Composition of Courts at End of 1926; Number of Civil Cases in 1925; Civil Cases Disposed Of
+- 'Medicine and Sanitation' (7): [Dentists, Pharmaceutists, Midwives, Nurses and Ac; [Public Hospitals, 1926]; [Charity Hospitals at End of 1926]; [Inmates of Leper Hospitals, December 1926]
+- 'Press and Publication' (4): Press Statistics; [Books Published, 1923-1927]; [Original Works Published by Subject, 1927]; [Foreign Books Imported, by Country of Origin]
+- 'Arts and Crafts' (1): [Works Submitted and Exhibits Selected, 1927 Exhib
+- 'Sports' (17): [Foremost Champion Wrestlers of the Tokyo and Osak; [Fastest Horse Racing Records in Recent Years]; All Japan Swimming Championship Meet, Third Meet (; Speed Swimming Official Records
+- 'Construction' (9): Expenditure Borne by the State; Expenditure Borne by Prefectures, etc.; Expenditure on Construction, Reconstruction and Re; [River Damage Caused by Floods, 1919-1924]
+- 'Post, Telegraph & Telephone' (27): [Length of Telegraph and Telephone Lines and Cable; [Reduced Press Rates to the United States, from 1 ; [Radio Telegram Fees to Steamers at Sea]; [Broadcasting Stations in Operation]
+- 'Railways' (37): [Rate of Profit from Railway Working, 1922-23 to 1; Railway Mileage Open to Traffic; [Capital and Profit Rate of State and Private Rail; [Staff of the Government Railways on 31 March 1927
+- 'Shipping and Shipbuilding' (27): [Steamships and Sailing Vessels Registered in Japa; Ships Classified: By Age, at End of 1927 (Japan Pr; Ships Classified: By Speed (200 Tons & Over, at En; Ships Classified: By Kinds (1,000 Tons & Over, at 
+- 'Patents, Designs, Trade-marks and Utility Models' (3): Registration of Patent Right; Registration of Designs; Registration of Trade-Marks
+- 'Insurance' (20): Principal Causes of Deaths; [Insurance Contracts Entered into, End of March 19; State Industrial (Post Office) Life Insurance: Pol; Deferred Life Annuity Premiums Payable in a Single
+- 'Banks and Banking Business' (26): [Number of Banking Organs, 1917–1927]; [Rate of Increase of Deposits and Loans, First Ter; Bank's Selling T. T. Rate on New York; [Banks in Japan, 1925 and 1926 (Amount in ¥1,000)]
+- 'Finance' (63): State Revenue and Expenditure; Average per Capita of Population; Budget for the Year 1928-29; Revenue (in ¥1,000)
+- 'Agriculture' (54): Areas of Utilized Land; Analysis of Arable Land; Area under Different Kinds of Crops; Growth and Decay of Area under Crops
+- 'Forestry' (9): [Area of Forests by Ownership: Japan Proper, Formo; [Area of Principal Protection Forests in Japan Pro; [Financial Results of the State Forestry Administr; Yield of Forests for the Year 1926 (in ¥1,000)
+- 'Fishery' (16): Position of Aquatic Products as Classified in Rece; Fishing Population: Fishing; Fishing Population: Aquiculture; Fishing Population: Manufacturing
+- 'Mines and Mining' (25): Distribution of Strata (Relative Percentage); [Output of Gold, Silver, Copper and Lead]; [Output of Iron, Iron Pyrite, Antimony and Mangane; [Output of Coal, Sulphur and Petroleum]
+- 'Industry' (92): [Factories and Operatives, 1923-1926]; [Factories and Workers by Nature of Industry, 1926; [Horse Power by Kind of Engine, 1926]; Disposal of Cotton Yarns
+- 'Trade' (39): Yield of Gov. Bonds, Debentures and Similar Securi; [Loans and Debenture Issues by Type]; Average Quotation, Rate of Dividend and Yield of F; [Yearly Investment in Economic Enterprises]
+- 'Foreign Trade' (45): [Exports, Imports and Excess of Imports, 1919-1928; Group I. Plants and Animals (Living); Group III. Beverages, Comestibles & Tobacco; Group IV. Skins, Hairs, Bones, Horns, Teeth, Tusks
+- 'Six Premier Cities' (25): [Area, Population and Density of Six Cities, 1925 ; [Area, Population and Density of Tokyo, Osaka, Lon; [Comparative Growth of Population in the Six Premi; Tax Burdens
+- 'Chosen (Korea)' (32): Temperature; Weather Condition in the Year; [Population at the First Decennial Census, 1 Octob; Natives
+- 'Taiwan (Formosa)' (30): Temperature (1926); Rainfall (1926); Number of Days of Rainfall; Population
+- 'Karafuto (Saghalien)' (3): [Revenue of the Administration, Karafuto]; [Value of Marine Products]; [Railway Traffic Results]
+- 'South Manchuria & the South Sea Islands' (14): [Population of Kwantung Province, 1926]; [Population of the Railway Zone, End of August 192; Principal Cities at the End of August, 1927; Revenue and Expenditure for 1926–27 and 1927–28
+- 'The Progress of Reconstruction' (16): [Reconstruction Budget Revised in 1927]; Area of Exchange Lots; Removal of Buildings; Main Thoroughfares (as State undertaking)
