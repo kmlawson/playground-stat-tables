@@ -137,3 +137,8 @@ SU1–SU6 | done | china-smc update: 1932 added (agents SU1–SU6, 2026-11-11)
 
 ## 2026-11-25 — korea-tokei update: + korea-tokanfu-1928 (TI1–TI6, Sonnet, update mode)
 TI1 public-finance/monopolies/officials 67 new; TI2 justice/prisons/police 101; TI3 population/land/health 60 (+4 families); TI4 education/social/banking 98; TI5 agri/forestry/fisheries/mining 73 (+10 families); TI6 prices/trade/railways/comms/public works 60.
+
+## taiwan-kyoiku (2026-11-29) — new series: 臺灣の教育 1933, 1936, 臺灣の學校教育 1941
+- Topic map and families by Sonnet 5.5 through the llm CLI (user: this series via llm/agy), not sub-agents:
+  topicmaps/taiwan-kyoiku.json (24 topics), llm_jobs/tk_topicmap.json, llm_jobs/tk_families.json (6 calls, 4 listings
+  each) → families/taiwan-kyoiku--*.json: 63 families, 169 tables. Status: done.
