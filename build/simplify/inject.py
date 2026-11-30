@@ -24,9 +24,33 @@ def write_js(root=ROOT):
             dns[:] = []
             continue
         files += [os.path.join(dp, f) for f in fns if f.endswith(".html")]
+    # characters per file, cached by size and mtime (build/cache/simp_chars.pkl): only new or changed files are read
+    import pickle
+    cf = os.path.join(root, "build", "cache", "simp_chars.pkl")
+    try:
+        old = pickle.load(open(cf, "rb"))
+    except Exception:
+        old = {}
+    new = {}
     for f in files:
-        with open(f, encoding="utf-8", errors="ignore") as fh:
-            used.update(HAN.findall(fh.read()))
+        try:
+            st = os.stat(f)
+        except OSError:
+            continue
+        sig = (st.st_size, st.st_mtime_ns)
+        hit = old.get(f)
+        if hit and hit[0] == sig:
+            chars = hit[1]
+        else:
+            with open(f, encoding="utf-8", errors="ignore") as fh:
+                chars = "".join(set(HAN.findall(fh.read())))
+        new[f] = (sig, chars)
+        used.update(chars)
+    try:
+        os.makedirs(os.path.dirname(cf), exist_ok=True)
+        pickle.dump(new, open(cf, "wb"), protocol=pickle.HIGHEST_PROTOCOL)
+    except OSError:
+        pass
     here = os.path.dirname(os.path.abspath(__file__))
     tables = json.load(open(os.path.join(here, "tables.json"), encoding="utf-8"))
     parts, counts = [], {}

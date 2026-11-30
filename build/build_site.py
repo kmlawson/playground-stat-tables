@@ -21,6 +21,86 @@ def version_line():
     v = json.load(open(f))
     t = datetime.datetime.strptime(v["updated"], "%Y-%m-%dT%H:%M%z")
     return f'Version {v["major"]} update {v["update"]} · last updated {t.strftime("%d %B %Y, %H:%M")}'
+# ---- Incremental builds (2026-11-30) ------------------------------------------------------------------------------
+# `build_site.py --changed` rebuilds only the books whose inputs changed; everything shared (home, search, tags, topics,
+# finders, Places) is still rebuilt from the per-book data. A book's DATA key covers its transcription files (names,
+# sizes, mtimes), translations, leaf map, its BOOKS entry and the build code (build_site.py without the BOOKS list,
+# the other build/*.py and *.js, maplinks.json, places/); its PAGE key adds what the book page shows from elsewhere
+# (tags, Similar-tables links, finder links, chart ids, the Excel download). Keys live in build/cache/books.json (not
+# committed). A plain run (no --changed) recomputes everything and rewrites the cache; `--full` is the same.
+INCREMENTAL = "--changed" in sys.argv and "--full" not in sys.argv
+CACHE_FILE = os.path.join(SCRIPTS, "cache", "books.json")
+
+
+def _sha(*parts):
+    import hashlib
+    h = hashlib.sha1()
+    for x in parts:
+        h.update(x if isinstance(x, bytes) else str(x).encode("utf-8"))
+    return h.hexdigest()
+
+
+def code_hash():
+    if hasattr(code_hash, "v"):
+        return code_hash.v
+    src = open(os.path.join(SCRIPTS, "build_site.py"), encoding="utf-8").read()
+    i = src.find("\nBOOKS = [\n"); j = src.find("\n]\n", i)
+    if i >= 0 and j > i:
+        src = src[:i] + src[j:]          # adding or editing a book is a per-book change, not a code change
+    files = sorted(glob.glob(os.path.join(SCRIPTS, "*.py")) + glob.glob(os.path.join(SCRIPTS, "*.js"))
+                   + [os.path.join(SCRIPTS, "maplinks.json")] + glob.glob(os.path.join(SCRIPTS, "places", "**", "*.json"), recursive=True))
+    parts = [src]
+    for f in files:
+        if os.path.basename(f) in ("build_site.py",) or not os.path.exists(f):
+            continue
+        parts.append(f + "\0" + open(f, "rb").read().decode("utf-8", "replace"))
+    code_hash.v = _sha(*parts)
+    return code_hash.v
+
+
+def _stat_list(paths):
+    out = []
+    for f in paths:
+        try:
+            st = os.stat(f)
+            out.append(f"{f}|{st.st_size}|{st.st_mtime_ns}")
+        except OSError:
+            out.append(f"{f}|-")
+    return out
+
+
+def data_key(b):
+    w = os.path.join(book_dir(b), "_work")
+    files = []
+    for sub in ("tables", "directory", "chronology"):
+        files += sorted(glob.glob(os.path.join(w, sub, "*.json")))
+    files += [os.path.join(w, "toc.json"), os.path.join(ROOT, "_toc", b["slug"], "toc.json"),
+              os.path.join(SCRIPTS, "translations", b["slug"] + ".json"), os.path.join(SCRIPTS, "leafmaps", b["slug"] + ".json")]
+    entry = json.dumps({k: v for k, v in b.items() if not k.startswith("_")}, ensure_ascii=False, sort_keys=True, default=str)
+    return _sha(code_hash(), entry, *_stat_list(files))
+
+
+def load_cache():
+    try:
+        return json.load(open(CACHE_FILE, encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def save_cache(c):
+    os.makedirs(os.path.dirname(CACHE_FILE), exist_ok=True)
+    with open(CACHE_FILE, "w", encoding="utf-8") as fh:
+        json.dump(c, fh, ensure_ascii=False, sort_keys=True)
+
+
+def write_version_js():
+    """version.js: fills every element with data-ver (the book pages' About dialog) with the current version line, so a
+    version bump changes one file instead of every book page."""
+    with open(os.path.join(HERE, "version.js"), "w", encoding="utf-8") as fh:
+        fh.write('document.addEventListener("DOMContentLoaded",function(){var v=' + json.dumps(version_line(), ensure_ascii=False)
+                 + ';document.querySelectorAll("[data-ver]").forEach(function(e){e.textContent=v})});\n')
+
+
 HERE = os.path.dirname(SCRIPTS)  # site root: everything here except build/, CLAUDE.md and .git is deployed
 # Folder holding the book folders. A worktree placed elsewhere (e.g. the far-east-1941 branch)
 # must set STAT_TABLES_ROOT to the Manchoukuo folder, or relative book dirs resolve wrongly.
@@ -3164,7 +3244,27 @@ def main():
     tag_assignments = load_assignments()
     os.makedirs(os.path.join(HERE, "data"), exist_ok=True)
     cards, pages = [], []
+    cache = load_cache() if INCREMENTAL else {}
+    newcache, reused, rebuilt = {}, 0, []
+    write_version_js()
     for b in BOOKS:
+        dk = data_key(b)
+        cb = cache.get(b["slug"]) or {}
+        committed = os.path.join(HERE, "data", b["slug"] + ".json")
+        if INCREMENTAL and cb.get("data") == dk and (os.path.exists(committed) or cb.get("n") == 0):
+            clean = []
+            if os.path.exists(committed):
+                with open(committed, encoding="utf-8") as fh:
+                    clean = json.load(fh)
+            b["_dir_n"], b["_chron_n"], b["_chen"], b["_qstat"] = cb.get("dir_n", 0), cb.get("chron_n", 0), cb.get("chen") or {}, cb.get("qstat", "")
+            n, c = len(clean), cells(clean)
+            if clean:
+                pages.append((b, clean, n, c))
+            cards.append((b, n, c, len({t.get("chapter") for t in clean})))
+            newcache[b["slug"]] = dict(cb, data=dk)
+            reused += 1
+            continue
+        rebuilt.append(b["slug"])
         b["_dir_n"] = build_directory(b)
         b["_chron_n"] = build_chronology(b)
         for key, kind in (("_dir_n", "directory"), ("_chron_n", "chronology")):
@@ -3194,9 +3294,21 @@ def main():
             pages.append((b, clean, n, c))
         b["_qstat"] = qstat_html(tables)
         cards.append((b, n, c, chapters))
+        newcache[b["slug"]] = {"data": dk, "n": n, "dir_n": b.get("_dir_n", 0), "chron_n": b.get("_chron_n", 0), "chen": b.get("_chen") or {}, "qstat": b["_qstat"]}
         print(f"{b['slug']}: {n} tables, {c:,} cells")
+    if INCREMENTAL:
+        print(f"incremental: {reused} books reused, {len(rebuilt)} rebuilt: {', '.join(rebuilt[:12])}{' …' if len(rebuilt) > 12 else ''}")
     xl = crosslinks({b["slug"]: clean for b, clean, n, c in pages})
+    npages = 0
     for b, clean, n, c in pages:
+            pk = _sha(newcache[b["slug"]]["data"], json.dumps(book_tags(b["slug"], tag_assignments), ensure_ascii=False, sort_keys=True),
+                      json.dumps(xl[b["slug"]], ensure_ascii=False, sort_keys=True), json.dumps(finder_links(b["slug"]), ensure_ascii=False, sort_keys=True),
+                      json.dumps(chart_ids(b, clean)), str(dl(b["slug"], "tables.xlsx")))
+            newcache[b["slug"]]["page"] = pk
+            out_page = os.path.join(HERE, "book", b["slug"], "index.html")
+            if INCREMENTAL and (cache.get(b["slug"]) or {}).get("page") == pk and os.path.exists(out_page):
+                continue
+            npages += 1
             os.makedirs(os.path.join(HERE, "book", b["slug"]), exist_ok=True)
             data = json.dumps(clean, ensure_ascii=False).replace("</", "<\\/")
             doc = (TEMPLATE.replace("__MODEL__", b.get("model", "Opus 5.5")).replace("__DATA__", data).replace("__DIRCARDS__", dir_cards(b)).replace("__DIRSEC__", dir_section(b, clean)).replace("__PINYIN__", json.dumps(b.get("dir_pinyin", {}), ensure_ascii=False)).replace("__COUNT__", str(n))
@@ -3223,9 +3335,11 @@ def main():
                             + ('<a class="dirbtn" href="chronology.html">Chronologies</a>' if b.get("_chron_n") else "")
                             + (f'<button class="aboutbtn" onclick="document.getElementById(\'about\').showModal()">About</button>'
                                f'<dialog id="about" onclick="if(event.target===this)this.close()"><h3>{html.escape(b["title"])}</h3>{f'<div class="pub">{html.escape(b["subtitle"])}</div>' if b.get("subtitle") else ""}<div class="pub">{html.escape((b["author"] + "; ") if b.get("author") else "")}{html.escape(b["publisher"])}</div>'
-                               f'<p>{html.escape(b["gaps"])}</p>{"" if b.get("blank_marking") else BLANK_NOTE}<p class="ver">{html.escape(version_line())}</p><form method="dialog"><button>Close</button></form></dialog>' if b.get("gaps") else "")))
+                               f'<p>{html.escape(b["gaps"])}</p>{"" if b.get("blank_marking") else BLANK_NOTE}<p class="ver" data-ver></p><script src="../../version.js" defer></script><form method="dialog"><button>Close</button></form></dialog>' if b.get("gaps") else "")))
             with open(os.path.join(HERE, "book", b["slug"], "index.html"), "w", encoding="utf-8") as fh:
                 fh.write(doc)
+    print(f"book pages written: {npages} of {len(pages)}")
+    save_cache(newcache)
     build_tag_pages(pages)
     build_with_maps(pages, tag_assignments)
     with open(os.path.join(HERE, "index.html"), "w", encoding="utf-8") as fh:

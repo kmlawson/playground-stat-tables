@@ -28,16 +28,76 @@ CITYRX = re.compile(r"市|都市|區|\bcity\b|\bcities\b|municipal|\bwards?\b|\b
 GROUPS = {"all", "japanese", "korean", "chinese", "taiwanese", "aborigine", "islander", "ainu", "manchu", "mongol", "foreign"}
 
 
+CACHE = os.path.join(os.path.dirname(os.path.dirname(FDIR)), "cache", "population_claims.pkl")
+
+
+def _finder_code():
+    """Hash of what turns a spec into claims besides the spec and its table: this file, finderlib, the gazetteer and
+    aliases, this finder's config files."""
+    import hashlib, glob as _g
+    h = hashlib.sha1()
+    for f in sorted([__file__, os.path.join(os.path.dirname(FDIR), "finderlib.py")]
+                    + _g.glob(os.path.join(os.path.dirname(FDIR), "places", "*.json")) + _g.glob(os.path.join(FDIR, "*.json"))):
+        if os.path.basename(f) == "table_links.json":
+            continue
+        h.update(f.encode()); h.update(open(f, "rb").read())
+    return h.hexdigest()
+
+
 def claims(specs, editions):
+    """All claims; each spec's result is cached (build/cache/population_claims.pkl, keyed by the spec, the size and mtime
+    of its book's data/<slug>.json, the edition and the finder code), so a build after adding a book or two only works
+    out the new specs. Results are merged in spec order exactly as an uncached run would."""
+    import pickle, hashlib
+    code = _finder_code()
+    try:
+        old = pickle.load(open(CACHE, "rb")) if os.path.exists(CACHE) else {}
+    except Exception:
+        old = {}
+    new, hits = {}, 0
     out, made, unplaced, problems = [], {}, Counter(), Counter()
+    dstat = {}
     for key, s in specs.items():
         if "x" not in s:
             continue
+        slug = key.split(":", 1)[0]
+        if slug not in dstat:
+            f = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(FDIR))), "data", slug + ".json")
+            try:
+                st = os.stat(f); dstat[slug] = f"{st.st_size}|{st.st_mtime_ns}"
+            except OSError:
+                dstat[slug] = "-"
+        ck = hashlib.sha1(json.dumps([key, s, dstat[slug], str(editions.get(slug)), code], ensure_ascii=False, sort_keys=True, default=str).encode()).hexdigest()
+        r = old.get(ck)
+        if r is None:
+            r = _claims_one(key, s, editions)
+        else:
+            hits += 1
+        new[ck] = r
+        o, m, u, pr = r
+        out.extend(o)
+        for pid, v in m.items():
+            made.setdefault(pid, v)
+        unplaced.update(dict(u))
+        problems.update(pr)
+    try:
+        os.makedirs(os.path.dirname(CACHE), exist_ok=True)
+        pickle.dump(new, open(CACHE, "wb"), protocol=pickle.HIGHEST_PROTOCOL)
+    except OSError:
+        pass
+    print(f"population: claims cache {hits} of {len(new)} specs reused")
+    return out, made, unplaced, problems
+
+
+def _claims_one(key, s, editions):
+    """One spec's claims, the places it makes up, its unplaced labels and problems (all local: merged by claims())."""
+    out, made, unplaced, problems = [], {}, Counter(), Counter()
+    if True:
         slug, tid = key.split(":", 1)
         t = table(slug, tid)
         if not t:
             problems["no table " + key] += 1
-            continue
+            return out, made, list(unplaced.items()), dict(problems)
         ed = editions.get(slug)
         for x in s["x"]:
             try:

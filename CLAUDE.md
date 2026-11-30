@@ -163,8 +163,15 @@ online), `item`, `model`, `blank_marking: True`; optional `group`. Home-page sec
 - `git status` and the recent log first; if another session is working in this checkout, use your own worktree.
 - Branch from `origin/main` with `--no-track`.
 - `python3 build/bump_version.py` before building for anything more than a minor fix; give the new number in the reply.
-- Build (~4 min, `nice`): `STAT_TABLES_ROOT=/Users/kml/shell/projects/yearbooks/japanyearbooks python3
-  build/build_site.py`; for a new book then `uv run --with openpyxl build/build_downloads.py` and build again.
+- Build (`nice`): `STAT_TABLES_ROOT=/Users/kml/shell/projects/yearbooks/japanyearbooks python3 build/build_site.py
+  --changed` after adding or editing a book or two (~30–45 s): only books whose inputs changed are recomputed and only
+  their pages rewritten; everything shared is rebuilt from the cached per-book data. Without `--changed` (or with
+  `--full`) everything is recomputed (~2 min); do that after changing build code, templates or shared configuration —
+  the per-book keys already include the build code, so a code change also triggers a recompute in `--changed` mode.
+  Caches (not committed): `build/cache/books.json` (per-book data/page keys), `population_claims.pkl` (finder claims
+  per spec), `simp_chars.pkl` (characters per file). The version line is no longer baked into book pages
+  (`version.js`), so a bump touches a handful of files. For a new book then `uv run --with openpyxl
+  build/build_downloads.py` and build again.
 - Commit only what the change made (plus pages a shared-code change touched); revert other books' rebuilt downloads.
   Commit trailer as given by the session; never the user's identity.
 - `git merge-base --is-ancestor origin/main HEAD`, then `git push origin refs/heads/<branch>:refs/heads/main` (never a

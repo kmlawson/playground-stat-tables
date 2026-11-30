@@ -83,10 +83,21 @@ def load_assignments():
     return rows
 
 
+_BY_BOOK = {}
+
+
 def book_tags(slug, assignments=None):
+    """{table id: row} for one book. The assignments are grouped by book once per assignments dict (the build asks for
+    every book: scanning all rows each time took ~6 s)."""
     rows = assignments if assignments is not None else load_assignments()
-    prefix = slug + ":"
-    return {key[len(prefix):]: row for key, row in rows.items() if key.startswith(prefix)}
+    g = _BY_BOOK.get(id(rows))
+    if g is None:
+        g = {}
+        for key, row in rows.items():
+            s, _, tid = key.partition(":")
+            g.setdefault(s, {})[tid] = row
+        _BY_BOOK.clear(); _BY_BOOK[id(rows)] = g
+    return dict(g.get(slug, {}))
 
 
 def shell(title, body, data):
