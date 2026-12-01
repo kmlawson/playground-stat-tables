@@ -21,6 +21,12 @@
     let par = false;
     const pm = n.match(/^(.*?\S)\s*\(\s*[\d,.]+\s*\)$/);
     if (pm) { n = pm[1]; par = true; }
+    // a small second figure after a mark ("7,457 ×6", "384 ※2") or on a second line ("257,874 / 3,257打"): the first is drawn
+    const sm = !pm && (n.match(/^(.*?\d)\s*[×※○△▲]\s*[\d,.]+$/) || n.match(/^(.*?\d)\s+\/\s+\S.*$/));
+    if (sm && /\d/.test(sm[1])) { n = sm[1].trim(); par = true; }
+    // the small marked figure printed before the main one ("×25 1,752"): the main figure is drawn
+    const lm = !pm && !sm && n.match(/^[×※○]\s*[\d,]+\s+(\d[\d,.]*)$/);
+    if (lm) { n = lm[1]; par = true; }
     if (/^[-–—―‐−ー…\.・]{1,3}$/.test(n) || n === "...") return { k: "dash", s, par };
     if (/^(同|〃|仝|″|"|do\.?|ditto)$/i.test(n)) return { k: "ditto", s };
     // a reference mark printed before a figure (×962,647, ※1,203, *45): the figure is drawn, the mark kept in the tooltip
@@ -99,6 +105,29 @@
     if (!prop && keys.every((k, i) => i === 0 || k.y < keys[i - 1].y)) { keys.reverse(); prop = rev = true; }   // printed newest first
     return { sp, keys, rests, dup, prop, rev, undated: labels.filter((_, i) => sp[i].y == null) };
   }
+  // Dated rows printed in blocks under heading rows (朝鮮 / 臺灣 / 樺太 …, each block with its own run of years):
+  // the block name joins the rest of each label, so that each block becomes its own line; the axis holds every printed
+  // year once, in date order (each block printed in the same direction), labelled with a printed era-year phrase.
+  const ERAN = ["昭和", "大正", "明治"];
+  function regroup(tr, R) {
+    const dated = R.map((r, i) => i).filter(i => tr.sp[i].y != null);
+    const gs = [...new Set(dated.map(i => R[i].group))];
+    if (gs.length < 2 || gs.some(g => !g)) return;
+    // only plain year rows: a label that says more than its year (年度 ranges, "1923-27", sub-items) is not regrouped
+    if (dated.some(i => /\d/.test(tr.sp[i].rest) || (() => { const ks = dated.map(i => R[i].group + "\u0000" + tr.sp[i].rest + "\u0000" + tr.sp[i].y); return new Set(ks).size < ks.length; })())) return;
+    const seq = {};
+    dated.forEach(i => { tr.sp[i] = Object.assign({}, tr.sp[i], { rest: [R[i].group, tr.sp[i].rest].filter(Boolean).join(" · ") }); (seq[R[i].group] = seq[R[i].group] || []).push(tr.sp[i].y); });
+    const up = Object.values(seq).every(s => s.every((y, k) => !k || y > s[k - 1])), down = Object.values(seq).every(s => s.every((y, k) => !k || y < s[k - 1]));
+    const ys = [...new Set(dated.map(i => tr.sp[i].y))].sort((a, b) => a - b);
+    tr.keys = ys.map(y => {
+      const i = dated.find(i => tr.sp[i].y === y && !/^(同|仝|〃)/.test(tr.sp[i].t));
+      if (i != null) { const l = tr.sp[i].t.replace(/\s+/g, "") + (/年/.test(tr.sp[i].t) ? "" : "年"); return { y, label: l, t: l }; }
+      const e = ERAN.find(e => y > ERA[e]); const l = e ? e + (y - ERA[e]) + "年" : String(y);
+      return { y, label: l, t: l };
+    });
+    tr.rests = [...new Set(dated.map(i => tr.sp[i].rest))];
+    tr.dup = true; tr.grouped = true; tr.prop = true; tr.rev = down && !up;
+  }
   // ---- table -> chart model ----------------------------------------------------------------------------------
   function model(part) {
     const cols = part.columns || [], rows = (part.rows || []).map(r => cols.map((_, j) => cell(r[j])));
@@ -132,7 +161,8 @@
     let group = "";
     rows.forEach((r, i) => {
       const data = r.filter((_, j) => numCol[j]);
-      const empty = data.every(c => c.k === "blank");
+      // a heading row may carry only a bracketed unit mark under one column ("朝鮮 … (神祠)"): still a heading
+      const empty = data.every(c => c.k === "blank" || (c.k === "text" && /^[(（][^()（）]{1,8}[)）]$/.test(c.s))) && data.some(c => c.k === "blank");
       const label = lab(r);
       if (empty && label) { group = label.replace(/[:：]\s*$/, ""); return; }        // section heading row
       if (!label && empty) return;
@@ -211,15 +241,24 @@
     // a column's own name within its chart: its heading without the level that names the chart ("農耕 — 男" in chart 男 → 農耕)
     const own = c => seg(c.label).filter(x => x !== K[c.j]).join(" — ") || c.last;
     const tr = timeAxis(m.R.map(r => r.label));
+    if (tr) regroup(tr, m.R);
     if (tr) {
       const series = [];
-      (tr.dup ? tr.rests : [null]).forEach(rest => m.C.forEach(c => {
+      // grouped blocks (Korea, Taiwan … each with the same years): one line per block in each column's chart,
+      // so the blocks can be compared; otherwise one line per column (and per label rest)
+      // with blocks as lines, a chart of every column would hold blocks × columns lines: columns under one top
+      // heading (總數 — 男 / 女, 本地人 — 男 / 女 …) get a chart per top heading instead
+      const vk = c => tr.grouped && K[c.j] === "" && seg(c.label).length >= 2 ? seg(c.label)[0] : gkey(c);
+      const combos = tr.grouped ? m.C.flatMap(c => tr.rests.map(rest => [rest, c])) : (tr.dup ? tr.rests : [null]).flatMap(rest => m.C.map(c => [rest, c]));
+      combos.forEach(([rest, c]) => {
         const pick = tr.keys.map(k => m.R.findIndex((r, i) => tr.sp[i].y === k.y && (rest === null || tr.sp[i].rest === rest)));
-        const many = m.C.filter(x => gkey(x) === gkey(c)).length > 1;
-        series.push({ view: gkey(c), label: (rest ? rest + " — " : "") + c.label, short: rest ? rest + (many ? " — " + own(c) : "") : own(c), pre: rest && many ? own(c) : (rest ? "" : (K[c.j] === c.last ? "" : c.pre)),
-          total: c.total || isTotal(own(c)) || (rest != null && isTotal(rest)), pts: pick.map(i => i < 0 ? NONE : m.R[i].cells[c.j]), rows: pick.map(i => i < 0 ? null : m.R[i].i) });
-      }));
-      byView(series, vname).forEach(v => out.push(Object.assign({ kind: "line", x: tr.keys, prop: tr.prop, rev: tr.rev, undated: tr.undated }, v)));
+        const many = m.C.filter(x => vk(x) === vk(c)).length > 1;
+        const short = tr.grouped ? rest : rest ? rest + (many ? " — " + own(c) : "") : own(c);
+        series.push({ view: vk(c), col: c.label, blk: tr.grouped ? tr.rests.indexOf(rest) : null, label: (rest ? rest + " — " : "") + c.label, short, pre: rest && many ? own(c) : (rest ? "" : (K[c.j] === c.last ? "" : c.pre)),
+          total: c.total || isTotal(own(c)) || (!tr.grouped && rest != null && isTotal(rest)), blockTotal: tr.grouped && isTotal(rest),
+          pts: pick.map(i => i < 0 ? NONE : m.R[i].cells[c.j]), rows: pick.map(i => i < 0 ? null : m.R[i].i) });
+      });
+      byView(series, tr.grouped ? ((k, ss) => k ? vname(k, ss) : ss[0].col) : vname).forEach(v => out.push(Object.assign({ kind: "line", x: tr.keys, prop: tr.prop, rev: tr.rev, undated: tr.undated, grouped: !!tr.grouped }, v)));
     } else {
       const tc = timeAxis(m.C.map(c => c.label));
       if (tc) {
@@ -289,6 +328,9 @@
   }
   // series names that repeat within a chart (Male, Female under several nationalities) carry their group
   function uniq(v) {
+    if (v.grouped) {   // blocks keep their own names under each column's legend heading; a column after the first is drawn dashed
+      const cols = [...new Set(v.series.map(s => s.col))]; v.series.forEach(s => (s.ci = cols.indexOf(s.col))); return v;
+    }
     const seen = {};
     v.series.forEach(s => { const k = s.short || s.label; seen[k] = (seen[k] || 0) + 1; });
     v.series.forEach(s => { if (seen[s.short || s.label] > 1) s.short = s.pre ? s.pre + " — " + (s.short || s.label) : s.label; });
@@ -339,6 +381,11 @@
       return { on: new Set([t >= 0 ? t : 0]), mode: "group" };
     }
     let on = S.map((_, k) => k);
+    if (p.grouped) {   // blocks as lines: every block's line for one column, the printed total column if there is one
+      const cols = [...new Set(S.map(s => s.col))];
+      const tc = cols.find(c => seg(c).every(isTotal)) || cols.find(c => S.some(s => s.col === c && s.total)) || cols[0];
+      return { on: new Set(on.filter(k => S[k].col === tc)), mode: "auto" };
+    }
     if (n > 6) {
       // printed totals, unless they are a flat base (e.g. 100.00 in a percentage table)
       const flat = k => { const v = S[k].pts.filter(c => c.k === "num").map(c => c.v); return v.length > 1 && v.every(x => x === v[0]); };
@@ -362,6 +409,16 @@
     const step = (f < 1.5 ? 1 : f < 3 ? 2 : f < 7 ? 5 : 10) * mag;
     const a = Math.floor(lo / step) * step, b = Math.ceil(hi / step) * step, out = [];
     for (let v = a; v <= b + step / 2; v += step) out.push(+v.toFixed(10));
+    return out;
+  }
+  // log axis: powers of ten, with 2 and 5 between them when the range spans few decades
+  function logTicks(mn, mx) {
+    let a = Math.floor(Math.log10(mn)), b = Math.ceil(Math.log10(mx)); if (b === a) b++;
+    const out = [];
+    for (let e = a; e <= b; e++) { const p = Math.pow(10, e); out.push(+p.toPrecision(12));
+      if (b - a <= 3 && e < b) [2, 5].forEach(f => { if (p * f < Math.pow(10, b)) out.push(+(p * f).toPrecision(12)); }); }
+    while (out.length > 2 && out[1] <= mn) out.shift();
+    while (out.length > 2 && out[out.length - 2] >= mx) out.pop();
     return out;
   }
   function fmt(v) {
@@ -413,7 +470,7 @@
     const tip = document.createElement("div"); tip.className = "tc-tip"; tip.hidden = true; host.appendChild(tip);
     const note = document.createElement("p"); note.className = "tc-note"; host.appendChild(note);
     // stacked parts take the first palette colours in order (never two near-identical greens side by side)
-    const color = k => { const i = st && st.mode === "stack" && p && p.stackable ? p.stackable.parts.indexOf(k) : -1; return PAL[(i >= 0 ? i : k) % PAL.length]; };
+    const color = k => { if (p && p.grouped) return PAL[S[k].blk % PAL.length]; const i = st && st.mode === "stack" && p && p.stackable ? p.stackable.parts.indexOf(k) : -1; return PAL[(i >= 0 ? i : k) % PAL.length]; };
     const pname = k => (p.stackable && p.stackable.names && p.stackable.names[k]) || S[k].short || S[k].label;
     const ink = k => { const h = color(k).slice(1), r = parseInt(h.slice(0, 2), 16), g = parseInt(h.slice(2, 4), 16), b = parseInt(h.slice(4), 16); return (0.299 * r + 0.587 * g + 0.114 * b) > 165 ? "#222" : "#fff"; };
 
@@ -426,11 +483,13 @@
       if (nD) bits.push(`${nD} printed dash${nD > 1 ? "es" : ""}, ditto marks or text`);
       const nP = S.reduce((a, s) => a + s.pts.filter(c => c.par).length, 0);
       const axis = p.kind === "line" ? (p.prop ? " Years are spaced by date" + (p.rev ? " (the table prints them newest first)." : ".") + (hasGap(p) ? " A dashed line joins years with unprinted years between them." : "") : " Years are evenly spaced in printed order, not by date.") + (p.undated && p.undated.length ? ` Not dated, so not drawn: ${p.undated.slice(0, 4).join(", ")}${p.undated.length > 4 ? "…" : ""}.` : "") : "";
-      note.textContent = (nP ? `Where a cell prints a second figure in brackets — e.g. “12,262 (71)” — the first is drawn and the whole cell is shown when you hover or tap (${nP} cells). ` : "") + (V.length > 1 ? `The table prints ${V.length} kinds of figures; each has its own chart (buttons above). ` : "") + "Drawn only from the figures printed in the table." + (bits.length ? " Not drawn: " + bits.join(", ") + "; nothing is filled in or interpolated." : "") + axis;
+      const nZ = st && st.log ? S.reduce((a, s) => a + s.pts.filter(c => c.k === "num" && c.v <= 0).length, 0) : 0;
+      const logN = st && st.log && p.kind === "line" ? " Log scale: equal steps are equal ratios" + (nZ ? `; ${nZ} printed zero or negative figure${nZ > 1 ? "s are" : " is"} not drawn on it.` : ".") : "";
+      note.textContent = (nP ? `Where a cell prints a second figure — in brackets, after a mark or on a second line, e.g. “12,262 (71)”, “7,457 ×6” — the first is drawn and the whole cell is shown when you hover or tap (${nP} cells). ` : "") + (V.length > 1 ? `The table prints ${V.length} kinds of figures; each has its own chart (buttons above). ` : "") + "Drawn only from the figures printed in the table." + logN + (bits.length ? " Not drawn: " + bits.join(", ") + "; nothing is filled in or interpolated." : "") + axis;
     }
     function setView(i) {
       p = V[i]; S = p.series; const d = defaults(p);
-      st = { on: d.on, mode: d.mode, sort: "printed", totals: !!p.keepTotals, sep: null, view: i, share: false };
+      st = { on: d.on, mode: d.mode, sort: "printed", totals: !!p.keepTotals, sep: null, log: null, view: i, share: false };
       // figures printed only in total rows: show those rows rather than an empty chart
       if (p.kind === "bar" && !st.totals && !p.cats.some((c, ci) => !c.total && S.some(s => s.pts[ci].k === "num"))) st.totals = true;
       tabs.innerHTML = "";
@@ -467,9 +526,13 @@
         bar.appendChild(sel);
         const nt = p.cats.filter(c => c.total).length;
         if (nt) btn(st.totals ? `Hide total rows (${nt})` : `Show total rows (${nt})`, st.totals, () => { st.totals = !st.totals; controls(); draw(); }, "Rows printed as totals are hidden by default so that they do not dwarf the others");
-      } else if (S.length > 1) {
-        btn("One chart", st.sep === false, () => { st.sep = false; controls(); draw(); });
-        btn("Separate charts", st.sep === true, () => { st.sep = true; controls(); draw(); }, "One small chart per series, each with its own scale");
+      } else {
+        if (S.length > 1) {
+          btn("One chart", st.sep === false, () => { st.sep = false; controls(); draw(); });
+          btn("Separate charts", st.sep === true, () => { st.sep = true; controls(); draw(); }, "One small chart per series, each with its own scale");
+        }
+        if (S.some(s => s.pts.some(c => c.k === "num" && c.v > 0)))
+          btn("Log scale", !!st.log, () => { st.log = !st.log; noteText(); controls(); draw(); }, "Equal steps for equal ratios: series of very different size can be read on one chart");
       }
     }
     function legend() {
@@ -530,7 +593,10 @@
       if (p.kind === "line") {
         if (st.sep === null) {   // series of very different size: separate charts by default
           const mx = on.map(k => Math.max(...S[k].pts.filter(c => c.k === "num").map(c => Math.abs(c.v)), 0)).filter(v => v > 0);
-          st.sep = mx.length > 1 && Math.max(...mx) / Math.min(...mx) > 50; controls();
+          const wide = mx.length > 1 && Math.max(...mx) / Math.min(...mx) > 50;
+          // blocks (territories) are compared on one chart, on a log scale when their sizes differ widely
+          if (p.grouped) { st.sep = false; if (st.log === null) st.log = wide; } else st.sep = wide;
+          noteText(); controls();
         }
         if (st.sep && on.length > 1) {
           const grid = document.createElement("div"); grid.className = "tc-multi"; plot.appendChild(grid);
@@ -543,15 +609,16 @@
     }
 
     function lineChart(box, on, W, H) {
-      const vals = on.flatMap(k => S[k].pts.filter(c => c.k === "num").map(c => c.v));
+      const LOG = !!st.log, drawn = c => c.k === "num" && (!LOG || c.v > 0);
+      const vals = on.flatMap(k => S[k].pts.filter(drawn).map(c => c.v));
       if (!vals.length) { const q = document.createElement("p"); q.className = "tc-msg"; q.textContent = "No printed figures in this series."; box.appendChild(q); return; }
-      const T = ticks(Math.min(0, ...vals), Math.max(0, ...vals), H > 200 ? 5 : 3), lo = T[0], hi = T[T.length - 1];
+      const T = LOG ? logTicks(Math.min(...vals), Math.max(...vals)) : ticks(Math.min(0, ...vals), Math.max(0, ...vals), H > 200 ? 5 : 3), lo = T[0], hi = T[T.length - 1];
       const L = Math.max(...T.map(t => textW(fmt(t), 11))) + 10, R = 10, top = 10, B = 44;
       const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, width: "100%", class: "tc-svg", role: "img" }, box);
       const n = p.x.length, pw = W - L - R, ph = H - top - B;
       const ys = p.x.map(x => x.y);
       const X = p.prop ? (i => L + (n === 1 ? pw / 2 : (ys[i] - ys[0]) / (ys[n - 1] - ys[0]) * pw)) : (i => L + (n === 1 ? pw / 2 : i / (n - 1) * pw));
-      const Y = v => top + (hi - v) / (hi - lo) * ph;
+      const Y = LOG ? (v => top + (Math.log10(hi) - Math.log10(v)) / (Math.log10(hi) - Math.log10(lo)) * ph) : (v => top + (hi - v) / (hi - lo) * ph);
       // printed years further apart than the usual step: the years between are not printed, so the join is dashed
       const steps = ys.slice(1).map((y, i) => y - ys[i]).filter(x => x > 0).sort((a, b) => a - b), med = steps.length ? steps[steps.length >> 1] : 1;
       const gapped = (a, b) => p.prop && ys[b] - ys[a] > Math.max(1, med) * 1.5;
@@ -567,17 +634,17 @@
         const s = S[k], col = color(k);
         let d = "", dd = "", last = -1;
         s.pts.forEach((c, i) => {
-          if (c.k !== "num") { last = -1; return; }
+          if (!drawn(c)) { last = -1; return; }
           const pt = X(i).toFixed(1) + " " + Y(c.v).toFixed(1);
           if (last >= 0 && gapped(last, i)) { dd += "M" + X(last).toFixed(1) + " " + Y(s.pts[last].v).toFixed(1) + "L" + pt; d += "M" + pt; }
           else d += (last >= 0 ? "L" : "M") + pt;
           last = i;
         });
-        if (d) el("path", { d, fill: "none", stroke: col, "stroke-width": 2, "stroke-linejoin": "round" }, svg);
+        if (d) el("path", Object.assign({ d, fill: "none", stroke: col, "stroke-width": 2, "stroke-linejoin": "round" }, s.ci ? { "stroke-dasharray": ["", "7 3", "2 3", "10 3 2 3"][s.ci % 4] || "7 3" } : {}), svg);
         if (dd) el("path", { d: dd, fill: "none", stroke: col, "stroke-width": 1.5, "stroke-dasharray": "4 4" }, svg);
         s.pts.forEach((c, i) => {
-          if (c.k === "num") {
-            const lonely = (i === 0 || s.pts[i - 1].k !== "num") && (i === n - 1 || s.pts[i + 1].k !== "num");
+          if (drawn(c)) {
+            const lonely = (i === 0 || !drawn(s.pts[i - 1])) && (i === n - 1 || !drawn(s.pts[i + 1]));
             if (n <= 40 || lonely) el("circle", { cx: X(i), cy: Y(c.v), r: lonely ? 3.5 : 2.6, fill: col }, svg);
           } else if (c.k === "illeg") {
             txt(svg, X(i), H - B + 2, "?", { class: "tc-q", fill: col, "text-anchor": "middle" });
@@ -591,7 +658,7 @@
         const r = svg.getBoundingClientRect(), x = (ev.clientX - r.left) * W / r.width;
         let best = 0, bd = 1e9; for (let i = 0; i < n; i++) { const dd = Math.abs(X(i) - x); if (dd < bd) { bd = dd; best = i; } }
         guide.setAttribute("x1", X(best)); guide.setAttribute("x2", X(best)); guide.setAttribute("visibility", "visible");
-        showTip(ev, `<b>${esc(p.x[best].label)}</b>` + on.map(k => `<div><i style="background:${color(k)}"></i>${esc(S[k].short || S[k].label)}: ${esc(shown(S[k].pts[best]))}</div>`).join(""));
+        showTip(ev, `<b>${esc(p.x[best].label)}</b>` + on.map(k => `<div><i style="background:${color(k)}"></i>${esc(p.grouped && S[k].pre ? S[k].short + " — " + S[k].pre : S[k].short || S[k].label)}: ${esc(shown(S[k].pts[best]))}</div>`).join(""));
         if (!p.byRow) flash(S[on[0]].rows[best]); else flash(S[on[0]].rows[0]);
       };
       hit.addEventListener("pointermove", at); hit.addEventListener("pointerdown", at);
