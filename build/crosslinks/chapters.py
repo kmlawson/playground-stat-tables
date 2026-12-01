@@ -1832,6 +1832,23 @@ SERIES["japan-tokei"] = {"name": "大日本帝國統計年鑑 (Statistical Yearb
     "Public finance": _jt(["13 財政"], ["13 財政"], ["13 財政"], ["13 財政"]),
     "Elections, officials, military, honours and pensions": _jt(["14 選擧、官公吏、軍事及恩賞"], ["14 選擧、官公吏、軍事及恩賞"], ["14 選擧、官公吏、軍事及恩賞"], ["14 恩給其ノ他"]),
     "International tables": _jt(["國際統計表"], ["國際統計表"], ["國際統計表"], None)}}
+# 第45回 (1926): 36 smaller chapters, mapped onto the same topics (user, 2026-12-01); its 36th chapter (colonies and
+# Hokkaidō) and the list of sources have no counterpart in the later editions
+_JT26 = {"Weights, measures and currency": ["16 貨幣及度量衡"], "Land and climate": ["1 土地", "2 氣象"],
+         "Population": ["3 人口"],
+         "Agriculture, forestry and fisheries": ["4 農業", "5 家畜及家禽", "6 山林及狩獵", "7 漁業及製鹽"],
+         "Mining and industry": ["8 鑛業", "9 工業及賃金", "13 電氣事業及瓦斯事業"],
+         "Commerce and banking": ["11 內國商業物價及會社", "12 産業組合及同業組合", "17 銀行及金融", "18 保險"],
+         "Foreign trade": ["10 外國貿易"], "Transport and communications": ["14 交通", "15 通信及郵便爲替貯金"],
+         "Social work and welfare": ["19 官廳現業員共濟組合", "20 救育及慈惠"],
+         "Labour": ["25 勞働調査", "26 職業紹介", "27 勞働爭議及小作爭議"],
+         "Education, shrines and religion": ["23 教育", "24 社寺及教會"],
+         "Police, public health and disasters": ["21 災害", "22 衞生", "28 警察"],
+         "Justice": ["29 裁判及登記", "30 行刑"], "Public finance": ["32 財政"],
+         "Elections, officials, military, honours and pensions": ["31 陸軍及海軍", "33 爵位勳章及褒章", "34 議員選擧", "35 官吏公吏及恩給"]}
+SERIES["japan-tokei"]["books"] = ["japan-tokei-1926"] + _JT
+for _k, _v in _JT26.items():
+    SERIES["japan-tokei"]["topics"][_k] = {"japan-tokei-1926": _v, **SERIES["japan-tokei"]["topics"][_k]}
 
 
 _NY = ["nanyo-tokei-1932", "nanyo-tokei-1933", "nanyo-tokei-1934", "nanyo-tokei-1935", "nanyo-tokei-1936", "nanyo-tokei-1937",

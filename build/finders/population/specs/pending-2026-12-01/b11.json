@@ -1,0 +1,1307 @@
+[
+{
+"t": "japan-takumu-1939:p0110_2",
+"skip": "emigration only"
+},
+{
+"t": "japan-takumu-1939:p0111_1",
+"skip": "emigration only"
+},
+{
+"t": "japan-takumu-1939:p0111_2",
+"skip": "emigration only"
+},
+{
+"t": "japan-takumu-1939:p0111_3",
+"skip": "emigration only"
+},
+{
+"t": "japan-takumu-1939:p0111_4",
+"skip": "emigration only"
+},
+{
+"t": "japan-takumu-1939:p0111_5",
+"skip": "emigration only"
+},
+{
+"t": "japan-takumu-1939:p0111_6",
+"skip": "plantations only"
+},
+{
+"t": "japan-takumu-binran-1935:p0024_1",
+"x": [
+{
+"part": 0,
+"in": "Japan",
+"pt": "other",
+"d": "1920-10-01",
+"b": "census",
+"rp": {
+"0": "Japanese Empire",
+"1": "Korea",
+"2": "Taiwan",
+"3": "Karafuto",
+"4": "South Seas Mandate",
+"5": "Kwantung Leased Territory and South Manchuria Railway Zone",
+"6": "Kwantung Leased Territory",
+"7": "South Manchuria Railway Zone",
+"8": "Japan proper"
+},
+"cols": [
+{
+"c": 2
+},
+{
+"c": 3,
+"m": "male"
+},
+{
+"c": 4,
+"m": "female"
+},
+{
+"c": 1,
+"m": "households"
+}
+],
+"n": "Korea 1920: register-based present population"
+},
+{
+"part": 1,
+"in": "Japan",
+"pt": "other",
+"d": "1925-10-01",
+"b": "census",
+"rp": {
+"0": "Japanese Empire",
+"1": "Korea",
+"2": "Taiwan",
+"3": "Karafuto",
+"4": "South Seas Mandate",
+"5": "Kwantung Leased Territory and South Manchuria Railway Zone",
+"6": "Kwantung Leased Territory",
+"7": "South Manchuria Railway Zone",
+"8": "Japan proper"
+},
+"cols": [
+{
+"c": 2
+},
+{
+"c": 3,
+"m": "male"
+},
+{
+"c": 4,
+"m": "female"
+},
+{
+"c": 1,
+"m": "households"
+}
+]
+},
+{
+"part": 2,
+"in": "Japan",
+"pt": "other",
+"d": "1930-10-01",
+"b": "census",
+"rp": {
+"0": "Japanese Empire",
+"1": "Korea",
+"2": "Taiwan",
+"3": "Karafuto",
+"4": "South Seas Mandate",
+"5": "Kwantung Leased Territory and South Manchuria Railway Zone",
+"6": "Kwantung Leased Territory",
+"7": "South Manchuria Railway Zone",
+"8": "Japan proper"
+},
+"cols": [
+{
+"c": 2
+},
+{
+"c": 3,
+"m": "male"
+},
+{
+"c": 4,
+"m": "female"
+},
+{
+"c": 1,
+"m": "households"
+}
+]
+},
+{
+"part": 3,
+"in": "Japan",
+"pt": "other",
+"d": "1935-10-01",
+"b": "census",
+"rp": {
+"0": "Japanese Empire",
+"1": "Korea",
+"2": "Taiwan",
+"3": "Karafuto",
+"4": "South Seas Mandate",
+"5": "Kwantung Leased Territory and South Manchuria Railway Zone",
+"6": "Kwantung Leased Territory",
+"7": "South Manchuria Railway Zone",
+"8": "Japan proper"
+},
+"cols": [
+{
+"c": 2
+},
+{
+"c": 3,
+"m": "male"
+},
+{
+"c": 4,
+"m": "female"
+},
+{
+"c": 1,
+"m": "households"
+}
+],
+"n": "preliminary census figures (sokuho)"
+}
+]
+},
+{
+"t": "japan-takumu-binran-1935:p0026_1",
+"x": [
+{
+"part": 0,
+"rows": "dates",
+"b": "resident",
+"only": [
+0,
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10
+],
+"rd": {
+"0": "1896",
+"1": "1901",
+"2": "1906",
+"3": "1911",
+"4": "1916",
+"5": "1921",
+"6": "1926",
+"7": "1930",
+"8": "1932",
+"9": "1933",
+"10": "1934"
+},
+"n": "year-end figures; South Seas Oct 1",
+"cols": [
+{
+"c": 2,
+"p": "Korea"
+},
+{
+"c": 3,
+"p": "Taiwan"
+},
+{
+"c": 4,
+"p": "Karafuto"
+},
+{
+"c": 5,
+"p": "South Seas Mandate"
+},
+{
+"c": 6,
+"p": "Kwantung Leased Territory and South Manchuria Railway Zone"
+}
+]
+}
+]
+},
+{
+"t": "japan-takumu-binran-1935:p0027_1",
+"x": [
+{
+"rows": "cells",
+"b": "resident",
+"n": "by nationality; chinese = Manchukuo and Chinese nationals; foreign = other foreigners (South Seas: all foreigners)",
+"cells": [
+{
+"r": 0,
+"c": 2,
+"p": "Korea",
+"m": "total",
+"g": "all",
+"d": "1934-12-31"
+},
+{
+"r": 0,
+"c": 3,
+"p": "Taiwan",
+"m": "total",
+"g": "all",
+"d": "1934-12-31"
+},
+{
+"r": 0,
+"c": 4,
+"p": "Karafuto",
+"m": "total",
+"g": "all",
+"d": "1934-12-31"
+},
+{
+"r": 0,
+"c": 5,
+"p": "South Seas Mandate",
+"m": "total",
+"g": "all",
+"d": "1934-10-01"
+},
+{
+"r": 0,
+"c": 6,
+"p": "Kwantung Leased Territory and South Manchuria Railway Zone",
+"m": "total",
+"g": "all",
+"d": "1934-12-31"
+},
+{
+"r": 1,
+"c": 2,
+"p": "Korea",
+"m": "male",
+"g": "all",
+"d": "1934-12-31"
+},
+{
+"r": 1,
+"c": 3,
+"p": "Taiwan",
+"m": "male",
+"g": "all",
+"d": "1934-12-31"
+},
+{
+"r": 1,
+"c": 4,
+"p": "Karafuto",
+"m": "male",
+"g": "all",
+"d": "1934-12-31"
+},
+{
+"r": 1,
+"c": 5,
+"p": "South Seas Mandate",
+"m": "male",
+"g": "all",
+"d": "1934-10-01"
+},
+{
+"r": 1,
+"c": 6,
+"p": "Kwantung Leased Territory and South Manchuria Railway Zone",
+"m": "male",
+"g": "all",
+"d": "1934-12-31"
+},
+{
+"r": 2,
+"c": 2,
+"p": "Korea",
+"m": "female",
+"g": "all",
+"d": "1934-12-31"
+},
+{
+"r": 2,
+"c": 3,
+"p": "Taiwan",
+"m": "female",
+"g": "all",
+"d": "1934-12-31"
+},
+{
+"r": 2,
+"c": 4,
+"p": "Karafuto",
+"m": "female",
+"g": "all",
+"d": "1934-12-31"
+},
+{
+"r": 2,
+"c": 5,
+"p": "South Seas Mandate",
+"m": "female",
+"g": "all",
+"d": "1934-10-01"
+},
+{
+"r": 2,
+"c": 6,
+"p": "Kwantung Leased Territory and South Manchuria Railway Zone",
+"m": "female",
+"g": "all",
+"d": "1934-12-31"
+},
+{
+"r": 4,
+"c": 2,
+"p": "Korea",
+"m": "total",
+"g": "japanese",
+"d": "1934-12-31"
+},
+{
+"r": 4,
+"c": 3,
+"p": "Taiwan",
+"m": "total",
+"g": "japanese",
+"d": "1934-12-31"
+},
+{
+"r": 4,
+"c": 4,
+"p": "Karafuto",
+"m": "total",
+"g": "japanese",
+"d": "1934-12-31"
+},
+{
+"r": 4,
+"c": 5,
+"p": "South Seas Mandate",
+"m": "total",
+"g": "japanese",
+"d": "1934-10-01"
+},
+{
+"r": 4,
+"c": 6,
+"p": "Kwantung Leased Territory and South Manchuria Railway Zone",
+"m": "total",
+"g": "japanese",
+"d": "1934-12-31"
+},
+{
+"r": 5,
+"c": 2,
+"p": "Korea",
+"m": "male",
+"g": "japanese",
+"d": "1934-12-31"
+},
+{
+"r": 5,
+"c": 3,
+"p": "Taiwan",
+"m": "male",
+"g": "japanese",
+"d": "1934-12-31"
+},
+{
+"r": 5,
+"c": 4,
+"p": "Karafuto",
+"m": "male",
+"g": "japanese",
+"d": "1934-12-31"
+},
+{
+"r": 5,
+"c": 5,
+"p": "South Seas Mandate",
+"m": "male",
+"g": "japanese",
+"d": "1934-10-01"
+},
+{
+"r": 5,
+"c": 6,
+"p": "Kwantung Leased Territory and South Manchuria Railway Zone",
+"m": "male",
+"g": "japanese",
+"d": "1934-12-31"
+},
+{
+"r": 6,
+"c": 2,
+"p": "Korea",
+"m": "female",
+"g": "japanese",
+"d": "1934-12-31"
+},
+{
+"r": 6,
+"c": 3,
+"p": "Taiwan",
+"m": "female",
+"g": "japanese",
+"d": "1934-12-31"
+},
+{
+"r": 6,
+"c": 4,
+"p": "Karafuto",
+"m": "female",
+"g": "japanese",
+"d": "1934-12-31"
+},
+{
+"r": 6,
+"c": 5,
+"p": "South Seas Mandate",
+"m": "female",
+"g": "japanese",
+"d": "1934-10-01"
+},
+{
+"r": 6,
+"c": 6,
+"p": "Kwantung Leased Territory and South Manchuria Railway Zone",
+"m": "female",
+"g": "japanese",
+"d": "1934-12-31"
+},
+{
+"r": 7,
+"c": 2,
+"p": "Korea",
+"m": "total",
+"g": "korean",
+"d": "1934-12-31"
+},
+{
+"r": 7,
+"c": 3,
+"p": "Taiwan",
+"m": "total",
+"g": "korean",
+"d": "1934-12-31"
+},
+{
+"r": 7,
+"c": 4,
+"p": "Karafuto",
+"m": "total",
+"g": "korean",
+"d": "1934-12-31"
+},
+{
+"r": 7,
+"c": 5,
+"p": "South Seas Mandate",
+"m": "total",
+"g": "korean",
+"d": "1934-10-01"
+},
+{
+"r": 7,
+"c": 6,
+"p": "Kwantung Leased Territory and South Manchuria Railway Zone",
+"m": "total",
+"g": "korean",
+"d": "1934-12-31"
+},
+{
+"r": 8,
+"c": 2,
+"p": "Korea",
+"m": "male",
+"g": "korean",
+"d": "1934-12-31"
+},
+{
+"r": 8,
+"c": 3,
+"p": "Taiwan",
+"m": "male",
+"g": "korean",
+"d": "1934-12-31"
+},
+{
+"r": 8,
+"c": 4,
+"p": "Karafuto",
+"m": "male",
+"g": "korean",
+"d": "1934-12-31"
+},
+{
+"r": 8,
+"c": 5,
+"p": "South Seas Mandate",
+"m": "male",
+"g": "korean",
+"d": "1934-10-01"
+},
+{
+"r": 8,
+"c": 6,
+"p": "Kwantung Leased Territory and South Manchuria Railway Zone",
+"m": "male",
+"g": "korean",
+"d": "1934-12-31"
+},
+{
+"r": 9,
+"c": 2,
+"p": "Korea",
+"m": "female",
+"g": "korean",
+"d": "1934-12-31"
+},
+{
+"r": 9,
+"c": 3,
+"p": "Taiwan",
+"m": "female",
+"g": "korean",
+"d": "1934-12-31"
+},
+{
+"r": 9,
+"c": 4,
+"p": "Karafuto",
+"m": "female",
+"g": "korean",
+"d": "1934-12-31"
+},
+{
+"r": 9,
+"c": 5,
+"p": "South Seas Mandate",
+"m": "female",
+"g": "korean",
+"d": "1934-10-01"
+},
+{
+"r": 9,
+"c": 6,
+"p": "Kwantung Leased Territory and South Manchuria Railway Zone",
+"m": "female",
+"g": "korean",
+"d": "1934-12-31"
+},
+{
+"r": 10,
+"c": 2,
+"p": "Korea",
+"m": "total",
+"g": "taiwanese",
+"d": "1934-12-31"
+},
+{
+"r": 10,
+"c": 3,
+"p": "Taiwan",
+"m": "total",
+"g": "taiwanese",
+"d": "1934-12-31"
+},
+{
+"r": 10,
+"c": 4,
+"p": "Karafuto",
+"m": "total",
+"g": "taiwanese",
+"d": "1934-12-31"
+},
+{
+"r": 10,
+"c": 5,
+"p": "South Seas Mandate",
+"m": "total",
+"g": "taiwanese",
+"d": "1934-10-01"
+},
+{
+"r": 10,
+"c": 6,
+"p": "Kwantung Leased Territory and South Manchuria Railway Zone",
+"m": "total",
+"g": "taiwanese",
+"d": "1934-12-31"
+},
+{
+"r": 11,
+"c": 2,
+"p": "Korea",
+"m": "male",
+"g": "taiwanese",
+"d": "1934-12-31"
+},
+{
+"r": 11,
+"c": 3,
+"p": "Taiwan",
+"m": "male",
+"g": "taiwanese",
+"d": "1934-12-31"
+},
+{
+"r": 11,
+"c": 4,
+"p": "Karafuto",
+"m": "male",
+"g": "taiwanese",
+"d": "1934-12-31"
+},
+{
+"r": 11,
+"c": 5,
+"p": "South Seas Mandate",
+"m": "male",
+"g": "taiwanese",
+"d": "1934-10-01"
+},
+{
+"r": 11,
+"c": 6,
+"p": "Kwantung Leased Territory and South Manchuria Railway Zone",
+"m": "male",
+"g": "taiwanese",
+"d": "1934-12-31"
+},
+{
+"r": 12,
+"c": 2,
+"p": "Korea",
+"m": "female",
+"g": "taiwanese",
+"d": "1934-12-31"
+},
+{
+"r": 12,
+"c": 3,
+"p": "Taiwan",
+"m": "female",
+"g": "taiwanese",
+"d": "1934-12-31"
+},
+{
+"r": 12,
+"c": 4,
+"p": "Karafuto",
+"m": "female",
+"g": "taiwanese",
+"d": "1934-12-31"
+},
+{
+"r": 12,
+"c": 5,
+"p": "South Seas Mandate",
+"m": "female",
+"g": "taiwanese",
+"d": "1934-10-01"
+},
+{
+"r": 12,
+"c": 6,
+"p": "Kwantung Leased Territory and South Manchuria Railway Zone",
+"m": "female",
+"g": "taiwanese",
+"d": "1934-12-31"
+},
+{
+"r": 13,
+"c": 2,
+"p": "Korea",
+"m": "total",
+"g": "aborigine",
+"d": "1934-12-31"
+},
+{
+"r": 13,
+"c": 3,
+"p": "Taiwan",
+"m": "total",
+"g": "aborigine",
+"d": "1934-12-31"
+},
+{
+"r": 13,
+"c": 4,
+"p": "Karafuto",
+"m": "total",
+"g": "ainu",
+"d": "1934-12-31"
+},
+{
+"r": 13,
+"c": 5,
+"p": "South Seas Mandate",
+"m": "total",
+"g": "islander",
+"d": "1934-10-01"
+},
+{
+"r": 13,
+"c": 6,
+"p": "Kwantung Leased Territory and South Manchuria Railway Zone",
+"m": "total",
+"g": "aborigine",
+"d": "1934-12-31"
+},
+{
+"r": 14,
+"c": 2,
+"p": "Korea",
+"m": "male",
+"g": "aborigine",
+"d": "1934-12-31"
+},
+{
+"r": 14,
+"c": 3,
+"p": "Taiwan",
+"m": "male",
+"g": "aborigine",
+"d": "1934-12-31"
+},
+{
+"r": 14,
+"c": 4,
+"p": "Karafuto",
+"m": "male",
+"g": "ainu",
+"d": "1934-12-31"
+},
+{
+"r": 14,
+"c": 5,
+"p": "South Seas Mandate",
+"m": "male",
+"g": "islander",
+"d": "1934-10-01"
+},
+{
+"r": 14,
+"c": 6,
+"p": "Kwantung Leased Territory and South Manchuria Railway Zone",
+"m": "male",
+"g": "aborigine",
+"d": "1934-12-31"
+},
+{
+"r": 15,
+"c": 2,
+"p": "Korea",
+"m": "female",
+"g": "aborigine",
+"d": "1934-12-31"
+},
+{
+"r": 15,
+"c": 3,
+"p": "Taiwan",
+"m": "female",
+"g": "aborigine",
+"d": "1934-12-31"
+},
+{
+"r": 15,
+"c": 4,
+"p": "Karafuto",
+"m": "female",
+"g": "ainu",
+"d": "1934-12-31"
+},
+{
+"r": 15,
+"c": 5,
+"p": "South Seas Mandate",
+"m": "female",
+"g": "islander",
+"d": "1934-10-01"
+},
+{
+"r": 15,
+"c": 6,
+"p": "Kwantung Leased Territory and South Manchuria Railway Zone",
+"m": "female",
+"g": "aborigine",
+"d": "1934-12-31"
+},
+{
+"r": 16,
+"c": 2,
+"p": "Korea",
+"m": "total",
+"g": "chinese",
+"d": "1934-12-31"
+},
+{
+"r": 16,
+"c": 3,
+"p": "Taiwan",
+"m": "total",
+"g": "chinese",
+"d": "1934-12-31"
+},
+{
+"r": 16,
+"c": 4,
+"p": "Karafuto",
+"m": "total",
+"g": "chinese",
+"d": "1934-12-31"
+},
+{
+"r": 16,
+"c": 5,
+"p": "South Seas Mandate",
+"m": "total",
+"g": "chinese",
+"d": "1934-10-01"
+},
+{
+"r": 16,
+"c": 6,
+"p": "Kwantung Leased Territory and South Manchuria Railway Zone",
+"m": "total",
+"g": "chinese",
+"d": "1934-12-31"
+},
+{
+"r": 17,
+"c": 2,
+"p": "Korea",
+"m": "male",
+"g": "chinese",
+"d": "1934-12-31"
+},
+{
+"r": 17,
+"c": 3,
+"p": "Taiwan",
+"m": "male",
+"g": "chinese",
+"d": "1934-12-31"
+},
+{
+"r": 17,
+"c": 4,
+"p": "Karafuto",
+"m": "male",
+"g": "chinese",
+"d": "1934-12-31"
+},
+{
+"r": 17,
+"c": 5,
+"p": "South Seas Mandate",
+"m": "male",
+"g": "chinese",
+"d": "1934-10-01"
+},
+{
+"r": 17,
+"c": 6,
+"p": "Kwantung Leased Territory and South Manchuria Railway Zone",
+"m": "male",
+"g": "chinese",
+"d": "1934-12-31"
+},
+{
+"r": 18,
+"c": 2,
+"p": "Korea",
+"m": "female",
+"g": "chinese",
+"d": "1934-12-31"
+},
+{
+"r": 18,
+"c": 3,
+"p": "Taiwan",
+"m": "female",
+"g": "chinese",
+"d": "1934-12-31"
+},
+{
+"r": 18,
+"c": 4,
+"p": "Karafuto",
+"m": "female",
+"g": "chinese",
+"d": "1934-12-31"
+},
+{
+"r": 18,
+"c": 5,
+"p": "South Seas Mandate",
+"m": "female",
+"g": "chinese",
+"d": "1934-10-01"
+},
+{
+"r": 18,
+"c": 6,
+"p": "Kwantung Leased Territory and South Manchuria Railway Zone",
+"m": "female",
+"g": "chinese",
+"d": "1934-12-31"
+},
+{
+"r": 19,
+"c": 2,
+"p": "Korea",
+"m": "total",
+"g": "foreign",
+"d": "1934-12-31"
+},
+{
+"r": 19,
+"c": 3,
+"p": "Taiwan",
+"m": "total",
+"g": "foreign",
+"d": "1934-12-31"
+},
+{
+"r": 19,
+"c": 4,
+"p": "Karafuto",
+"m": "total",
+"g": "foreign",
+"d": "1934-12-31"
+},
+{
+"r": 19,
+"c": 5,
+"p": "South Seas Mandate",
+"m": "total",
+"g": "foreign",
+"d": "1934-10-01"
+},
+{
+"r": 19,
+"c": 6,
+"p": "Kwantung Leased Territory and South Manchuria Railway Zone",
+"m": "total",
+"g": "foreign",
+"d": "1934-12-31"
+},
+{
+"r": 20,
+"c": 2,
+"p": "Korea",
+"m": "male",
+"g": "foreign",
+"d": "1934-12-31"
+},
+{
+"r": 20,
+"c": 3,
+"p": "Taiwan",
+"m": "male",
+"g": "foreign",
+"d": "1934-12-31"
+},
+{
+"r": 20,
+"c": 4,
+"p": "Karafuto",
+"m": "male",
+"g": "foreign",
+"d": "1934-12-31"
+},
+{
+"r": 20,
+"c": 5,
+"p": "South Seas Mandate",
+"m": "male",
+"g": "foreign",
+"d": "1934-10-01"
+},
+{
+"r": 20,
+"c": 6,
+"p": "Kwantung Leased Territory and South Manchuria Railway Zone",
+"m": "male",
+"g": "foreign",
+"d": "1934-12-31"
+},
+{
+"r": 21,
+"c": 2,
+"p": "Korea",
+"m": "female",
+"g": "foreign",
+"d": "1934-12-31"
+},
+{
+"r": 21,
+"c": 3,
+"p": "Taiwan",
+"m": "female",
+"g": "foreign",
+"d": "1934-12-31"
+},
+{
+"r": 21,
+"c": 4,
+"p": "Karafuto",
+"m": "female",
+"g": "foreign",
+"d": "1934-12-31"
+},
+{
+"r": 21,
+"c": 5,
+"p": "South Seas Mandate",
+"m": "female",
+"g": "foreign",
+"d": "1934-10-01"
+},
+{
+"r": 21,
+"c": 6,
+"p": "Kwantung Leased Territory and South Manchuria Railway Zone",
+"m": "female",
+"g": "foreign",
+"d": "1934-12-31"
+}
+]
+}
+]
+},
+{
+"t": "japan-takumu-binran-1935:p0028_1",
+"x": [
+{
+"rows": "cells",
+"n": "total row of an occupation table",
+"cells": [
+{
+"r": 0,
+"c": 1,
+"p": "Korea",
+"d": "1934-12-31",
+"b": "resident"
+},
+{
+"r": 0,
+"c": 3,
+"p": "Taiwan",
+"d": "1930-10-01",
+"b": "census"
+},
+{
+"r": 0,
+"c": 5,
+"p": "Karafuto",
+"d": "1934-12-31",
+"b": "resident"
+},
+{
+"r": 0,
+"c": 7,
+"p": "South Seas Mandate",
+"d": "1934-12-31",
+"b": "resident"
+},
+{
+"r": 0,
+"c": 9,
+"p": "Kwantung Leased Territory and South Manchuria Railway Zone",
+"d": "1930-10-01",
+"b": "census"
+}
+]
+}
+]
+},
+{
+"t": "japan-takumu-binran-1935:p0029_1",
+"x": [
+{
+"part": 0,
+"rows": "dates",
+"b": "resident",
+"g": "japanese",
+"only": [
+0,
+1,
+2,
+3,
+4,
+5,
+6,
+7
+],
+"rd": {
+"0": "1906",
+"1": "1911",
+"2": "1916",
+"3": "1921",
+"4": "1926",
+"5": "1932",
+"6": "1933",
+"7": "1934"
+},
+"n": "Japanese (naichijin) present population; year-end",
+"cols": [
+{
+"c": 2,
+"p": "Korea"
+},
+{
+"c": 3,
+"p": "Taiwan"
+},
+{
+"c": 4,
+"p": "Karafuto"
+},
+{
+"c": 5,
+"p": "South Seas Mandate"
+},
+{
+"c": 6,
+"p": "Kwantung Leased Territory and South Manchuria Railway Zone"
+}
+]
+}
+]
+},
+{
+"t": "japan-takumu-binran-1935:p0031_1",
+"x": [
+{
+"part": 0,
+"pt": "city",
+"in": "Korea",
+"d": "1934-12-31",
+"b": "other",
+"cols": [
+{
+"c": 2
+},
+{
+"c": 3,
+"g": "japanese"
+},
+{
+"c": 4,
+"g": "korean"
+},
+{
+"c": 5,
+"g": "foreign"
+}
+]
+},
+{
+"part": 1,
+"pt": "city",
+"in": "Taiwan",
+"d": "1934-12-31",
+"b": "other",
+"cols": [
+{
+"c": 2
+},
+{
+"c": 3,
+"g": "japanese"
+},
+{
+"c": 4,
+"g": "taiwanese"
+},
+{
+"c": 5,
+"g": "foreign"
+}
+],
+"rp": {
+"12": "Qingshui",
+"13": "Fengyuan"
+}
+},
+{
+"part": 2,
+"pt": "town",
+"in": "Karafuto",
+"d": "1934-12-31",
+"b": "other",
+"cols": [
+{
+"c": 2
+},
+{
+"c": 3,
+"g": "japanese"
+},
+{
+"c": 4,
+"g": "ainu",
+"n": "local people"
+},
+{
+"c": 5,
+"g": "foreign"
+}
+]
+},
+{
+"part": 3,
+"pt": "island",
+"in": "South Seas Mandate",
+"d": "1934-12-31",
+"b": "other",
+"cols": [
+{
+"c": 2
+},
+{
+"c": 3,
+"g": "japanese"
+},
+{
+"c": 4,
+"g": "islander"
+},
+{
+"c": 5,
+"g": "foreign"
+}
+]
+},
+{
+"part": 4,
+"pt": "city",
+"in": "Japan",
+"d": "1934-12-31",
+"b": "estimate",
+"cols": [
+{
+"c": 2
+}
+],
+"n": "estimated population"
+}
+]
+}
+]

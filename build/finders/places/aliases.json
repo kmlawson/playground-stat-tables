@@ -24,6 +24,7 @@
   "korea|京城府": "c-seoul",
   "korea|開城府": "c-kaesong",
   "korea|大田府": "c-taejon",
+  "korea|太田府": "c-taejon",
   "korea|全州府": "c-chonju",
   "korea|木浦府": "c-mokpo",
   "korea|光州府": "c-kwangju",
@@ -1819,7 +1820,469 @@
   "nanyo|月曜島": "n-truk-getsuyo",
   "nanyo|秋島": "n-truk-aki",
   "world|ペルシャ": "w-persia",
-  "world|伯刺西爾": "w-brazil"
+  "world|伯刺西爾": "w-brazil",
+  "japan|伊作町(日置, 鹿兒島縣)": "n-jpt-isa-46",
+  "japan|瀧野川町(北豐島, 東京府)": "n-jpt-takinogawa-13",
+  "japan|大川町(三猪, 福岡縣)": "n-jpt-okawa-40",
+  "japan|加世田町(川邊, 鹿兒島縣)": "n-jpt-kaseda-46",
+  "japan|多寄村(上川, 北海道)": "n-jpt-taki-01",
+  "japan|笠砂村(川邊, 鹿兒島縣)": "n-jpt-kasasa-46",
+  "japan|古知野町(丹羽, 愛知縣)": "n-jpt-kochino-23",
+  "japan|鶴見町(橘樹, 神奈川縣)": "n-jpt-tsurumi-14",
+  "japan|船橋町(東葛飾, 千葉縣)": "n-jpt-funabashi-12",
+  "japan|逗子町(三浦, 神奈川縣)": "n-jpt-zushi-14",
+  "japan|千代町(筑紫, 福岡縣)": "n-jpt-chiyo-40",
+  "japan|松江村(南葛飾, 東京府)": "n-jpt-matsue-13",
+  "japan|佐原町(香取, 千葉縣)": "n-jpt-sawara-12",
+  "japan|彥根町(犬上, 滋賀縣)": "n-jpt-hikone-25",
+  "japan|出水町(出水, 鹿兒島縣)": "n-jpt-izumi-46",
+  "japan|荒尾町(玉名, 熊本縣)": "n-jpt-arao-43",
+  "japan|撫養町(板野, 德島縣)": "n-jpt-muya-36",
+  "japan|目黑町(荏原, 東京府)": "n-jpt-meguro-13",
+  "japan|府中町(蘆品, 廣島縣)": "n-jpt-fuchu-34",
+  "japan|琴浦町(兒島, 岡山縣)": "n-jpt-kotoura-33",
+  "japan|關町(武儀, 岐阜縣)": "n-jpt-seki-21",
+  "japan|今歸仁村(國頭, 沖繩縣)": "n-jpt-nakijin-47",
+  "japan|淀橋町(豐多摩, 東京府)": "n-jpt-yodobashi-13",
+  "japan|大舘町(北秋田, 秋田縣)": "n-jpt-odate-05",
+  "japan|深谷町(大里, 埼玉縣)": "n-jpt-fukaya-11",
+  "japan|巢鴨町(北豐島, 東京府)": "n-jpt-sugamo-13",
+  "japan|中間町(遠賀, 福岡縣)": "n-jpt-nakama-40",
+  "japan|大宮町(富士, 靜岡縣)": "n-jpt-omiya-22",
+  "japan|三川町(三池, 福岡縣)": "n-jpt-mikawa-40",
+  "japan|沼貝町(空知, 北海道)": "n-jpt-numagai-01",
+  "japan|原町(相馬, 福島縣)": "n-jpt-haramachi-07",
+  "japan|舌辛村(釧路國, 北海道)": "n-jpt-shitakara-01",
+  "japan|吉田村(榛原, 靜岡縣)": "n-jpt-yoshida-22",
+  "japan|足尾町(上都賀, 栃木縣)": "n-jpt-ashio-09",
+  "japan|小松島町(勝浦, 德島縣)": "n-jpt-komatsushima-36",
+  "japan|西條町(新居, 愛媛縣)": "n-jpt-saijo-38",
+  "japan|美深町(上川, 北海道)": "n-jpt-bifuka-01",
+  "japan|小坂町(鹿角, 秋田縣)": "n-jpt-kosaka-05",
+  "japan|柳井町(玖珂, 山口縣)": "n-jpt-yanai-35",
+  "japan|永山村(上川, 北海道)": "n-jpt-nagayama-01",
+  "japan|足立村(企救, 福岡縣)": "n-jpt-adachi-40",
+  "japan|武藏野村(北多摩, 東京府)": "n-jpt-musashino-13",
+  "japan|知覽村(川邊, 鹿兒島縣)": "n-jpt-chiran-46",
+  "japan|日暮里町(北豐島, 東京府)": "n-jpt-nippori-13",
+  "japan|上山町(南村山, 山形縣)": "n-jpt-kaminoyama-06",
+  "japan|西串良村(肝屬, 鹿兒島縣)": "n-jpt-nishi-kushira-46",
+  "japan|石岡町(新治, 茨城縣)": "n-jpt-ishioka-08",
+  "japan|深草町(紀伊, 京都府)": "n-jpt-fukakusa-26",
+  "japan|忍町(北埼玉, 埼玉縣)": "n-jpt-oshi-11",
+  "japan|二瀨村(嘉穗, 福岡縣)": "n-jpt-futase-40",
+  "japan|喜久村(揖宿, 鹿兒島縣)": "n-jpt-x559c4e45-46",
+  "japan|西巢鴨町(北豐島, 東京府)": "n-jpt-nishisugamo-13",
+  "japan|南千住町(北豐島, 東京府)": "n-jpt-minamisenju-13",
+  "japan|長田村(安倍, 靜岡縣)": "n-jpt-osada-22",
+  "japan|平戶町(北松浦, 長崎縣)": "n-jpt-hirado-42",
+  "japan|中城村(中頭, 沖繩縣)": "n-jpt-nakagusuku-47",
+  "japan|濱田町(那賀, 島根縣)": "n-jpt-hamada-32",
+  "japan|小諸町(北佐久, 長野縣)": "n-jpt-komoro-20",
+  "japan|萬世町(川邊, 鹿兒島縣)": "n-jpt-bansei-46",
+  "japan|明治村(碧海, 愛知縣)": "n-jpt-meiji-23",
+  "japan|玉島町(淺口, 岡山縣)": "n-jpt-tamashima-33",
+  "japan|浦賀町(三浦, 神奈川縣)": "n-jpt-uraga-14",
+  "japan|濱寺町(泉北, 大阪府)": "n-jpt-hamadera-27",
+  "japan|名寄町(上川, 北海道)": "n-jpt-nayoro-01",
+  "japan|秦野町(中, 神奈川縣)": "n-jpt-hadano-14",
+  "japan|大崎町(荏原, 東京府)": "n-jpt-osaki-13",
+  "japan|古河町(猿島, 茨城縣)": "n-jpt-koga-08",
+  "japan|御坊町(日高, 和歌山縣)": "n-jpt-gobo-30",
+  "japan|萩町(阿武, 山口縣)": "n-jpt-hagi-35",
+  "japan|高城村(北諸縣, 宮崎縣)": "n-jpt-takajo-45",
+  "japan|小祿村(島尻, 沖繩縣)": "n-jpt-oroku-47",
+  "japan|板橋町(北豐島, 東京府)": "n-jpt-itabashi-13",
+  "japan|落合町(豐多摩, 東京府)": "n-jpt-ochiai-13",
+  "japan|江別町(石狩, 北海道)": "n-jpt-ebetsu-01",
+  "japan|御影町(兵庫, 兵庫縣)": "n-jpt-mikage-28",
+  "japan|日光町(上都賀, 栃木縣)": "n-jpt-nikko-09",
+  "japan|尾鷲町(北牟婁, 三重縣)": "n-jpt-owase-24",
+  "japan|倉吉町(東伯, 鳥取縣)": "n-jpt-kurayoshi-31",
+  "japan|西有賀村(南高來, 長崎縣)": "n-jpt-nishi-ariga-42",
+  "japan|田沼町(安蘇, 栃木縣)": "n-jpt-tanuma-09",
+  "japan|龍鄕村(大島, 鹿兒島縣)": "n-jpt-tatsugo-46",
+  "japan|澁川町(群馬, 群馬縣)": "n-jpt-shibukawa-10",
+  "japan|燒津町(志太, 靜岡縣)": "n-jpt-yaizu-22",
+  "japan|末吉町(曾於, 鹿兒島縣)": "n-jpt-sueyoshi-46",
+  "japan|芦別村(空知, 北海道)": "n-jpt-ashibetsu-01",
+  "japan|二川町(渥美, 愛知縣)": "n-jpt-futagawa-23",
+  "japan|丹波市町(山邊, 奈良縣)": "n-jpt-tanbaichi-29",
+  "japan|松坂町(飯南, 三重縣)": "n-jpt-matsusaka-24",
+  "japan|柏崎町(刈羽, 新潟縣)": "n-jpt-kashiwazaki-15",
+  "japan|豐平町(石狩, 北海道)": "n-jpt-toyohira-01",
+  "japan|輪島町(鳳至, 石川縣)": "n-jpt-wajima-17",
+  "japan|幕別村(河西, 北海道)": "n-jpt-makubetsu-01",
+  "japan|蒲生村(姶良, 鹿兒島縣)": "n-jpt-kamo-46",
+  "japan|玉川村(荏原, 東京府)": "n-jpt-tamagawa-13",
+  "japan|千住町(南足立, 東京府)": "n-jpt-senju-13",
+  "japan|飯能町(入間, 埼玉縣)": "n-jpt-hanno-11",
+  "japan|吾嬬町(南葛飾, 東京府)": "n-jpt-azuma-13",
+  "japan|山科村(宇治, 京都府)": "n-jpt-yamashina-26",
+  "japan|精道村(兵庫, 兵庫縣)": "n-jpt-seido-28",
+  "japan|新入村(鞍手, 福岡縣)": "n-jpt-shin-nyu-40",
+  "japan|赤穗村(上伊那, 長野縣)": "n-jpt-akaho-20",
+  "japan|加茂名町(名東, 德島縣)": "n-jpt-kamona-36",
+  "japan|三方村(大島, 鹿兒島縣)": "n-jpt-sanpo-46",
+  "japan|古川町(志田, 宮城縣)": "n-jpt-furukawa-04",
+  "japan|保土ヶ谷町(橘樹, 神奈川縣)": "n-jpt-hodogaya-14",
+  "japan|吉野村(鹿兒島, 鹿兒島縣)": "n-jpt-yoshino-46",
+  "japan|大曲町(仙北, 秋田縣)": "n-jpt-omagari-05",
+  "japan|北谷村(中頭, 沖繩縣)": "n-jpt-chatan-47",
+  "japan|三河島町(北豐島, 東京府)": "n-jpt-mikawashima-13",
+  "japan|增毛町(留萌, 北海道)": "n-jpt-mashike-01",
+  "japan|藤澤町(高座, 神奈川縣)": "n-jpt-fujisawa-14",
+  "japan|八代町(八代, 熊本縣)": "n-jpt-yatsushiro-43",
+  "japan|宮田村(鞍手, 福岡縣)": "n-jpt-miyata-40",
+  "japan|富洲原町(三重, 三重縣)": "n-jpt-tomisuhara-24",
+  "japan|富江町(南松浦, 長崎縣)": "n-jpt-tomie-42",
+  "japan|高濱町(碧海, 愛知縣)": "n-jpt-takahama-23",
+  "japan|內鄕村(石城, 福島縣)": "n-jpt-uchigo-07",
+  "japan|西國分村(姶良, 鹿兒島縣)": "n-jpt-nishi-kokubu-46",
+  "japan|三股村(北諸縣, 宮崎縣)": "n-jpt-mimata-45",
+  "japan|水俣町(葦北, 熊本縣)": "n-jpt-minamata-43",
+  "japan|留萌町(留萌, 北海道)": "n-jpt-rumoi-01",
+  "japan|綾部町(何鹿, 京都府)": "n-jpt-ayabe-26",
+  "japan|豐田村(安倍, 靜岡縣)": "n-jpt-toyoda-22",
+  "japan|加茂町(南蒲原, 新潟縣)": "n-jpt-kamo-15",
+  "japan|諫早町(北高來, 長崎縣)": "n-jpt-isahaya-42",
+  "japan|田島町(橘樹, 神奈川縣)": "n-jpt-tajima-14",
+  "japan|中郡宇村(鹿兒島, 鹿兒島縣)": "n-jpt-x4e2d90e1-46",
+  "japan|新發田町(北蒲原, 新潟縣)": "n-jpt-shibata-15",
+  "japan|足柄村(足柄下, 神奈川縣)": "n-jpt-ashigara-14",
+  "japan|津島町(海部, 愛知縣)": "n-jpt-tsushima-23",
+  "japan|寒河江町(西村山, 山形縣)": "n-jpt-sagae-06",
+  "japan|新舞鶴町(加佐, 京都府)": "n-jpt-shin-maizuru-26",
+  "japan|大島町(南葛飾, 東京府)": "n-jpt-ojima-13",
+  "japan|田浦町(三浦, 神奈川縣)": "n-jpt-taura-14",
+  "japan|東方村(大島, 鹿兒島縣)": "n-jpt-higashikata-46",
+  "japan|下諏訪町(諏訪, 長野縣)": "n-jpt-shimosuwa-20",
+  "japan|喜界村(大島, 鹿兒島縣)": "n-jpt-kikai-46",
+  "japan|小牧町(東春日井, 愛知縣)": "n-jpt-komaki-23",
+  "japan|六甲村(兵庫, 兵庫縣)": "n-jpt-rokko-28",
+  "japan|小松町(能美, 石川縣)": "n-jpt-komatsu-17",
+  "japan|北方村(杵島, 佐賀縣)": "n-jpt-kitagata-41",
+  "japan|茂木町(西彼杵, 長崎縣)": "n-jpt-mogi-42",
+  "japan|土崎港町(南秋田, 秋田縣)": "n-jpt-tsuchizakiminato-05",
+  "japan|余市町(上川, 北海道)": "n-jpt-yoichi-01",
+  "japan|西灘村(兵庫, 兵庫縣)": "n-jpt-nishinada-28",
+  "japan|笠岡町(小田, 岡山縣)": "n-jpt-kasaoka-33",
+  "japan|遠輕村(網走, 北海道)": "n-jpt-engaru-01",
+  "japan|千駄ヶ谷町(豐多摩, 東京府)": "n-jpt-sendagaya-13",
+  "japan|大久保町(豐多摩, 東京府)": "n-jpt-okubo-13",
+  "japan|芽室村(河西, 北海道)": "n-jpt-memuro-01",
+  "japan|夕張町(空知, 北海道)": "n-jpt-yubari-01",
+  "japan|羽北村(國頭, 沖繩縣)": "n-jpt-x7fbd5317-47",
+  "japan|西南方村(川邊, 鹿兒島縣)": "n-jpt-x897f5357-46",
+  "japan|大里村(島尻, 沖繩縣)": "n-jpt-ozato-47",
+  "japan|上野町(阿山, 三重縣)": "n-jpt-ueno-24",
+  "japan|羽田町(荏原, 東京府)": "n-jpt-haneda-13",
+  "japan|阿賀町(賀茂, 廣島縣)": "n-jpt-aga-34",
+  "japan|五泉町(中蒲原, 新潟縣)": "n-jpt-gosen-15",
+  "japan|善通寺町(仲多度, 香川縣)": "n-jpt-zentsuji-37",
+  "japan|國頭村(國頭, 沖繩縣)": "n-jpt-kunigami-47",
+  "japan|稻築村(嘉穗, 福岡縣)": "n-jpt-inatsuki-40",
+  "japan|好間村(石城, 福島縣)": "n-jpt-yoshima-07",
+  "japan|湊町(三戶, 青森縣)": "n-jpt-minato-02",
+  "japan|谷山町(鹿兒島, 鹿兒島縣)": "n-jpt-taniyama-46",
+  "japan|枕崎町(川邊, 鹿兒島縣)": "n-jpt-makurazaki-46",
+  "japan|沖水村(北諸縣, 宮崎縣)": "n-jpt-okimizu-45",
+  "japan|音更村(河西, 北海道)": "n-jpt-otofuke-01",
+  "japan|伊仙村(大島, 鹿兒島縣)": "n-jpt-isen-46",
+  "japan|劍淵村(上川, 北海道)": "n-jpt-kenbuchi-01",
+  "japan|館林町(邑樂, 群馬縣)": "n-jpt-tatebayashi-10",
+  "japan|東大野村(大野, 大分縣)": "n-jpt-higashi-ono-44",
+  "japan|舉母町(西加茂, 愛知縣)": "n-jpt-koromo-23",
+  "japan|浦安町(東葛飾, 千葉縣)": "n-jpt-urayasu-12",
+  "japan|大崎村(曾於, 鹿兒島縣)": "n-jpt-osaki-46",
+  "japan|直江津町(中頸城, 新潟縣)": "n-jpt-naoetsu-15",
+  "japan|岩見澤町(空知, 北海道)": "n-jpt-iwamizawa-01",
+  "japan|大宮町(北足立, 埼玉縣)": "n-jpt-omiya-11",
+  "japan|池上村(荏原, 東京府)": "n-jpt-ikegami-13",
+  "japan|高師町(渥美, 愛知縣)": "n-jpt-takashi-23",
+  "japan|黑江町(海草, 和歌山縣)": "n-jpt-kuroe-30",
+  "japan|那須村(那須, 栃木縣)": "n-jpt-nasu-09",
+  "japan|富士見村(勢多, 群馬縣)": "n-jpt-fujimi-10",
+  "japan|龜崎町(知多, 愛知縣)": "n-jpt-kamezaki-23",
+  "japan|高崎村(北諸縣, 宮崎縣)": "n-jpt-takazaki-45",
+  "japan|野方町(豐多摩, 東京府)": "n-jpt-nogata-13",
+  "japan|小山町(駿東, 靜岡縣)": "n-jpt-oyama-22",
+  "japan|豐岡町(城崎, 兵庫縣)": "n-jpt-toyooka-28",
+  "japan|寺島町(南葛飾, 東京府)": "n-jpt-terajima-13",
+  "japan|飯野村(西諸縣, 宮崎縣)": "n-jpt-iino-45",
+  "japan|伊達町(膽振, 北海道)": "n-jpt-date-01",
+  "japan|嚴木村(東松浦, 佐賀縣)": "n-jpt-kyuragi-41",
+  "japan|瑞穗村(南都留, 山梨縣)": "n-jpt-mizuho-19",
+  "japan|伊那町(上伊那, 長野縣)": "n-jpt-ina-20",
+  "japan|名護町(國頭, 沖繩縣)": "n-jpt-nago-47",
+  "japan|喜多方町(耶麻, 福島縣)": "n-jpt-kitakata-07",
+  "japan|龜田町(中蒲原, 新潟縣)": "n-jpt-kameda-15",
+  "japan|顯娃村(揖宿, 鹿兒島縣)": "n-jpt-x986f5a03-46",
+  "japan|神樂村(上川, 北海道)": "n-jpt-kagura-01",
+  "japan|本庄町(兒玉, 埼玉縣)": "n-jpt-honjo-11",
+  "japan|世田谷町(荏原, 東京府)": "n-jpt-setagaya-13",
+  "japan|龜山町(鈴鹿, 三重縣)": "n-jpt-kameyama-24",
+  "japan|今市町(上都賀, 栃木縣)": "n-jpt-imaichi-09",
+  "japan|隈之城村(薩摩, 鹿兒島縣)": "n-jpt-kumanojo-46",
+  "japan|伊勢崎町(佐波, 群馬縣)": "n-jpt-isesaki-10",
+  "japan|水澤町(膽澤, 岩手縣)": "n-jpt-mizusawa-03",
+  "japan|多治見町(土岐, 岐阜縣)": "n-jpt-tajimi-21",
+  "japan|富高町(西臼杵, 宮崎縣)": "n-jpt-tomitaka-45",
+  "japan|鹽釜町(宮城, 宮城縣)": "n-jpt-shiogama-04",
+  "japan|城邊村(宮古, 沖繩縣)": "n-jpt-gusukube-47",
+  "japan|桂川村(嘉穗, 福岡縣)": "n-jpt-keisen-40",
+  "japan|箕島町(有田, 和歌山縣)": "n-jpt-minoshima-30",
+  "japan|本部村(國頭, 沖繩縣)": "n-jpt-motobu-47",
+  "japan|馬込村(荏原, 東京府)": "n-jpt-magome-13",
+  "japan|平町(石城, 福島縣)": "n-jpt-taira-07",
+  "japan|白石町(刈田, 宮城縣)": "n-jpt-shiroishi-04",
+  "japan|見附町(南蒲原, 新潟縣)": "n-jpt-mitsuke-15",
+  "japan|犬山町(丹羽, 愛知縣)": "n-jpt-inuyama-23",
+  "japan|大根占村(肝屬, 鹿兒島縣)": "n-jpt-onejime-46",
+  "japan|茅ヶ崎町(高座, 神奈川縣)": "n-jpt-chigasaki-14",
+  "japan|中野町(豐多摩, 東京府)": "n-jpt-nakano-13",
+  "japan|和泊村(大島, 鹿兒島縣)": "n-jpt-wadomari-46",
+  "japan|美里村(中頭, 沖繩縣)": "n-jpt-misato-47",
+  "japan|龜津村(大島, 鹿兒島縣)": "n-jpt-kametsu-46",
+  "japan|岩內町(後志, 北海道)": "n-jpt-iwanai-01",
+  "japan|歌志內村(空知, 北海道)": "n-jpt-utashinai-01",
+  "japan|阿久根町(出水, 鹿兒島縣)": "n-jpt-akune-46",
+  "japan|伏木町(射水, 富山縣)": "n-jpt-fushiki-16",
+  "japan|橫手町(平鹿, 秋田縣)": "n-jpt-yokote-05",
+  "japan|石垣村(八重山, 沖繩縣)": "n-jpt-ishigaki-47",
+  "japan|具志川村(中頭, 沖繩縣)": "n-jpt-gushikawa-47",
+  "japan|小山町(下都賀, 栃木縣)": "n-jpt-oyama-09",
+  "japan|武生町(南條, 福井縣)": "n-jpt-takefu-18",
+  "japan|十津川村(吉野, 奈良縣)": "n-jpt-totsukawa-29",
+  "japan|當別村(石狩, 北海道)": "n-jpt-tobetsu-01",
+  "japan|鹿屋町(肝屬, 鹿兒島縣)": "n-jpt-kanoya-46",
+  "japan|志布志町(曾於, 鹿兒島縣)": "n-jpt-shibushi-46",
+  "japan|川合村(河西, 北海道)": "n-jpt-kawai-01",
+  "japan|森町(渡島, 北海道)": "n-jpt-mori-01",
+  "japan|蒲郡町(寶飯, 愛知縣)": "n-jpt-gamagori-23",
+  "japan|大和村(山門, 福岡縣)": "n-jpt-yamato-40",
+  "japan|山口村(北松浦, 長崎縣)": "n-jpt-yamaguchi-42",
+  "japan|苫小牧町(膽振, 北海道)": "n-jpt-tomakomai-01",
+  "japan|和田堀內村(豐多摩, 東京府)": "n-jpt-wadaboriuchi-13",
+  "japan|大口町(伊佐, 鹿兒島縣)": "n-jpt-okuchi-46",
+  "japan|野田町(東葛飾, 千葉縣)": "n-jpt-noda-12",
+  "japan|坂出町(綾歌, 香川縣)": "n-jpt-sakaide-37",
+  "japan|小松川町(南葛飾, 東京府)": "n-jpt-komatsugawa-13",
+  "japan|磐崎村(石城, 福島縣)": "n-jpt-iwasaki-07",
+  "japan|湊町(那珂, 茨城縣)": "n-jpt-minato-08",
+  "japan|大井町(荏原, 東京府)": "n-jpt-oi-13",
+  "japan|稚內町(宗谷, 北海道)": "n-jpt-wakkanai-01",
+  "japan|長崎村(北豐島, 東京府)": "n-jpt-nagasaki-13",
+  "japan|銀水村(三池, 福岡縣)": "n-jpt-ginsui-40",
+  "japan|代々幡町(豐多摩, 東京府)": "n-jpt-yoyohata-13",
+  "japan|蒲田町(荏原, 東京府)": "n-jpt-kamata-13",
+  "japan|讀谷山村(中頭, 沖繩縣)": "n-jpt-yomitanzan-47",
+  "japan|日宇村(東彼杵, 長崎縣)": "n-jpt-hiu-42",
+  "japan|垂水町(肝屬, 鹿兒島縣)": "n-jpt-tarumizu-46",
+  "japan|白河町(西白河, 福島縣)": "n-jpt-shirakawa-07",
+  "japan|鳥栖町(三養基, 佐賀縣)": "n-jpt-tosu-41",
+  "japan|江田島村(安藝, 廣島縣)": "n-jpt-etajima-34",
+  "japan|助川町(多賀, 茨城縣)": "n-jpt-sukegawa-08",
+  "japan|船津町(吉城, 岐阜縣)": "n-jpt-funatsu-21",
+  "japan|高砂町(加古, 兵庫縣)": "n-jpt-takasago-28",
+  "japan|田名部町(下北, 青森縣)": "n-jpt-tanabu-02",
+  "japan|本銚子町(海上, 千葉縣)": "n-jpt-honchoshi-12",
+  "japan|岩國町(玖珂, 山口縣)": "n-jpt-iwakuni-35",
+  "japan|城山村(河內, 栃木縣)": "n-jpt-shiroyama-09",
+  "japan|小林町(西諸縣, 宮崎縣)": "n-jpt-kobayashi-45",
+  "japan|磯濱町(東茨城, 茨城縣)": "n-jpt-isohama-08",
+  "japan|垂水村(明石, 兵庫縣)": "n-jpt-tarumi-28",
+  "japan|佐野町(泉南, 大阪府)": "n-jpt-sano-27",
+  "japan|野邊地町(上北, 青森縣)": "n-jpt-noheji-02",
+  "japan|山田町(嘉穗, 福岡縣)": "n-jpt-yamada-40",
+  "japan|氷見町(氷見, 富山縣)": "n-jpt-himi-16",
+  "japan|掛川町(小笠, 靜岡縣)": "n-jpt-kakegawa-22",
+  "japan|八街町(印旛, 千葉縣)": "n-jpt-yachimata-12",
+  "japan|飾磨町(飾磨, 兵庫縣)": "n-jpt-shikama-28",
+  "japan|砂町(南葛飾, 東京府)": "n-jpt-sunamachi-13",
+  "japan|滑川町(中新川, 富山縣)": "n-jpt-namerikawa-16",
+  "japan|田原町(渥美, 愛知縣)": "n-jpt-tahara-23",
+  "japan|日田町(日田, 大分縣)": "n-jpt-hita-44",
+  "japan|新湊町(射水, 富山縣)": "n-jpt-shinminato-16",
+  "japan|伊那富村(上伊那, 長野縣)": "n-jpt-inatomi-20",
+  "japan|伊集院町(日置, 鹿兒島縣)": "n-jpt-ijuin-46",
+  "japan|七尾町(鹿島, 石川縣)": "n-jpt-nanao-17",
+  "japan|知名村(大島, 鹿兒島縣)": "n-jpt-chinna-46",
+  "japan|尾久町(北豐島, 東京府)": "n-jpt-oku-13",
+  "japan|廣村(賀茂, 廣島縣)": "n-jpt-hiro-34",
+  "japan|糸田村(田川, 福岡縣)": "n-jpt-itoda-40",
+  "japan|唐津村(東松浦, 佐賀縣)": "n-jpt-karatsu-41",
+  "japan|中種子村(熊毛, 鹿兒島縣)": "n-jpt-naka-tane-46",
+  "japan|碑衾村(荏原, 東京府)": "n-jpt-hibusuma-13",
+  "japan|新庄町(最上, 山形縣)": "n-jpt-shinjo-06",
+  "japan|下甑村(薩摩, 鹿兒島縣)": "n-jpt-shimo-koshiki-46",
+  "japan|士別町(上川, 北海道)": "n-jpt-shibetsu-01",
+  "japan|幸袋町(嘉穗, 福岡縣)": "n-jpt-kobukuro-40",
+  "japan|松原町(多賀, 茨城縣)": "n-jpt-matsubara-08",
+  "japan|宮古町(下閉伊, 岩手縣)": "n-jpt-miyako-03",
+  "japan|駒澤町(荏原, 東京府)": "n-jpt-komazawa-13",
+  "japan|魚津町(下新川, 富山縣)": "n-jpt-uozu-16",
+  "japan|品川町(荏原, 東京府)": "n-jpt-shinagawa-13",
+  "japan|安城町(碧海, 愛知縣)": "n-jpt-anjo-23",
+  "japan|刈谷町(碧海, 愛知縣)": "n-jpt-kariya-23",
+  "japan|祖父江町(中島, 愛知縣)": "n-jpt-sobue-23",
+  "japan|大森町(荏原, 東京府)": "n-jpt-omori-13",
+  "japan|向島西村(御調, 廣島縣)": "n-jpt-mukoshima-nishi-34",
+  "japan|方城村(田川, 福岡縣)": "n-jpt-hojo-40",
+  "japan|勝野村(鞍手, 福岡縣)": "n-jpt-katsuno-40",
+  "japan|大田原町(那須, 栃木縣)": "n-jpt-otawara-09",
+  "japan|倶知安町(後志, 北海道)": "n-jpt-kutchan-01",
+  "japan|津田沼町(千葉, 千葉縣)": "n-jpt-tsudanuma-12",
+  "japan|王子町(北豐島, 東京府)": "n-jpt-oji-13",
+  "japan|須坂町(上高井, 長野縣)": "n-jpt-suzaka-20",
+  "japan|本田村(南葛飾, 東京府)": "n-jpt-honda-13",
+  "japan|伊敷村(鹿兒島, 鹿兒島縣)": "n-jpt-ishiki-46",
+  "japan|北掃守村(泉南, 大阪府)": "n-jpt-kitakamori-27",
+  "japan|氣仙沼町(本吉, 宮城縣)": "n-jpt-kesennuma-04",
+  "japan|蟹江町(海部, 愛知縣)": "n-jpt-kanie-23",
+  "japan|企救町(企救, 福岡縣)": "n-jpt-kiku-40",
+  "japan|後藤寺町(田川, 福岡縣)": "n-jpt-gotoji-40",
+  "japan|中舞鶴町(加佐, 京都府)": "n-jpt-naka-maizuru-26",
+  "japan|成岩町(知多, 愛知縣)": "n-jpt-narawa-23",
+  "japan|角田村(空知, 北海道)": "n-jpt-kakuda-01",
+  "japan|富良野町(上川, 北海道)": "n-jpt-furano-01",
+  "japan|隅田町(南葛飾, 東京府)": "n-jpt-sumida-13",
+  "japan|三原町(御調, 廣島縣)": "n-jpt-mihara-34",
+  "japan|伊田村(田川, 福岡縣)": "n-jpt-ida-40",
+  "japan|入新井町(荏原, 東京府)": "n-jpt-iriarai-13",
+  "japan|寺泊町(三島, 新潟縣)": "n-jpt-teradomari-15",
+  "japan|澁谷町(豐多摩, 東京府)": "n-jpt-shibuya-13",
+  "japan|斜里村(網走, 北海道)": "n-jpt-shari-01",
+  "japan|吹田町(三島, 大阪府)": "n-jpt-suita-27",
+  "japan|倉橋島村(安藝, 廣島縣)": "n-jpt-kurahashijima-34",
+  "japan|住吉村(兵庫, 兵庫縣)": "n-jpt-sumiyoshi-28",
+  "japan|瀧川町(空知, 北海道)": "n-jpt-takikawa-01",
+  "japan|山川村(揖宿, 鹿兒島縣)": "n-jpt-yamakawa-46",
+  "japan|加治木町(姶良, 鹿兒島縣)": "n-jpt-kajiki-46",
+  "japan|北小國村(阿蘇, 熊本縣)": "n-jpt-kita-oguni-43",
+  "japan|三笠山村(空知, 北海道)": "n-jpt-mikasayama-01",
+  "japan|駛馬村(三池, 福岡縣)": "n-jpt-hayame-40",
+  "japan|杉並町(豐多摩, 東京府)": "n-jpt-suginami-13",
+  "japan|起町(中島, 愛知縣)": "n-jpt-okoshi-23",
+  "japan|砂川町(空知, 北海道)": "n-jpt-sunagawa-01",
+  "japan|香月村(遠賀, 福岡縣)": "n-jpt-katsuki-40",
+  "japan|米ノ津町(出水, 鹿兒島縣)": "n-jpt-komenotsu-46",
+  "japan|名瀨町(大島, 鹿兒島縣)": "n-jpt-nase-46",
+  "japan|北種子村(熊毛, 鹿兒島縣)": "n-jpt-kita-tane-46",
+  "japan|宮津町(輿謝, 京都府)": "n-jpt-miyazu-26",
+  "japan|新津町(中蒲原, 新潟縣)": "n-jpt-niitsu-15",
+  "japan|須賀川町(岩瀨, 福島縣)": "n-jpt-sukagawa-07",
+  "japan|與那城村(中頭, 沖繩縣)": "n-jpt-yonashiro-47",
+  "japan|姪濱町(早良, 福岡縣)": "n-jpt-meinohama-40",
+  "japan|須馬村(中, 神奈川縣)": "n-jpt-suma-14",
+  "japan|湯澤町(雄勝, 秋田縣)": "n-jpt-yuzawa-05",
+  "japan|土浦町(新治, 茨城縣)": "n-jpt-tsuchiura-08",
+  "japan|岩淵町(北豐島, 東京府)": "n-jpt-iwabuchi-13",
+  "japan|三島町(田方, 靜岡縣)": "n-jpt-mishima-22",
+  "japan|島田町(志太, 靜岡縣)": "n-jpt-shimada-22",
+  "japan|木瀨村(勢多, 群馬縣)": "n-jpt-kise-10",
+  "japan|西尾町(幡豆, 愛知縣)": "n-jpt-nishio-23",
+  "japan|上諏訪町(諏訪, 長野縣)": "n-jpt-kamisuwa-20",
+  "japan|松島村(西彼杵, 長崎縣)": "n-jpt-matsushima-42",
+  "japan|瀨高町(山門, 福岡縣)": "n-jpt-setaka-40",
+  "japan|結城町(結城, 茨城縣)": "n-jpt-yuki-08",
+  "japan|上磯町(渡島, 北海道)": "n-jpt-kamiiso-01",
+  "japan|指宿村(揖宿, 鹿兒島縣)": "n-jpt-ibusuki-46",
+  "japan|上富良野村(上川, 北海道)": "n-jpt-kamifurano-01",
+  "japan|財部村(曾於, 鹿兒島縣)": "n-jpt-takarabe-46",
+  "japan|連島町(淺口, 岡山縣)": "n-jpt-tsurajima-33",
+  "japan|平塚村(荏原, 東京府)": "n-jpt-hiratsuka-13",
+  "japan|相知村(東松浦, 佐賀縣)": "n-jpt-ochi-41",
+  "japan|長府町(豐浦, 山口縣)": "n-jpt-chofu-35",
+  "japan|大里村(安倍, 靜岡縣)": "n-jpt-ozato-22",
+  "japan|藤枝町(志太, 靜岡縣)": "n-jpt-fujieda-22",
+  "japan|谷地町(西村山, 山形縣)": "n-jpt-yachi-06",
+  "japan|西原村(中頭, 沖繩縣)": "n-jpt-nishihara-47",
+  "japan|美瑛村(上川, 北海道)": "n-jpt-biei-01",
+  "japan|能代港町(山本, 秋田縣)": "n-jpt-noshirominato-05",
+  "japan|佐賀關町(北海部, 大分縣)": "n-jpt-saganoseki-44",
+  "japan|高山村(肝屬, 鹿兒島縣)": "n-jpt-koyama-46",
+  "japan|丸子町(小縣, 長野縣)": "n-jpt-maruko-20",
+  "japan|牛海町(天草, 熊本縣)": "n-jpt-x725b6d77-43",
+  "japan|仁保村(安藝, 廣島縣)": "n-jpt-niho-34",
+  "japan|今津町(兵庫, 兵庫縣)": "n-jpt-imazu-28",
+  "japan|臼杵町(北海部, 大分縣)": "n-jpt-usuki-44",
+  "japan|中之島村(南蒲原, 新潟縣)": "n-jpt-nakanoshima-15",
+  "japan|崎戶村(西彼杵, 長崎縣)": "n-jpt-sakito-42",
+  "japan|志免村(糟屋, 福岡縣)": "n-jpt-shime-40",
+  "japan|浦添村(中頭, 沖繩縣)": "n-jpt-urasoe-47",
+  "japan|加納町(稻葉, 岐阜縣)": "n-jpt-kano-21",
+  "japan|小田原町(足柄下, 神奈川縣)": "n-jpt-odawara-14",
+  "japan|添田町(田川, 福岡縣)": "n-jpt-soeda-40",
+  "japan|宜野灣村(中頭, 沖繩縣)": "n-jpt-ginowan-47",
+  "japan|網走町(網走, 北海道)": "n-jpt-abashiri-01",
+  "japan|伊丹町(川邊, 兵庫縣)": "n-jpt-itami-28",
+  "japan|恒富村(西臼杵, 宮崎縣)": "n-jpt-tsunetomi-45",
+  "japan|沼田町(利根, 群馬縣)": "n-jpt-numata-10",
+  "japan|八雲町(渡島, 北海道)": "n-jpt-yakumo-01",
+  "japan|本莊町(由利, 秋田縣)": "n-jpt-honjo-05",
+  "japan|穗波村(嘉穗, 福岡縣)": "n-jpt-honami-40",
+  "japan|新十津川村(空知, 北海道)": "n-jpt-shintotsukawa-01",
+  "japan|湯本町(石城, 福島縣)": "n-jpt-yumoto-07",
+  "japan|福和山町(天田, 京都府)": "n-jpt-x798f548c-26",
+  "japan|板倉村(中頸城, 新潟縣)": "n-jpt-itakura-15",
+  "japan|下湧別村(網走, 北海道)": "n-jpt-shimoyubetsu-01",
+  "japan|福江町(渥美, 愛知縣)": "n-jpt-fukue-23",
+  "japan|大任村(田川, 福岡縣)": "n-jpt-x59274efb-40",
+  "japan|平良町(宮古, 沖繩縣)": "n-jpt-hirara-47",
+  "japan|龜戶町(南葛飾, 東京府)": "n-jpt-kameido-13",
+  "japan|水田村(八女, 福岡縣)": "n-jpt-mizuta-40",
+  "japan|大野町(大野, 福井縣)": "n-jpt-ono-18",
+  "japan|三崎町(三浦, 神奈川縣)": "n-jpt-misaki-14",
+  "japan|串木野村(日置, 鹿兒島縣)": "n-jpt-kushikino-46",
+  "japan|音戶町(安藝, 廣島縣)": "n-jpt-ondo-34",
+  "japan|川崎村(田川, 福岡縣)": "n-jpt-kawasaki-40",
+  "japan|天城村(大島, 鹿兒島縣)": "n-jpt-amagi-46",
+  "japan|川邊町(川邊, 鹿兒島縣)": "n-jpt-kawanabe-46",
+  "japan|三篠町(安佐, 廣島縣)": "n-jpt-misasa-34",
+  "japan|東市來村(日置, 鹿兒島縣)": "n-jpt-higashi-ichiki-46",
+  "japan|平野村(諏訪, 長野縣)": "n-jpt-hirano-20",
+  "japan|長濱町(阪田, 滋賀縣)": "n-jpt-nagahama-25",
+  "japan|大町村(杵島, 佐賀縣)": "n-jpt-omachi-41",
+  "japan|矢作町(碧海, 愛知縣)": "n-jpt-yahagi-23",
+  "japan|小田村(川邊, 兵庫縣)": "n-jpt-oda-28",
+  "japan|野付牛町(網走, 北海道)": "n-jpt-notsukeushi-01",
+  "japan|堅粕町(筑紫, 福岡縣)": "n-jpt-katakasu-40",
+  "japan|大槌町(上閉伊, 岩手縣)": "n-jpt-otsuchi-03",
+  "japan|島原町(南高來, 長崎縣)": "n-jpt-shimabara-42",
+  "japan|秩父町(秩父, 埼玉縣)": "n-jpt-chichibu-11",
+  "japan|東旭川村(上川, 北海道)": "n-jpt-higashiasahikawa-01",
+  "japan|觀音寺町(三豐, 香川縣)": "n-jpt-kan-onji-37",
+  "japan|小野田町(厚狹, 山口縣)": "n-jpt-onoda-35",
+  "japan|三津濱町(溫泉, 愛媛縣)": "n-jpt-mitsuhama-38",
+  "japan|笠利村(大島, 鹿兒島縣)": "n-jpt-kasari-46",
+  "japan|宮之城町(薩摩, 鹿兒島縣)": "n-jpt-miyanojo-46",
+  "japan|佐伯町(南海部, 大分縣)": "n-jpt-saiki-44",
+  "japan|門川村(西臼杵, 宮崎縣)": "n-jpt-kadogawa-45",
+  "japan|下館町(眞壁, 茨城縣)": "n-jpt-shimodate-08",
+  "japan|所澤町(入間, 埼玉縣)": "n-jpt-tokorozawa-11",
+  "japan|伊東町(田方, 靜岡縣)": "n-jpt-ito-22",
+  "japan|佐野町(安蘇, 栃木縣)": "n-jpt-sano-09",
+  "japan|長沼村(空知, 北海道)": "n-jpt-naganuma-01",
+  "japan|美幌町(網走, 北海道)": "n-jpt-bihoro-01",
+  "japan|富岡町(北甘樂, 群馬縣)": "n-jpt-tomioka-10",
+  "japan|一色町(幡豆, 愛知縣)": "n-jpt-isshiki-23",
+  "japan|三橋村(山門, 福岡縣)": "n-jpt-mihashi-40",
+  "japan|木曾川町(葉栗, 愛知縣)": "n-jpt-kisogawa-23",
+  "japan|相良町(榛原, 靜岡縣)": "n-jpt-sagara-22",
+  "japan|稻澤町(中島, 愛知縣)": "n-jpt-inazawa-23",
+  "japan|眞知志村(島尻, 沖繩縣)": "n-jpt-x771e77e5-47",
+  "japan|庄內村(嘉穗, 福岡縣)": "n-jpt-shonai-40",
+  "japan|栗澤村(空知, 北海道)": "n-jpt-kurisawa-01",
+  "japan|牧園村(姶良, 鹿兒島縣)": "n-jpt-makizono-46",
+  "japan|鹿沼町(上都賀, 栃木縣)": "n-jpt-kanuma-09",
+  "japan|戶塚町(豐多摩, 東京府)": "n-jpt-totsuka-13",
+  "japan|中關町(佐波, 山口縣)": "n-jpt-nakaseki-35",
+  "japan|川岸村(諏訪, 長野縣)": "n-jpt-kawagishi-20",
+  "japan|彥島町(豐浦, 山口縣)": "n-jpt-hikoshima-35",
+  "japan|田邊町(西牟婁, 和歌山縣)": "n-jpt-tanabe-30",
+  "japan|防府町(佐波, 山口縣)": "n-jpt-hofu-35",
+  "japan|井荻村(豐多摩, 東京府)": "n-jpt-igusa-13"
  },
  "new": {
   "n-kr-ranan": {
@@ -6909,6 +7372,2778 @@
    "ja": "レバノン",
    "k": "country",
    "up": "world"
+  },
+  "n-jpt-toyohira-01": {
+   "en": "Toyohira-chō",
+   "ja": "豐平町",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-ebetsu-01": {
+   "en": "Ebetsu-chō",
+   "ja": "江別町",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-tobetsu-01": {
+   "en": "Tōbetsu-mura",
+   "ja": "當別村",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-iwamizawa-01": {
+   "en": "Iwamizawa-chō",
+   "ja": "岩見澤町",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-kurisawa-01": {
+   "en": "Kurisawa-mura",
+   "ja": "栗澤村",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-mikasayama-01": {
+   "en": "Mikasayama-mura",
+   "ja": "三笠山村",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-numagai-01": {
+   "en": "沼貝町",
+   "ja": "沼貝町",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-sunagawa-01": {
+   "en": "Sunagawa-chō",
+   "ja": "砂川町",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-takikawa-01": {
+   "en": "Takikawa-chō",
+   "ja": "瀧川町",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-utashinai-01": {
+   "en": "Utashinai-mura",
+   "ja": "歌志內村",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-ashibetsu-01": {
+   "en": "Ashibetsu-mura",
+   "ja": "芦別村",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-naganuma-01": {
+   "en": "Naganuma-mura",
+   "ja": "長沼村",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-kakuda-01": {
+   "en": "Kakuda-mura",
+   "ja": "角田村",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-yubari-01": {
+   "en": "Yūbari-chō",
+   "ja": "夕張町",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-shintotsukawa-01": {
+   "en": "Shin-Totsukawa-mura",
+   "ja": "新十津川村",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-higashiasahikawa-01": {
+   "en": "Higashi-Asahikawa-mura",
+   "ja": "東旭川村",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-kagura-01": {
+   "en": "Kagura-mura",
+   "ja": "神樂村",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-nagayama-01": {
+   "en": "Nagayama-mura",
+   "ja": "永山村",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-biei-01": {
+   "en": "Biei-mura",
+   "ja": "美瑛村",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-kamifurano-01": {
+   "en": "Kami-Furano-mura",
+   "ja": "上富良野村",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-furano-01": {
+   "en": "Furano-chō",
+   "ja": "富良野町",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-kenbuchi-01": {
+   "en": "Kenbuchi-mura",
+   "ja": "劍淵村",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-shibetsu-01": {
+   "en": "Shibetsu-chō",
+   "ja": "士別町",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-taki-01": {
+   "en": "Taki-mura",
+   "ja": "多寄村",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-nayoro-01": {
+   "en": "Nayoro-chō",
+   "ja": "名寄町",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-bifuka-01": {
+   "en": "Bifuka-chō",
+   "ja": "美深町",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-yoichi-01": {
+   "en": "Yoichi-chō",
+   "ja": "余市町",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-iwanai-01": {
+   "en": "Iwanai-chō",
+   "ja": "岩內町",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-kutchan-01": {
+   "en": "Kutchan-chō",
+   "ja": "倶知安町",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-kamiiso-01": {
+   "en": "Kamiiso-chō",
+   "ja": "上磯町",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-mori-01": {
+   "en": "Mori-machi",
+   "ja": "森町",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-yakumo-01": {
+   "en": "Yakumo-chō",
+   "ja": "八雲町",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-date-01": {
+   "en": "Date-chō",
+   "ja": "伊達町",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-tomakomai-01": {
+   "en": "Tomakomai-chō",
+   "ja": "苫小牧町",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-memuro-01": {
+   "en": "Memuro-mura",
+   "ja": "芽室村",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-otofuke-01": {
+   "en": "Otofuke-mura",
+   "ja": "音更村",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-makubetsu-01": {
+   "en": "Makubetsu-mura",
+   "ja": "幕別村",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-kawai-01": {
+   "en": "川合村",
+   "ja": "川合村",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-shitakara-01": {
+   "en": "舌辛村",
+   "ja": "舌辛村",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-abashiri-01": {
+   "en": "Abashiri-chō",
+   "ja": "網走町",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-bihoro-01": {
+   "en": "Bihoro-chō",
+   "ja": "美幌町",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-shari-01": {
+   "en": "Shari-mura",
+   "ja": "斜里村",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-notsukeushi-01": {
+   "en": "Notsukeushi-chō",
+   "ja": "野付牛町",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-engaru-01": {
+   "en": "Engaru-mura",
+   "ja": "遠輕村",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-shimoyubetsu-01": {
+   "en": "Shimo-Yūbetsu-mura",
+   "ja": "下湧別村",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-wakkanai-01": {
+   "en": "Wakkanai-chō",
+   "ja": "稚內町",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-mashike-01": {
+   "en": "Mashike-chō",
+   "ja": "增毛町",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-rumoi-01": {
+   "en": "Rumoi-chō",
+   "ja": "留萌町",
+   "k": "town",
+   "up": "jp01"
+  },
+  "n-jpt-noheji-02": {
+   "en": "Noheji-machi",
+   "ja": "野邊地町",
+   "k": "town",
+   "up": "jp02"
+  },
+  "n-jpt-tanabu-02": {
+   "en": "Tanabu-machi",
+   "ja": "田名部町",
+   "k": "town",
+   "up": "jp02"
+  },
+  "n-jpt-minato-02": {
+   "en": "Minato-machi",
+   "ja": "湊町",
+   "k": "town",
+   "up": "jp02"
+  },
+  "n-jpt-mizusawa-03": {
+   "en": "Mizusawa-machi",
+   "ja": "水澤町",
+   "k": "town",
+   "up": "jp03"
+  },
+  "n-jpt-otsuchi-03": {
+   "en": "Ōtsuchi-machi",
+   "ja": "大槌町",
+   "k": "town",
+   "up": "jp03"
+  },
+  "n-jpt-miyako-03": {
+   "en": "Miyako-machi",
+   "ja": "宮古町",
+   "k": "town",
+   "up": "jp03"
+  },
+  "n-jpt-shiroishi-04": {
+   "en": "Shiroishi-machi",
+   "ja": "白石町",
+   "k": "town",
+   "up": "jp04"
+  },
+  "n-jpt-shiogama-04": {
+   "en": "Shiogama-machi",
+   "ja": "鹽釜町",
+   "k": "town",
+   "up": "jp04"
+  },
+  "n-jpt-furukawa-04": {
+   "en": "Furukawa-machi",
+   "ja": "古川町",
+   "k": "town",
+   "up": "jp04"
+  },
+  "n-jpt-kesennuma-04": {
+   "en": "Kesennuma-machi",
+   "ja": "氣仙沼町",
+   "k": "town",
+   "up": "jp04"
+  },
+  "n-jpt-kosaka-05": {
+   "en": "Kosaka-machi",
+   "ja": "小坂町",
+   "k": "town",
+   "up": "jp05"
+  },
+  "n-jpt-odate-05": {
+   "en": "Ōdate-machi",
+   "ja": "大舘町",
+   "k": "town",
+   "up": "jp05"
+  },
+  "n-jpt-noshirominato-05": {
+   "en": "Noshirominato-machi",
+   "ja": "能代港町",
+   "k": "town",
+   "up": "jp05"
+  },
+  "n-jpt-tsuchizakiminato-05": {
+   "en": "Tsuchizakiminato-machi",
+   "ja": "土崎港町",
+   "k": "town",
+   "up": "jp05"
+  },
+  "n-jpt-honjo-05": {
+   "en": "Honjō-machi",
+   "ja": "本莊町",
+   "k": "town",
+   "up": "jp05"
+  },
+  "n-jpt-omagari-05": {
+   "en": "Ōmagari-machi",
+   "ja": "大曲町",
+   "k": "town",
+   "up": "jp05"
+  },
+  "n-jpt-yokote-05": {
+   "en": "Yokote-machi",
+   "ja": "橫手町",
+   "k": "town",
+   "up": "jp05"
+  },
+  "n-jpt-yuzawa-05": {
+   "en": "Yuzawa-machi",
+   "ja": "湯澤町",
+   "k": "town",
+   "up": "jp05"
+  },
+  "n-jpt-kaminoyama-06": {
+   "en": "Kaminoyama-machi",
+   "ja": "上山町",
+   "k": "town",
+   "up": "jp06"
+  },
+  "n-jpt-sagae-06": {
+   "en": "Sagae-machi",
+   "ja": "寒河江町",
+   "k": "town",
+   "up": "jp06"
+  },
+  "n-jpt-yachi-06": {
+   "en": "Yachi-machi",
+   "ja": "谷地町",
+   "k": "town",
+   "up": "jp06"
+  },
+  "n-jpt-shinjo-06": {
+   "en": "Shinjō-machi",
+   "ja": "新庄町",
+   "k": "town",
+   "up": "jp06"
+  },
+  "n-jpt-sukagawa-07": {
+   "en": "Sukagawa-machi",
+   "ja": "須賀川町",
+   "k": "town",
+   "up": "jp07"
+  },
+  "n-jpt-kitakata-07": {
+   "en": "Kitakata-machi",
+   "ja": "喜多方町",
+   "k": "town",
+   "up": "jp07"
+  },
+  "n-jpt-shirakawa-07": {
+   "en": "Shirakawa-machi",
+   "ja": "白河町",
+   "k": "town",
+   "up": "jp07"
+  },
+  "n-jpt-taira-07": {
+   "en": "Taira-machi",
+   "ja": "平町",
+   "k": "town",
+   "up": "jp07"
+  },
+  "n-jpt-iwasaki-07": {
+   "en": "Iwasaki-mura",
+   "ja": "磐崎村",
+   "k": "town",
+   "up": "jp07"
+  },
+  "n-jpt-yumoto-07": {
+   "en": "Yumoto-machi",
+   "ja": "湯本町",
+   "k": "town",
+   "up": "jp07"
+  },
+  "n-jpt-uchigo-07": {
+   "en": "Uchigō-mura",
+   "ja": "內鄕村",
+   "k": "town",
+   "up": "jp07"
+  },
+  "n-jpt-yoshima-07": {
+   "en": "Yoshima-mura",
+   "ja": "好間村",
+   "k": "town",
+   "up": "jp07"
+  },
+  "n-jpt-haramachi-07": {
+   "en": "Haramachi",
+   "ja": "原町",
+   "k": "town",
+   "up": "jp07"
+  },
+  "n-jpt-isohama-08": {
+   "en": "Isohama-machi",
+   "ja": "磯濱町",
+   "k": "town",
+   "up": "jp08"
+  },
+  "n-jpt-minato-08": {
+   "en": "Minato-machi",
+   "ja": "湊町",
+   "k": "town",
+   "up": "jp08"
+  },
+  "n-jpt-sukegawa-08": {
+   "en": "Sukegawa-machi",
+   "ja": "助川町",
+   "k": "town",
+   "up": "jp08"
+  },
+  "n-jpt-matsubara-08": {
+   "en": "Matsubara-machi",
+   "ja": "松原町",
+   "k": "town",
+   "up": "jp08"
+  },
+  "n-jpt-tsuchiura-08": {
+   "en": "Tsuchiura-machi",
+   "ja": "土浦町",
+   "k": "town",
+   "up": "jp08"
+  },
+  "n-jpt-ishioka-08": {
+   "en": "Ishioka-machi",
+   "ja": "石岡町",
+   "k": "town",
+   "up": "jp08"
+  },
+  "n-jpt-shimodate-08": {
+   "en": "Shimodate-machi",
+   "ja": "下館町",
+   "k": "town",
+   "up": "jp08"
+  },
+  "n-jpt-yuki-08": {
+   "en": "Yūki-machi",
+   "ja": "結城町",
+   "k": "town",
+   "up": "jp08"
+  },
+  "n-jpt-koga-08": {
+   "en": "Koga-machi",
+   "ja": "古河町",
+   "k": "town",
+   "up": "jp08"
+  },
+  "n-jpt-shiroyama-09": {
+   "en": "Shiroyama-mura",
+   "ja": "城山村",
+   "k": "town",
+   "up": "jp09"
+  },
+  "n-jpt-kanuma-09": {
+   "en": "Kanuma-machi",
+   "ja": "鹿沼町",
+   "k": "town",
+   "up": "jp09"
+  },
+  "n-jpt-imaichi-09": {
+   "en": "Imaichi-machi",
+   "ja": "今市町",
+   "k": "town",
+   "up": "jp09"
+  },
+  "n-jpt-nikko-09": {
+   "en": "Nikkō-machi",
+   "ja": "日光町",
+   "k": "town",
+   "up": "jp09"
+  },
+  "n-jpt-ashio-09": {
+   "en": "Ashio-machi",
+   "ja": "足尾町",
+   "k": "town",
+   "up": "jp09"
+  },
+  "n-jpt-oyama-09": {
+   "en": "Oyama-machi",
+   "ja": "小山町",
+   "k": "town",
+   "up": "jp09"
+  },
+  "n-jpt-otawara-09": {
+   "en": "Ōtawara-machi",
+   "ja": "大田原町",
+   "k": "town",
+   "up": "jp09"
+  },
+  "n-jpt-nasu-09": {
+   "en": "Nasu-mura",
+   "ja": "那須村",
+   "k": "town",
+   "up": "jp09"
+  },
+  "n-jpt-sano-09": {
+   "en": "Sano-machi",
+   "ja": "佐野町",
+   "k": "town",
+   "up": "jp09"
+  },
+  "n-jpt-tanuma-09": {
+   "en": "Tanuma-machi",
+   "ja": "田沼町",
+   "k": "town",
+   "up": "jp09"
+  },
+  "n-jpt-fujimi-10": {
+   "en": "Fujimi-mura",
+   "ja": "富士見村",
+   "k": "town",
+   "up": "jp10"
+  },
+  "n-jpt-kise-10": {
+   "en": "Kise-mura",
+   "ja": "木瀨村",
+   "k": "town",
+   "up": "jp10"
+  },
+  "n-jpt-shibukawa-10": {
+   "en": "Shibukawa-machi",
+   "ja": "澁川町",
+   "k": "town",
+   "up": "jp10"
+  },
+  "n-jpt-tomioka-10": {
+   "en": "Tomioka-machi",
+   "ja": "富岡町",
+   "k": "town",
+   "up": "jp10"
+  },
+  "n-jpt-numata-10": {
+   "en": "Numata-machi",
+   "ja": "沼田町",
+   "k": "town",
+   "up": "jp10"
+  },
+  "n-jpt-isesaki-10": {
+   "en": "Isesaki-machi",
+   "ja": "伊勢崎町",
+   "k": "town",
+   "up": "jp10"
+  },
+  "n-jpt-tatebayashi-10": {
+   "en": "Tatebayashi-machi",
+   "ja": "館林町",
+   "k": "town",
+   "up": "jp10"
+  },
+  "n-jpt-omiya-11": {
+   "en": "Ōmiya-machi",
+   "ja": "大宮町",
+   "k": "town",
+   "up": "jp11"
+  },
+  "n-jpt-tokorozawa-11": {
+   "en": "Tokorozawa-machi",
+   "ja": "所澤町",
+   "k": "town",
+   "up": "jp11"
+  },
+  "n-jpt-chichibu-11": {
+   "en": "Chichibu-machi",
+   "ja": "秩父町",
+   "k": "town",
+   "up": "jp11"
+  },
+  "n-jpt-honjo-11": {
+   "en": "Honjō-machi",
+   "ja": "本庄町",
+   "k": "town",
+   "up": "jp11"
+  },
+  "n-jpt-fukaya-11": {
+   "en": "Fukaya-machi",
+   "ja": "深谷町",
+   "k": "town",
+   "up": "jp11"
+  },
+  "n-jpt-oshi-11": {
+   "en": "Oshi-machi",
+   "ja": "忍町",
+   "k": "town",
+   "up": "jp11"
+  },
+  "n-jpt-tsudanuma-12": {
+   "en": "Tsudanuma-machi",
+   "ja": "津田沼町",
+   "k": "town",
+   "up": "jp12"
+  },
+  "n-jpt-urayasu-12": {
+   "en": "Urayasu-machi",
+   "ja": "浦安町",
+   "k": "town",
+   "up": "jp12"
+  },
+  "n-jpt-funabashi-12": {
+   "en": "Funabashi-machi",
+   "ja": "船橋町",
+   "k": "town",
+   "up": "jp12"
+  },
+  "n-jpt-noda-12": {
+   "en": "Noda-machi",
+   "ja": "野田町",
+   "k": "town",
+   "up": "jp12"
+  },
+  "n-jpt-yachimata-12": {
+   "en": "Yachimata-machi",
+   "ja": "八街町",
+   "k": "town",
+   "up": "jp12"
+  },
+  "n-jpt-sawara-12": {
+   "en": "Sawara-machi",
+   "ja": "佐原町",
+   "k": "town",
+   "up": "jp12"
+  },
+  "n-jpt-honchoshi-12": {
+   "en": "本銚子町",
+   "ja": "本銚子町",
+   "k": "town",
+   "up": "jp12"
+  },
+  "n-jpt-shinagawa-13": {
+   "en": "Shinagawa-machi",
+   "ja": "品川町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-osaki-13": {
+   "en": "Ōsaki-machi",
+   "ja": "大崎町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-meguro-13": {
+   "en": "Meguro-machi",
+   "ja": "目黑町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-setagaya-13": {
+   "en": "Setagaya-machi",
+   "ja": "世田谷町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-hiratsuka-13": {
+   "en": "Hiratsuka-mura",
+   "ja": "平塚村",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-hibusuma-13": {
+   "en": "Hibusuma-mura",
+   "ja": "碑衾村",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-tamagawa-13": {
+   "en": "Tamagawa-mura",
+   "ja": "玉川村",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-komazawa-13": {
+   "en": "Komazawa-machi",
+   "ja": "駒澤町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-magome-13": {
+   "en": "Magome-mura",
+   "ja": "馬込村",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-ikegami-13": {
+   "en": "Ikegami-mura",
+   "ja": "池上村",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-iriarai-13": {
+   "en": "Iriarai-machi",
+   "ja": "入新井町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-oi-13": {
+   "en": "Ōi-machi",
+   "ja": "大井町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-omori-13": {
+   "en": "Ōmori-machi",
+   "ja": "大森町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-kamata-13": {
+   "en": "Kamata-machi",
+   "ja": "蒲田町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-haneda-13": {
+   "en": "Haneda-machi",
+   "ja": "羽田町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-nakano-13": {
+   "en": "Nakano-machi",
+   "ja": "中野町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-nogata-13": {
+   "en": "Nogata-machi",
+   "ja": "野方町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-wadaboriuchi-13": {
+   "en": "和田堀內村",
+   "ja": "和田堀內村",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-suginami-13": {
+   "en": "Suginami-machi",
+   "ja": "杉並町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-igusa-13": {
+   "en": "Igusa-mura",
+   "ja": "井荻村",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-okubo-13": {
+   "en": "Ōkubo-machi",
+   "ja": "大久保町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-totsuka-13": {
+   "en": "Totsuka-machi",
+   "ja": "戶塚町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-ochiai-13": {
+   "en": "Ochiai-machi",
+   "ja": "落合町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-yodobashi-13": {
+   "en": "Yodobashi-machi",
+   "ja": "淀橋町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-yoyohata-13": {
+   "en": "Yoyohata-machi",
+   "ja": "代々幡町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-sendagaya-13": {
+   "en": "Sendagaya-machi",
+   "ja": "千駄ヶ谷町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-shibuya-13": {
+   "en": "Shibuya-machi",
+   "ja": "澁谷町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-itabashi-13": {
+   "en": "Itabashi-machi",
+   "ja": "板橋町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-sugamo-13": {
+   "en": "Sugamo-machi",
+   "ja": "巢鴨町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-takinogawa-13": {
+   "en": "Takinogawa-machi",
+   "ja": "瀧野川町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-nippori-13": {
+   "en": "Nippori-machi",
+   "ja": "日暮里町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-mikawashima-13": {
+   "en": "Mikawashima-machi",
+   "ja": "三河島町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-minamisenju-13": {
+   "en": "Minami-Senju-machi",
+   "ja": "南千住町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-oku-13": {
+   "en": "Oku-machi",
+   "ja": "尾久町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-oji-13": {
+   "en": "Ōji-machi",
+   "ja": "王子町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-iwabuchi-13": {
+   "en": "Iwabuchi-machi",
+   "ja": "岩淵町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-nagasaki-13": {
+   "en": "Nagasaki-mura",
+   "ja": "長崎村",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-nishisugamo-13": {
+   "en": "Nishi-Sugamo-machi",
+   "ja": "西巢鴨町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-senju-13": {
+   "en": "Senju-machi",
+   "ja": "千住町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-komatsugawa-13": {
+   "en": "Komatsugawa-machi",
+   "ja": "小松川町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-matsue-13": {
+   "en": "Matsue-mura",
+   "ja": "松江村",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-azuma-13": {
+   "en": "Azuma-machi",
+   "ja": "吾嬬町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-honda-13": {
+   "en": "Honda-mura",
+   "ja": "本田村",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-sumida-13": {
+   "en": "Sumida-machi",
+   "ja": "隅田町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-terajima-13": {
+   "en": "Terajima-machi",
+   "ja": "寺島町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-kameido-13": {
+   "en": "Kameido-machi",
+   "ja": "龜戶町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-ojima-13": {
+   "en": "Ōjima-machi",
+   "ja": "大島町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-sunamachi-13": {
+   "en": "Sunamachi",
+   "ja": "砂町",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-musashino-13": {
+   "en": "Musashino-mura",
+   "ja": "武藏野村",
+   "k": "town",
+   "up": "jp13"
+  },
+  "n-jpt-hodogaya-14": {
+   "en": "Hodogaya-machi",
+   "ja": "保土ヶ谷町",
+   "k": "town",
+   "up": "jp14"
+  },
+  "n-jpt-tsurumi-14": {
+   "en": "Tsurumi-machi",
+   "ja": "鶴見町",
+   "k": "town",
+   "up": "jp14"
+  },
+  "n-jpt-tajima-14": {
+   "en": "Tajima-machi",
+   "ja": "田島町",
+   "k": "town",
+   "up": "jp14"
+  },
+  "n-jpt-taura-14": {
+   "en": "Taura-machi",
+   "ja": "田浦町",
+   "k": "town",
+   "up": "jp14"
+  },
+  "n-jpt-uraga-14": {
+   "en": "Uraga-machi",
+   "ja": "浦賀町",
+   "k": "town",
+   "up": "jp14"
+  },
+  "n-jpt-zushi-14": {
+   "en": "Zushi-machi",
+   "ja": "逗子町",
+   "k": "town",
+   "up": "jp14"
+  },
+  "n-jpt-misaki-14": {
+   "en": "Misaki-machi",
+   "ja": "三崎町",
+   "k": "town",
+   "up": "jp14"
+  },
+  "n-jpt-fujisawa-14": {
+   "en": "Fujisawa-machi",
+   "ja": "藤澤町",
+   "k": "town",
+   "up": "jp14"
+  },
+  "n-jpt-chigasaki-14": {
+   "en": "Chigasaki-machi",
+   "ja": "茅ヶ崎町",
+   "k": "town",
+   "up": "jp14"
+  },
+  "n-jpt-suma-14": {
+   "en": "須馬村",
+   "ja": "須馬村",
+   "k": "town",
+   "up": "jp14"
+  },
+  "n-jpt-hadano-14": {
+   "en": "Hadano-machi",
+   "ja": "秦野町",
+   "k": "town",
+   "up": "jp14"
+  },
+  "n-jpt-odawara-14": {
+   "en": "Odawara-machi",
+   "ja": "小田原町",
+   "k": "town",
+   "up": "jp14"
+  },
+  "n-jpt-ashigara-14": {
+   "en": "Ashigara-mura",
+   "ja": "足柄村",
+   "k": "town",
+   "up": "jp14"
+  },
+  "n-jpt-shibata-15": {
+   "en": "Shibata-machi",
+   "ja": "新發田町",
+   "k": "town",
+   "up": "jp15"
+  },
+  "n-jpt-niitsu-15": {
+   "en": "Niitsu-machi",
+   "ja": "新津町",
+   "k": "town",
+   "up": "jp15"
+  },
+  "n-jpt-gosen-15": {
+   "en": "Gosen-machi",
+   "ja": "五泉町",
+   "k": "town",
+   "up": "jp15"
+  },
+  "n-jpt-kameda-15": {
+   "en": "Kameda-machi",
+   "ja": "龜田町",
+   "k": "town",
+   "up": "jp15"
+  },
+  "n-jpt-kamo-15": {
+   "en": "Kamo-machi",
+   "ja": "加茂町",
+   "k": "town",
+   "up": "jp15"
+  },
+  "n-jpt-mitsuke-15": {
+   "en": "Mitsuke-machi",
+   "ja": "見附町",
+   "k": "town",
+   "up": "jp15"
+  },
+  "n-jpt-nakanoshima-15": {
+   "en": "Nakanoshima-mura",
+   "ja": "中之島村",
+   "k": "town",
+   "up": "jp15"
+  },
+  "n-jpt-teradomari-15": {
+   "en": "Teradomari-machi",
+   "ja": "寺泊町",
+   "k": "town",
+   "up": "jp15"
+  },
+  "n-jpt-kashiwazaki-15": {
+   "en": "Kashiwazaki-machi",
+   "ja": "柏崎町",
+   "k": "town",
+   "up": "jp15"
+  },
+  "n-jpt-naoetsu-15": {
+   "en": "Naoetsu-machi",
+   "ja": "直江津町",
+   "k": "town",
+   "up": "jp15"
+  },
+  "n-jpt-itakura-15": {
+   "en": "Itakura-mura",
+   "ja": "板倉村",
+   "k": "town",
+   "up": "jp15"
+  },
+  "n-jpt-namerikawa-16": {
+   "en": "Namerikawa-machi",
+   "ja": "滑川町",
+   "k": "town",
+   "up": "jp16"
+  },
+  "n-jpt-uozu-16": {
+   "en": "Uozu-machi",
+   "ja": "魚津町",
+   "k": "town",
+   "up": "jp16"
+  },
+  "n-jpt-shinminato-16": {
+   "en": "Shinminato-machi",
+   "ja": "新湊町",
+   "k": "town",
+   "up": "jp16"
+  },
+  "n-jpt-fushiki-16": {
+   "en": "Fushiki-machi",
+   "ja": "伏木町",
+   "k": "town",
+   "up": "jp16"
+  },
+  "n-jpt-himi-16": {
+   "en": "Himi-machi",
+   "ja": "氷見町",
+   "k": "town",
+   "up": "jp16"
+  },
+  "n-jpt-komatsu-17": {
+   "en": "Komatsu-machi",
+   "ja": "小松町",
+   "k": "town",
+   "up": "jp17"
+  },
+  "n-jpt-nanao-17": {
+   "en": "Nanao-machi",
+   "ja": "七尾町",
+   "k": "town",
+   "up": "jp17"
+  },
+  "n-jpt-wajima-17": {
+   "en": "Wajima-machi",
+   "ja": "輪島町",
+   "k": "town",
+   "up": "jp17"
+  },
+  "n-jpt-ono-18": {
+   "en": "Ōno-machi",
+   "ja": "大野町",
+   "k": "town",
+   "up": "jp18"
+  },
+  "n-jpt-takefu-18": {
+   "en": "Takefu-machi",
+   "ja": "武生町",
+   "k": "town",
+   "up": "jp18"
+  },
+  "n-jpt-mizuho-19": {
+   "en": "Mizuho-mura",
+   "ja": "瑞穗村",
+   "k": "town",
+   "up": "jp19"
+  },
+  "n-jpt-komoro-20": {
+   "en": "Komoro-machi",
+   "ja": "小諸町",
+   "k": "town",
+   "up": "jp20"
+  },
+  "n-jpt-maruko-20": {
+   "en": "Maruko-machi",
+   "ja": "丸子町",
+   "k": "town",
+   "up": "jp20"
+  },
+  "n-jpt-kamisuwa-20": {
+   "en": "Kami-Suwa-machi",
+   "ja": "上諏訪町",
+   "k": "town",
+   "up": "jp20"
+  },
+  "n-jpt-shimosuwa-20": {
+   "en": "Shimo-Suwa-machi",
+   "ja": "下諏訪町",
+   "k": "town",
+   "up": "jp20"
+  },
+  "n-jpt-kawagishi-20": {
+   "en": "Kawagishi-mura",
+   "ja": "川岸村",
+   "k": "town",
+   "up": "jp20"
+  },
+  "n-jpt-hirano-20": {
+   "en": "Hirano-mura",
+   "ja": "平野村",
+   "k": "town",
+   "up": "jp20"
+  },
+  "n-jpt-inatomi-20": {
+   "en": "Inatomi-mura",
+   "ja": "伊那富村",
+   "k": "town",
+   "up": "jp20"
+  },
+  "n-jpt-ina-20": {
+   "en": "Ina-machi",
+   "ja": "伊那町",
+   "k": "town",
+   "up": "jp20"
+  },
+  "n-jpt-akaho-20": {
+   "en": "Akaho-mura",
+   "ja": "赤穗村",
+   "k": "town",
+   "up": "jp20"
+  },
+  "n-jpt-suzaka-20": {
+   "en": "Suzaka-machi",
+   "ja": "須坂町",
+   "k": "town",
+   "up": "jp20"
+  },
+  "n-jpt-kano-21": {
+   "en": "Kanō-machi",
+   "ja": "加納町",
+   "k": "town",
+   "up": "jp21"
+  },
+  "n-jpt-seki-21": {
+   "en": "Seki-machi",
+   "ja": "關町",
+   "k": "town",
+   "up": "jp21"
+  },
+  "n-jpt-tajimi-21": {
+   "en": "Tajimi-machi",
+   "ja": "多治見町",
+   "k": "town",
+   "up": "jp21"
+  },
+  "n-jpt-funatsu-21": {
+   "en": "Funatsu-machi",
+   "ja": "船津町",
+   "k": "town",
+   "up": "jp21"
+  },
+  "n-jpt-mishima-22": {
+   "en": "Mishima-machi",
+   "ja": "三島町",
+   "k": "town",
+   "up": "jp22"
+  },
+  "n-jpt-ito-22": {
+   "en": "Itō-machi",
+   "ja": "伊東町",
+   "k": "town",
+   "up": "jp22"
+  },
+  "n-jpt-oyama-22": {
+   "en": "Oyama-chō",
+   "ja": "小山町",
+   "k": "town",
+   "up": "jp22"
+  },
+  "n-jpt-omiya-22": {
+   "en": "Ōmiya-chō",
+   "ja": "大宮町",
+   "k": "town",
+   "up": "jp22"
+  },
+  "n-jpt-toyoda-22": {
+   "en": "Toyoda-mura",
+   "ja": "豐田村",
+   "k": "town",
+   "up": "jp22"
+  },
+  "n-jpt-ozato-22": {
+   "en": "Ōzato-mura",
+   "ja": "大里村",
+   "k": "town",
+   "up": "jp22"
+  },
+  "n-jpt-osada-22": {
+   "en": "Osada-mura",
+   "ja": "長田村",
+   "k": "town",
+   "up": "jp22"
+  },
+  "n-jpt-fujieda-22": {
+   "en": "Fujieda-machi",
+   "ja": "藤枝町",
+   "k": "town",
+   "up": "jp22"
+  },
+  "n-jpt-shimada-22": {
+   "en": "Shimada-machi",
+   "ja": "島田町",
+   "k": "town",
+   "up": "jp22"
+  },
+  "n-jpt-yaizu-22": {
+   "en": "Yaizu-machi",
+   "ja": "燒津町",
+   "k": "town",
+   "up": "jp22"
+  },
+  "n-jpt-sagara-22": {
+   "en": "Sagara-machi",
+   "ja": "相良町",
+   "k": "town",
+   "up": "jp22"
+  },
+  "n-jpt-yoshida-22": {
+   "en": "Yoshida-mura",
+   "ja": "吉田村",
+   "k": "town",
+   "up": "jp22"
+  },
+  "n-jpt-kakegawa-22": {
+   "en": "Kakegawa-machi",
+   "ja": "掛川町",
+   "k": "town",
+   "up": "jp22"
+  },
+  "n-jpt-komaki-23": {
+   "en": "Komaki-machi",
+   "ja": "小牧町",
+   "k": "town",
+   "up": "jp23"
+  },
+  "n-jpt-inuyama-23": {
+   "en": "Inuyama-machi",
+   "ja": "犬山町",
+   "k": "town",
+   "up": "jp23"
+  },
+  "n-jpt-kochino-23": {
+   "en": "Kochino-chō",
+   "ja": "古知野町",
+   "k": "town",
+   "up": "jp23"
+  },
+  "n-jpt-kisogawa-23": {
+   "en": "Kisogawa-chō",
+   "ja": "木曾川町",
+   "k": "town",
+   "up": "jp23"
+  },
+  "n-jpt-inazawa-23": {
+   "en": "Inazawa-chō",
+   "ja": "稻澤町",
+   "k": "town",
+   "up": "jp23"
+  },
+  "n-jpt-okoshi-23": {
+   "en": "Okoshi-chō",
+   "ja": "起町",
+   "k": "town",
+   "up": "jp23"
+  },
+  "n-jpt-sobue-23": {
+   "en": "Sobue-chō",
+   "ja": "祖父江町",
+   "k": "town",
+   "up": "jp23"
+  },
+  "n-jpt-tsushima-23": {
+   "en": "Tsushima-chō",
+   "ja": "津島町",
+   "k": "town",
+   "up": "jp23"
+  },
+  "n-jpt-kanie-23": {
+   "en": "Kanie-chō",
+   "ja": "蟹江町",
+   "k": "town",
+   "up": "jp23"
+  },
+  "n-jpt-kamezaki-23": {
+   "en": "Kamezaki-chō",
+   "ja": "龜崎町",
+   "k": "town",
+   "up": "jp23"
+  },
+  "n-jpt-narawa-23": {
+   "en": "Narawa-chō",
+   "ja": "成岩町",
+   "k": "town",
+   "up": "jp23"
+  },
+  "n-jpt-anjo-23": {
+   "en": "Anjō-chō",
+   "ja": "安城町",
+   "k": "town",
+   "up": "jp23"
+  },
+  "n-jpt-takahama-23": {
+   "en": "Takahama-chō",
+   "ja": "高濱町",
+   "k": "town",
+   "up": "jp23"
+  },
+  "n-jpt-meiji-23": {
+   "en": "Meiji-mura",
+   "ja": "明治村",
+   "k": "town",
+   "up": "jp23"
+  },
+  "n-jpt-yahagi-23": {
+   "en": "Yahagi-chō",
+   "ja": "矢作町",
+   "k": "town",
+   "up": "jp23"
+  },
+  "n-jpt-kariya-23": {
+   "en": "Kariya-chō",
+   "ja": "刈谷町",
+   "k": "town",
+   "up": "jp23"
+  },
+  "n-jpt-nishio-23": {
+   "en": "Nishio-chō",
+   "ja": "西尾町",
+   "k": "town",
+   "up": "jp23"
+  },
+  "n-jpt-isshiki-23": {
+   "en": "Isshiki-chō",
+   "ja": "一色町",
+   "k": "town",
+   "up": "jp23"
+  },
+  "n-jpt-koromo-23": {
+   "en": "Koromo-chō",
+   "ja": "舉母町",
+   "k": "town",
+   "up": "jp23"
+  },
+  "n-jpt-gamagori-23": {
+   "en": "Gamagōri-chō",
+   "ja": "蒲郡町",
+   "k": "town",
+   "up": "jp23"
+  },
+  "n-jpt-takashi-23": {
+   "en": "Takashi-chō",
+   "ja": "高師町",
+   "k": "town",
+   "up": "jp23"
+  },
+  "n-jpt-futagawa-23": {
+   "en": "Futagawa-chō",
+   "ja": "二川町",
+   "k": "town",
+   "up": "jp23"
+  },
+  "n-jpt-tahara-23": {
+   "en": "Tahara-chō",
+   "ja": "田原町",
+   "k": "town",
+   "up": "jp23"
+  },
+  "n-jpt-tomisuhara-24": {
+   "en": "Tomisuhara-chō",
+   "ja": "富洲原町",
+   "k": "town",
+   "up": "jp24"
+  },
+  "n-jpt-kameyama-24": {
+   "en": "Kameyama-chō",
+   "ja": "龜山町",
+   "k": "town",
+   "up": "jp24"
+  },
+  "n-jpt-matsusaka-24": {
+   "en": "Matsusaka-chō",
+   "ja": "松坂町",
+   "k": "town",
+   "up": "jp24"
+  },
+  "n-jpt-ueno-24": {
+   "en": "Ueno-chō",
+   "ja": "上野町",
+   "k": "town",
+   "up": "jp24"
+  },
+  "n-jpt-owase-24": {
+   "en": "Owase-chō",
+   "ja": "尾鷲町",
+   "k": "town",
+   "up": "jp24"
+  },
+  "n-jpt-hikone-25": {
+   "en": "Hikone-chō",
+   "ja": "彥根町",
+   "k": "town",
+   "up": "jp25"
+  },
+  "n-jpt-nagahama-25": {
+   "en": "Nagahama-chō",
+   "ja": "長濱町",
+   "k": "town",
+   "up": "jp25"
+  },
+  "n-jpt-fukakusa-26": {
+   "en": "Fukakusa-chō",
+   "ja": "深草町",
+   "k": "town",
+   "up": "jp26"
+  },
+  "n-jpt-yamashina-26": {
+   "en": "Yamashina-mura",
+   "ja": "山科村",
+   "k": "town",
+   "up": "jp26"
+  },
+  "n-jpt-x798f548c-26": {
+   "en": "福和山町",
+   "ja": "福和山町",
+   "k": "town",
+   "up": "jp26"
+  },
+  "n-jpt-ayabe-26": {
+   "en": "Ayabe-chō",
+   "ja": "綾部町",
+   "k": "town",
+   "up": "jp26"
+  },
+  "n-jpt-naka-maizuru-26": {
+   "en": "Naka-Maizuru-chō",
+   "ja": "中舞鶴町",
+   "k": "town",
+   "up": "jp26"
+  },
+  "n-jpt-suita-27": {
+   "en": "Suita-chō",
+   "ja": "吹田町",
+   "k": "town",
+   "up": "jp27"
+  },
+  "n-jpt-hamadera-27": {
+   "en": "Hamadera-chō",
+   "ja": "濱寺町",
+   "k": "town",
+   "up": "jp27"
+  },
+  "n-jpt-seido-28": {
+   "en": "Seidō-mura",
+   "ja": "精道村",
+   "k": "town",
+   "up": "jp28"
+  },
+  "n-jpt-sumiyoshi-28": {
+   "en": "Sumiyoshi-mura",
+   "ja": "住吉村",
+   "k": "town",
+   "up": "jp28"
+  },
+  "n-jpt-rokko-28": {
+   "en": "Rokkō-mura",
+   "ja": "六甲村",
+   "k": "town",
+   "up": "jp28"
+  },
+  "n-jpt-nishinada-28": {
+   "en": "Nishinada-mura",
+   "ja": "西灘村",
+   "k": "town",
+   "up": "jp28"
+  },
+  "n-jpt-itami-28": {
+   "en": "Itami-chō",
+   "ja": "伊丹町",
+   "k": "town",
+   "up": "jp28"
+  },
+  "n-jpt-oda-28": {
+   "en": "Oda-mura",
+   "ja": "小田村",
+   "k": "town",
+   "up": "jp28"
+  },
+  "n-jpt-tarumi-28": {
+   "en": "Tarumi-mura",
+   "ja": "垂水村",
+   "k": "town",
+   "up": "jp28"
+  },
+  "n-jpt-takasago-28": {
+   "en": "Takasago-chō",
+   "ja": "高砂町",
+   "k": "town",
+   "up": "jp28"
+  },
+  "n-jpt-shikama-28": {
+   "en": "Shikama-chō",
+   "ja": "飾磨町",
+   "k": "town",
+   "up": "jp28"
+  },
+  "n-jpt-toyooka-28": {
+   "en": "Toyooka-chō",
+   "ja": "豐岡町",
+   "k": "town",
+   "up": "jp28"
+  },
+  "n-jpt-tanbaichi-29": {
+   "en": "Tanbaichi-chō",
+   "ja": "丹波市町",
+   "k": "town",
+   "up": "jp29"
+  },
+  "n-jpt-totsukawa-29": {
+   "en": "Totsukawa-mura",
+   "ja": "十津川村",
+   "k": "town",
+   "up": "jp29"
+  },
+  "n-jpt-kuroe-30": {
+   "en": "Kuroe-chō",
+   "ja": "黑江町",
+   "k": "town",
+   "up": "jp30"
+  },
+  "n-jpt-minoshima-30": {
+   "en": "Minoshima-chō",
+   "ja": "箕島町",
+   "k": "town",
+   "up": "jp30"
+  },
+  "n-jpt-gobo-30": {
+   "en": "Gobō-chō",
+   "ja": "御坊町",
+   "k": "town",
+   "up": "jp30"
+  },
+  "n-jpt-tanabe-30": {
+   "en": "Tanabe-chō",
+   "ja": "田邊町",
+   "k": "town",
+   "up": "jp30"
+  },
+  "n-jpt-kurayoshi-31": {
+   "en": "Kurayoshi-chō",
+   "ja": "倉吉町",
+   "k": "town",
+   "up": "jp31"
+  },
+  "n-jpt-hamada-32": {
+   "en": "Hamada-chō",
+   "ja": "濱田町",
+   "k": "town",
+   "up": "jp32"
+  },
+  "n-jpt-kotoura-33": {
+   "en": "Kotoura-chō",
+   "ja": "琴浦町",
+   "k": "town",
+   "up": "jp33"
+  },
+  "n-jpt-tamashima-33": {
+   "en": "Tamashima-chō",
+   "ja": "玉島町",
+   "k": "town",
+   "up": "jp33"
+  },
+  "n-jpt-tsurajima-33": {
+   "en": "Tsurajima-chō",
+   "ja": "連島町",
+   "k": "town",
+   "up": "jp33"
+  },
+  "n-jpt-kasaoka-33": {
+   "en": "Kasaoka-chō",
+   "ja": "笠岡町",
+   "k": "town",
+   "up": "jp33"
+  },
+  "n-jpt-niho-34": {
+   "en": "Niho-mura",
+   "ja": "仁保村",
+   "k": "town",
+   "up": "jp34"
+  },
+  "n-jpt-etajima-34": {
+   "en": "Etajima-mura",
+   "ja": "江田島村",
+   "k": "town",
+   "up": "jp34"
+  },
+  "n-jpt-ondo-34": {
+   "en": "Ondo-chō",
+   "ja": "音戶町",
+   "k": "town",
+   "up": "jp34"
+  },
+  "n-jpt-kurahashijima-34": {
+   "en": "Kurahashijima-mura",
+   "ja": "倉橋島村",
+   "k": "town",
+   "up": "jp34"
+  },
+  "n-jpt-misasa-34": {
+   "en": "Misasa-chō",
+   "ja": "三篠町",
+   "k": "town",
+   "up": "jp34"
+  },
+  "n-jpt-aga-34": {
+   "en": "Aga-chō",
+   "ja": "阿賀町",
+   "k": "town",
+   "up": "jp34"
+  },
+  "n-jpt-hiro-34": {
+   "en": "Hiro-mura",
+   "ja": "廣村",
+   "k": "town",
+   "up": "jp34"
+  },
+  "n-jpt-mihara-34": {
+   "en": "Mihara-chō",
+   "ja": "三原町",
+   "k": "town",
+   "up": "jp34"
+  },
+  "n-jpt-mukoshima-nishi-34": {
+   "en": "Mukōshima-Nishi-mura",
+   "ja": "向島西村",
+   "k": "town",
+   "up": "jp34"
+  },
+  "n-jpt-fuchu-34": {
+   "en": "Fuchū-chō",
+   "ja": "府中町",
+   "k": "town",
+   "up": "jp34"
+  },
+  "n-jpt-iwakuni-35": {
+   "en": "Iwakuni-chō",
+   "ja": "岩國町",
+   "k": "town",
+   "up": "jp35"
+  },
+  "n-jpt-yanai-35": {
+   "en": "Yanai-chō",
+   "ja": "柳井町",
+   "k": "town",
+   "up": "jp35"
+  },
+  "n-jpt-hofu-35": {
+   "en": "Hōfu-chō",
+   "ja": "防府町",
+   "k": "town",
+   "up": "jp35"
+  },
+  "n-jpt-nakaseki-35": {
+   "en": "Nakaseki-chō",
+   "ja": "中關町",
+   "k": "town",
+   "up": "jp35"
+  },
+  "n-jpt-onoda-35": {
+   "en": "Onoda-chō",
+   "ja": "小野田町",
+   "k": "town",
+   "up": "jp35"
+  },
+  "n-jpt-chofu-35": {
+   "en": "Chōfu-chō",
+   "ja": "長府町",
+   "k": "town",
+   "up": "jp35"
+  },
+  "n-jpt-hikoshima-35": {
+   "en": "Hikoshima-chō",
+   "ja": "彥島町",
+   "k": "town",
+   "up": "jp35"
+  },
+  "n-jpt-hagi-35": {
+   "en": "Hagi-machi",
+   "ja": "萩町",
+   "k": "town",
+   "up": "jp35"
+  },
+  "n-jpt-kamona-36": {
+   "en": "Kamona-chō",
+   "ja": "加茂名町",
+   "k": "town",
+   "up": "jp36"
+  },
+  "n-jpt-komatsushima-36": {
+   "en": "Komatsushima-chō",
+   "ja": "小松島町",
+   "k": "town",
+   "up": "jp36"
+  },
+  "n-jpt-muya-36": {
+   "en": "Muya-chō",
+   "ja": "撫養町",
+   "k": "town",
+   "up": "jp36"
+  },
+  "n-jpt-sakaide-37": {
+   "en": "Sakaide-chō",
+   "ja": "坂出町",
+   "k": "town",
+   "up": "jp37"
+  },
+  "n-jpt-zentsuji-37": {
+   "en": "Zentsūji-chō",
+   "ja": "善通寺町",
+   "k": "town",
+   "up": "jp37"
+  },
+  "n-jpt-kan-onji-37": {
+   "en": "Kan'onji-chō",
+   "ja": "觀音寺町",
+   "k": "town",
+   "up": "jp37"
+  },
+  "n-jpt-mitsuhama-38": {
+   "en": "Mitsuhama-chō",
+   "ja": "三津濱町",
+   "k": "town",
+   "up": "jp38"
+  },
+  "n-jpt-saijo-38": {
+   "en": "Saijō-chō",
+   "ja": "西條町",
+   "k": "town",
+   "up": "jp38"
+  },
+  "n-jpt-shime-40": {
+   "en": "Shime-mura",
+   "ja": "志免村",
+   "k": "town",
+   "up": "jp40"
+  },
+  "n-jpt-nakama-40": {
+   "en": "Nakama-machi",
+   "ja": "中間町",
+   "k": "town",
+   "up": "jp40"
+  },
+  "n-jpt-katsuki-40": {
+   "en": "Katsuki-mura",
+   "ja": "香月村",
+   "k": "town",
+   "up": "jp40"
+  },
+  "n-jpt-miyata-40": {
+   "en": "Miyata-mura",
+   "ja": "宮田村",
+   "k": "town",
+   "up": "jp40"
+  },
+  "n-jpt-shonai-40": {
+   "en": "Shōnai-mura",
+   "ja": "庄內村",
+   "k": "town",
+   "up": "jp40"
+  },
+  "n-jpt-inatsuki-40": {
+   "en": "Inatsuki-mura",
+   "ja": "稻築村",
+   "k": "town",
+   "up": "jp40"
+  },
+  "n-jpt-yamada-40": {
+   "en": "Yamada-machi",
+   "ja": "山田町",
+   "k": "town",
+   "up": "jp40"
+  },
+  "n-jpt-keisen-40": {
+   "en": "Keisen-mura",
+   "ja": "桂川村",
+   "k": "town",
+   "up": "jp40"
+  },
+  "n-jpt-honami-40": {
+   "en": "Honami-mura",
+   "ja": "穗波村",
+   "k": "town",
+   "up": "jp40"
+  },
+  "n-jpt-kobukuro-40": {
+   "en": "Kōbukuro-machi",
+   "ja": "幸袋町",
+   "k": "town",
+   "up": "jp40"
+  },
+  "n-jpt-futase-40": {
+   "en": "Futase-mura",
+   "ja": "二瀨村",
+   "k": "town",
+   "up": "jp40"
+  },
+  "n-jpt-chiyo-40": {
+   "en": "Chiyo-machi",
+   "ja": "千代町",
+   "k": "town",
+   "up": "jp40"
+  },
+  "n-jpt-meinohama-40": {
+   "en": "Meinohama-machi",
+   "ja": "姪濱町",
+   "k": "town",
+   "up": "jp40"
+  },
+  "n-jpt-okawa-40": {
+   "en": "Ōkawa-machi",
+   "ja": "大川町",
+   "k": "town",
+   "up": "jp40"
+  },
+  "n-jpt-mizuta-40": {
+   "en": "Mizuta-mura",
+   "ja": "水田村",
+   "k": "town",
+   "up": "jp40"
+  },
+  "n-jpt-yamato-40": {
+   "en": "Yamato-mura",
+   "ja": "大和村",
+   "k": "town",
+   "up": "jp40"
+  },
+  "n-jpt-mihashi-40": {
+   "en": "Mihashi-mura",
+   "ja": "三橋村",
+   "k": "town",
+   "up": "jp40"
+  },
+  "n-jpt-setaka-40": {
+   "en": "Setaka-machi",
+   "ja": "瀨高町",
+   "k": "town",
+   "up": "jp40"
+  },
+  "n-jpt-ginsui-40": {
+   "en": "Ginsui-mura",
+   "ja": "銀水村",
+   "k": "town",
+   "up": "jp40"
+  },
+  "n-jpt-mikawa-40": {
+   "en": "Mikawa-machi",
+   "ja": "三川町",
+   "k": "town",
+   "up": "jp40"
+  },
+  "n-jpt-hayame-40": {
+   "en": "Hayame-mura",
+   "ja": "駛馬村",
+   "k": "town",
+   "up": "jp40"
+  },
+  "n-jpt-adachi-40": {
+   "en": "Adachi-mura",
+   "ja": "足立村",
+   "k": "town",
+   "up": "jp40"
+  },
+  "n-jpt-kiku-40": {
+   "en": "Kiku-machi",
+   "ja": "企救町",
+   "k": "town",
+   "up": "jp40"
+  },
+  "n-jpt-soeda-40": {
+   "en": "Soeda-machi",
+   "ja": "添田町",
+   "k": "town",
+   "up": "jp40"
+  },
+  "n-jpt-x59274efb-40": {
+   "en": "大任村",
+   "ja": "大任村",
+   "k": "town",
+   "up": "jp40"
+  },
+  "n-jpt-hojo-40": {
+   "en": "Hōjō-mura",
+   "ja": "方城村",
+   "k": "town",
+   "up": "jp40"
+  },
+  "n-jpt-itoda-40": {
+   "en": "Itoda-mura",
+   "ja": "糸田村",
+   "k": "town",
+   "up": "jp40"
+  },
+  "n-jpt-gotoji-40": {
+   "en": "Gotōji-machi",
+   "ja": "後藤寺町",
+   "k": "town",
+   "up": "jp40"
+  },
+  "n-jpt-tosu-41": {
+   "en": "Tosu-machi",
+   "ja": "鳥栖町",
+   "k": "town",
+   "up": "jp41"
+  },
+  "n-jpt-kyuragi-41": {
+   "en": "Kyuragi-mura",
+   "ja": "嚴木村",
+   "k": "town",
+   "up": "jp41"
+  },
+  "n-jpt-ochi-41": {
+   "en": "Ōchi-mura",
+   "ja": "相知村",
+   "k": "town",
+   "up": "jp41"
+  },
+  "n-jpt-karatsu-41": {
+   "en": "Karatsu-mura",
+   "ja": "唐津村",
+   "k": "town",
+   "up": "jp41"
+  },
+  "n-jpt-kitagata-41": {
+   "en": "Kitagata-mura",
+   "ja": "北方村",
+   "k": "town",
+   "up": "jp41"
+  },
+  "n-jpt-omachi-41": {
+   "en": "Ōmachi-mura",
+   "ja": "大町村",
+   "k": "town",
+   "up": "jp41"
+  },
+  "n-jpt-mogi-42": {
+   "en": "Mogi-machi",
+   "ja": "茂木町",
+   "k": "town",
+   "up": "jp42"
+  },
+  "n-jpt-sakito-42": {
+   "en": "Sakito-mura",
+   "ja": "崎戶村",
+   "k": "town",
+   "up": "jp42"
+  },
+  "n-jpt-matsushima-42": {
+   "en": "Matsushima-mura",
+   "ja": "松島村",
+   "k": "town",
+   "up": "jp42"
+  },
+  "n-jpt-hiu-42": {
+   "en": "Hiu-mura",
+   "ja": "日宇村",
+   "k": "town",
+   "up": "jp42"
+  },
+  "n-jpt-isahaya-42": {
+   "en": "Isahaya-machi",
+   "ja": "諫早町",
+   "k": "town",
+   "up": "jp42"
+  },
+  "n-jpt-shimabara-42": {
+   "en": "Shimabara-machi",
+   "ja": "島原町",
+   "k": "town",
+   "up": "jp42"
+  },
+  "n-jpt-nishi-ariga-42": {
+   "en": "Nishi-Ariga-mura",
+   "ja": "西有賀村",
+   "k": "town",
+   "up": "jp42"
+  },
+  "n-jpt-hirado-42": {
+   "en": "Hirado-machi",
+   "ja": "平戶町",
+   "k": "town",
+   "up": "jp42"
+  },
+  "n-jpt-yamaguchi-42": {
+   "en": "Yamaguchi-mura",
+   "ja": "山口村",
+   "k": "town",
+   "up": "jp42"
+  },
+  "n-jpt-tomie-42": {
+   "en": "Tomie-machi",
+   "ja": "富江町",
+   "k": "town",
+   "up": "jp42"
+  },
+  "n-jpt-arao-43": {
+   "en": "Arao-machi",
+   "ja": "荒尾町",
+   "k": "town",
+   "up": "jp43"
+  },
+  "n-jpt-kita-oguni-43": {
+   "en": "Kita-Oguni-mura",
+   "ja": "北小國村",
+   "k": "town",
+   "up": "jp43"
+  },
+  "n-jpt-yatsushiro-43": {
+   "en": "Yatsushiro-machi",
+   "ja": "八代町",
+   "k": "town",
+   "up": "jp43"
+  },
+  "n-jpt-minamata-43": {
+   "en": "Minamata-machi",
+   "ja": "水俣町",
+   "k": "town",
+   "up": "jp43"
+  },
+  "n-jpt-x725b6d77-43": {
+   "en": "牛海町",
+   "ja": "牛海町",
+   "k": "town",
+   "up": "jp43"
+  },
+  "n-jpt-saganoseki-44": {
+   "en": "Saganoseki-machi",
+   "ja": "佐賀關町",
+   "k": "town",
+   "up": "jp44"
+  },
+  "n-jpt-usuki-44": {
+   "en": "Usuki-machi",
+   "ja": "臼杵町",
+   "k": "town",
+   "up": "jp44"
+  },
+  "n-jpt-saiki-44": {
+   "en": "Saiki-machi",
+   "ja": "佐伯町",
+   "k": "town",
+   "up": "jp44"
+  },
+  "n-jpt-hita-44": {
+   "en": "Hita-machi",
+   "ja": "日田町",
+   "k": "town",
+   "up": "jp44"
+  },
+  "n-jpt-takazaki-45": {
+   "en": "Takazaki-mura",
+   "ja": "高崎村",
+   "k": "town",
+   "up": "jp45"
+  },
+  "n-jpt-takajo-45": {
+   "en": "Takajō-mura",
+   "ja": "高城村",
+   "k": "town",
+   "up": "jp45"
+  },
+  "n-jpt-mimata-45": {
+   "en": "Mimata-mura",
+   "ja": "三股村",
+   "k": "town",
+   "up": "jp45"
+  },
+  "n-jpt-okimizu-45": {
+   "en": "Okimizu-mura",
+   "ja": "沖水村",
+   "k": "town",
+   "up": "jp45"
+  },
+  "n-jpt-kobayashi-45": {
+   "en": "Kobayashi-machi",
+   "ja": "小林町",
+   "k": "town",
+   "up": "jp45"
+  },
+  "n-jpt-iino-45": {
+   "en": "Iino-mura",
+   "ja": "飯野村",
+   "k": "town",
+   "up": "jp45"
+  },
+  "n-jpt-tsunetomi-45": {
+   "en": "Tsunetomi-mura",
+   "ja": "恒富村",
+   "k": "town",
+   "up": "jp45"
+  },
+  "n-jpt-kadogawa-45": {
+   "en": "Kadogawa-mura",
+   "ja": "門川村",
+   "k": "town",
+   "up": "jp45"
+  },
+  "n-jpt-tomitaka-45": {
+   "en": "Tomitaka-machi",
+   "ja": "富高町",
+   "k": "town",
+   "up": "jp45"
+  },
+  "n-jpt-taniyama-46": {
+   "en": "Taniyama-chō",
+   "ja": "谷山町",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-x4e2d90e1-46": {
+   "en": "中郡宇村",
+   "ja": "中郡宇村",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-ishiki-46": {
+   "en": "Ishiki-mura",
+   "ja": "伊敷村",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-yoshino-46": {
+   "en": "Yoshino-mura",
+   "ja": "吉野村",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-x559c4e45-46": {
+   "en": "喜久村",
+   "ja": "喜久村",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-ibusuki-46": {
+   "en": "Ibusuki-mura",
+   "ja": "指宿村",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-yamakawa-46": {
+   "en": "Yamakawa-mura",
+   "ja": "山川村",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-x986f5a03-46": {
+   "en": "顯娃村",
+   "ja": "顯娃村",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-kaseda-46": {
+   "en": "Kaseda-chō",
+   "ja": "加世田町",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-bansei-46": {
+   "en": "Bansei-chō",
+   "ja": "萬世町",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-kasasa-46": {
+   "en": "Kasasa-mura",
+   "ja": "笠砂村",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-x897f5357-46": {
+   "en": "西南方村",
+   "ja": "西南方村",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-makurazaki-46": {
+   "en": "Makurazaki-chō",
+   "ja": "枕崎町",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-chiran-46": {
+   "en": "Chiran-mura",
+   "ja": "知覽村",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-kawanabe-46": {
+   "en": "Kawanabe-chō",
+   "ja": "川邊町",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-kushikino-46": {
+   "en": "Kushikino-mura",
+   "ja": "串木野村",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-higashi-ichiki-46": {
+   "en": "Higashi-Ichiki-mura",
+   "ja": "東市來村",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-ijuin-46": {
+   "en": "Ijūin-chō",
+   "ja": "伊集院町",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-isa-46": {
+   "en": "Isa-chō",
+   "ja": "伊作町",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-kumanojo-46": {
+   "en": "Kumanojō-mura",
+   "ja": "隈之城村",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-miyanojo-46": {
+   "en": "Miyanojō-chō",
+   "ja": "宮之城町",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-shimo-koshiki-46": {
+   "en": "Shimo-Koshiki-mura",
+   "ja": "下甑村",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-izumi-46": {
+   "en": "Izumi-chō",
+   "ja": "出水町",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-komenotsu-46": {
+   "en": "Komenotsu-chō",
+   "ja": "米ノ津町",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-akune-46": {
+   "en": "Akune-chō",
+   "ja": "阿久根町",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-okuchi-46": {
+   "en": "Ōkuchi-chō",
+   "ja": "大口町",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-kajiki-46": {
+   "en": "Kajiki-chō",
+   "ja": "加治木町",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-kamo-46": {
+   "en": "Kamō-mura",
+   "ja": "蒲生村",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-makizono-46": {
+   "en": "Makizono-mura",
+   "ja": "牧園村",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-nishi-kokubu-46": {
+   "en": "Nishi-Kokubu-mura",
+   "ja": "西國分村",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-takarabe-46": {
+   "en": "Takarabe-mura",
+   "ja": "財部村",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-sueyoshi-46": {
+   "en": "Sueyoshi-chō",
+   "ja": "末吉町",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-shibushi-46": {
+   "en": "Shibushi-chō",
+   "ja": "志布志町",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-osaki-46": {
+   "en": "Ōsaki-mura",
+   "ja": "大崎村",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-kanoya-46": {
+   "en": "Kanoya-chō",
+   "ja": "鹿屋町",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-tarumizu-46": {
+   "en": "Tarumizu-chō",
+   "ja": "垂水町",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-nishi-kushira-46": {
+   "en": "Nishi-Kushira-mura",
+   "ja": "西串良村",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-koyama-46": {
+   "en": "Kōyama-mura",
+   "ja": "高山村",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-onejime-46": {
+   "en": "Ōnejime-mura",
+   "ja": "大根占村",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-kita-tane-46": {
+   "en": "Kita-Tane-mura",
+   "ja": "北種子村",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-naka-tane-46": {
+   "en": "Naka-Tane-mura",
+   "ja": "中種子村",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-nase-46": {
+   "en": "Nase-chō",
+   "ja": "名瀨町",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-sanpo-46": {
+   "en": "Sanpō-mura",
+   "ja": "三方村",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-higashikata-46": {
+   "en": "Higashikata-mura",
+   "ja": "東方村",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-tatsugo-46": {
+   "en": "Tatsugō-mura",
+   "ja": "龍鄕村",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-kasari-46": {
+   "en": "Kasari-mura",
+   "ja": "笠利村",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-kikai-46": {
+   "en": "Kikai-mura",
+   "ja": "喜界村",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-kametsu-46": {
+   "en": "Kametsu-mura",
+   "ja": "龜津村",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-amagi-46": {
+   "en": "Amagi-mura",
+   "ja": "天城村",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-isen-46": {
+   "en": "Isen-mura",
+   "ja": "伊仙村",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-wadomari-46": {
+   "en": "Wadomari-mura",
+   "ja": "和泊村",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-chinna-46": {
+   "en": "Chinna-mura",
+   "ja": "知名村",
+   "k": "town",
+   "up": "jp46"
+  },
+  "n-jpt-oroku-47": {
+   "en": "Oroku-son",
+   "ja": "小祿村",
+   "k": "town",
+   "up": "jp47"
+  },
+  "n-jpt-ozato-47": {
+   "en": "Ōzato-son",
+   "ja": "大里村",
+   "k": "town",
+   "up": "jp47"
+  },
+  "n-jpt-x771e77e5-47": {
+   "en": "眞知志村",
+   "ja": "眞知志村",
+   "k": "town",
+   "up": "jp47"
+  },
+  "n-jpt-urasoe-47": {
+   "en": "Urasoe-son",
+   "ja": "浦添村",
+   "k": "town",
+   "up": "jp47"
+  },
+  "n-jpt-ginowan-47": {
+   "en": "Ginowan-son",
+   "ja": "宜野灣村",
+   "k": "town",
+   "up": "jp47"
+  },
+  "n-jpt-chatan-47": {
+   "en": "Chatan-son",
+   "ja": "北谷村",
+   "k": "town",
+   "up": "jp47"
+  },
+  "n-jpt-yomitanzan-47": {
+   "en": "Yomitanzan-son",
+   "ja": "讀谷山村",
+   "k": "town",
+   "up": "jp47"
+  },
+  "n-jpt-misato-47": {
+   "en": "Misato-son",
+   "ja": "美里村",
+   "k": "town",
+   "up": "jp47"
+  },
+  "n-jpt-gushikawa-47": {
+   "en": "Gushikawa-son",
+   "ja": "具志川村",
+   "k": "town",
+   "up": "jp47"
+  },
+  "n-jpt-yonashiro-47": {
+   "en": "Yonashiro-son",
+   "ja": "與那城村",
+   "k": "town",
+   "up": "jp47"
+  },
+  "n-jpt-nakagusuku-47": {
+   "en": "Nakagusuku-son",
+   "ja": "中城村",
+   "k": "town",
+   "up": "jp47"
+  },
+  "n-jpt-nishihara-47": {
+   "en": "Nishihara-son",
+   "ja": "西原村",
+   "k": "town",
+   "up": "jp47"
+  },
+  "n-jpt-nago-47": {
+   "en": "Nago-chō",
+   "ja": "名護町",
+   "k": "town",
+   "up": "jp47"
+  },
+  "n-jpt-kunigami-47": {
+   "en": "Kunigami-son",
+   "ja": "國頭村",
+   "k": "town",
+   "up": "jp47"
+  },
+  "n-jpt-x7fbd5317-47": {
+   "en": "羽北村",
+   "ja": "羽北村",
+   "k": "town",
+   "up": "jp47"
+  },
+  "n-jpt-nakijin-47": {
+   "en": "Nakijin-son",
+   "ja": "今歸仁村",
+   "k": "town",
+   "up": "jp47"
+  },
+  "n-jpt-motobu-47": {
+   "en": "Motobu-son",
+   "ja": "本部村",
+   "k": "town",
+   "up": "jp47"
+  },
+  "n-jpt-hirara-47": {
+   "en": "Hirara-chō",
+   "ja": "平良町",
+   "k": "town",
+   "up": "jp47"
+  },
+  "n-jpt-gusukube-47": {
+   "en": "Gusukube-son",
+   "ja": "城邊村",
+   "k": "town",
+   "up": "jp47"
+  },
+  "n-jpt-ishigaki-47": {
+   "en": "Ishigaki-son",
+   "ja": "石垣村",
+   "k": "town",
+   "up": "jp47"
+  },
+  "n-jpt-hanno-11": {
+   "en": "Hannō-machi",
+   "ja": "飯能町",
+   "k": "town",
+   "up": "jp11"
+  },
+  "n-jpt-fukue-23": {
+   "en": "Fukue-chō",
+   "ja": "福江町",
+   "k": "town",
+   "up": "jp23"
+  },
+  "n-jpt-shin-maizuru-26": {
+   "en": "Shin-Maizuru-chō",
+   "ja": "新舞鶴町",
+   "k": "town",
+   "up": "jp26"
+  },
+  "n-jpt-miyazu-26": {
+   "en": "Miyazu-chō",
+   "ja": "宮津町",
+   "k": "town",
+   "up": "jp26"
+  },
+  "n-jpt-kitakamori-27": {
+   "en": "Kitakamori-mura",
+   "ja": "北掃守村",
+   "k": "town",
+   "up": "jp27"
+  },
+  "n-jpt-imazu-28": {
+   "en": "Imazu-chō",
+   "ja": "今津町",
+   "k": "town",
+   "up": "jp28"
+  },
+  "n-jpt-mikage-28": {
+   "en": "Mikage-chō",
+   "ja": "御影町",
+   "k": "town",
+   "up": "jp28"
+  },
+  "n-jpt-shin-nyu-40": {
+   "en": "Shin'nyū-mura",
+   "ja": "新入村",
+   "k": "town",
+   "up": "jp40"
+  },
+  "n-jpt-katsuno-40": {
+   "en": "Katsuno-mura",
+   "ja": "勝野村",
+   "k": "town",
+   "up": "jp40"
+  },
+  "n-jpt-katakasu-40": {
+   "en": "Katakasu-machi",
+   "ja": "堅粕町",
+   "k": "town",
+   "up": "jp40"
+  },
+  "n-jpt-ida-40": {
+   "en": "Ida-mura",
+   "ja": "伊田村",
+   "k": "town",
+   "up": "jp40"
+  },
+  "n-jpt-kawasaki-40": {
+   "en": "Kawasaki-mura",
+   "ja": "川崎村",
+   "k": "town",
+   "up": "jp40"
+  },
+  "n-jpt-higashi-ono-44": {
+   "en": "Higashi-Ōno-mura",
+   "ja": "東大野村",
+   "k": "town",
+   "up": "jp44"
+  },
+  "n-jpt-sano-27": {
+   "en": "Sano-chō",
+   "ja": "佐野町",
+   "k": "town",
+   "up": "jp27"
   }
  }
 }

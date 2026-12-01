@@ -145,3 +145,8 @@ TI1 public-finance/monopolies/officials 67 new; TI2 justice/prisons/police 101; 
 
 - TAK1–TAK3 (2026-12-01): series japan-takumu (拓務統計 1932, 1933, 1939), new series, 15 listings → families (Sonnet); done. (First saved as TK1–TK3, which overwrote the 2026-11-18 TK1 prompt; renamed and TK1 restored.)
 - TAK4–TAK6 (2026-12-01): japan-takumu update mode, new edition 1937; 15 listings (Sonnet); done.
+TKN1 | done | japan-tokei 1926 added (update mode): agriculture-forestry-and-fisheries, international-tables, police-public-health-and-disasters, weights-measures-and-currency
+TKN2 | done | japan-tokei 1926 added: commerce-and-banking, justice, population
+TKN3 | done | japan-tokei 1926 added: education-shrines-and-religion, labour, public-finance
+TKN4 | done | japan-tokei 1926 added: elections-officials-military-honours-and-pensions, land-and-climate, social-work-and-welfare
+TKN5 | done | japan-tokei 1926 added: foreign-trade, mining-and-industry, transport-and-communications
