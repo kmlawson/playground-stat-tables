@@ -126,6 +126,13 @@ wrong and what to do about it. Add a line when a book teaches something new.
 - Fragment missions that stop at "the other mission's half" can strand rows: give the frag the whole run to the end
   of the list, including a continuation at the top of the next table's page (建築年鑑 1942, XIII 2 → p. 137).
 
+- **Codex readers (拓務統計 1931/1938, 2026-12-01).** (1) A Codex mission can stop half-way to wait for an
+  authorisation it never gets (e.g. `nice` refused by the sandbox), write "transcription pending" in its report and
+  still exit 0: check every Codex report for pending/unfinished wording, and check that every table frame of the
+  survey and every sub-part in the contents (toc level 3) has a file — counting table numbers alone missed four
+  sub-tables of 1938 table 70. (2) Codex wrote thousands separators as periods in ~5% of figures (1.225.570, 339.357)
+  where the scan prints commas: run `_pipeline/takumu/fix_dots.py` (column-wise, leaves real decimals) and check a crop.
+
 ## Checking
 - Second readings of Arabic-numeral tables almost always confirm the first (League report 1925: ~3,000 cells, one
   difference); non-reconciling totals are usually source misprints. Keep them as printed with a note.

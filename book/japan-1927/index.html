@@ -355,7 +355,7 @@ async function showCmp(){if(!cmpS||mode!=="one"){closeCmp();return}
  catch(e){pane.innerHTML=head+`<p class="sub">Could not load that table (the page must be served from a web server).</p>`}}
 $("#cmp").addEventListener("change",e=>{if(e.target.id!=="cmpsel")return;const v=e.target.value,i=v.indexOf("/");cmpS=v.slice(0,i);cmpId=v.slice(i+1);showCmp()});
 $("#cmp").addEventListener("click",e=>{if(e.target.id==="cmpx"){closeCmp();return}const b=e.target.closest("button[data-act]");if(b&&cmpT)act(b,cmpT)});
-const LLMWARN=`<div class="llmwarn" role="note"><b>Warning:</b> These tables were transcribed by the vision model of GPT-6.1-Sol (Codex) and Claude Haiku 5.5. Before using any of these figures, you must verify specific statistics with the original source which is linked to whenever possible.</div>`;
+const LLMWARN=`<div class="llmwarn" role="note"><b>Warning:</b> These tables were transcribed by the vision model of GPT-6.1 Sol (Codex, low effort) and Claude Haiku 5.5. Before using any of these figures, you must verify specific statistics with the original source which is linked to whenever possible.</div>`;
 function filtered(){const q=fold($("#q").value.trim().toLowerCase()),ch=$("#ch").value,fl=$("#flag").checked;
  return T.filter(t=>(!ch||(t.chapter||"(no chapter)")===ch)&&(!fl||t._warn)&&(!q||q.split(/\s+/).every(w=>t._text.includes(w))))}
 let mode="one",cur=null;

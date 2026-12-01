@@ -1,0 +1,893 @@
+[
+ {
+  "t": "japan-takumu-1931:p0010_1",
+  "x": [
+   {
+    "pt": "other",
+    "in": "Japan",
+    "d": "~1931",
+    "b": "other",
+    "rp": {
+     "0": "Japan proper",
+     "1": "Korea",
+     "2": "Taiwan",
+     "3": "Karafuto",
+     "4": "Kwantung Leased Territory and South Manchuria Railway Zone",
+     "5": "South Seas Mandate"
+    },
+    "cols": [
+     {
+      "c": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-takumu-1931:p0019_1",
+  "x": [
+   {
+    "part": 0,
+    "in": "Japan",
+    "pt": "other",
+    "d": "1920-10-01",
+    "b": "census",
+    "rp": {
+     "0": "Japanese Empire",
+     "1": "-",
+     "2": "Korea",
+     "3": "Taiwan",
+     "4": "Karafuto",
+     "5": "Kwantung Leased Territory and South Manchuria Railway Zone",
+     "6": "Kwantung Leased Territory",
+     "7": "South Manchuria Railway Zone",
+     "8": "South Seas Mandate",
+     "9": "Japan proper"
+    },
+    "cols": [
+     {
+      "c": 4
+     },
+     {
+      "c": 5,
+      "m": "male"
+     },
+     {
+      "c": 6,
+      "m": "female"
+     },
+     {
+      "c": 1,
+      "m": "households"
+     }
+    ],
+    "n": "Korea 1920: register-based present population"
+   },
+   {
+    "part": 1,
+    "in": "Japan",
+    "pt": "other",
+    "d": "1925-10-01",
+    "b": "census",
+    "rp": {
+     "0": "Japanese Empire",
+     "1": "-",
+     "2": "Korea",
+     "3": "Taiwan",
+     "4": "Karafuto",
+     "5": "Kwantung Leased Territory and South Manchuria Railway Zone",
+     "6": "Kwantung Leased Territory",
+     "7": "South Manchuria Railway Zone",
+     "8": "South Seas Mandate",
+     "9": "Japan proper"
+    },
+    "cols": [
+     {
+      "c": 4
+     },
+     {
+      "c": 5,
+      "m": "male"
+     },
+     {
+      "c": 6,
+      "m": "female"
+     },
+     {
+      "c": 1,
+      "m": "households"
+     }
+    ]
+   },
+   {
+    "part": 2,
+    "in": "Japan",
+    "pt": "other",
+    "d": "1930-10-01",
+    "b": "census",
+    "rp": {
+     "0": "Japanese Empire",
+     "1": "-",
+     "2": "Korea",
+     "3": "Taiwan",
+     "4": "Karafuto",
+     "5": "Kwantung Leased Territory and South Manchuria Railway Zone",
+     "6": "Kwantung Leased Territory",
+     "7": "South Manchuria Railway Zone",
+     "8": "South Seas Mandate",
+     "9": "Japan proper"
+    },
+    "cols": [
+     {
+      "c": 4
+     },
+     {
+      "c": 5,
+      "m": "male"
+     },
+     {
+      "c": 6,
+      "m": "female"
+     },
+     {
+      "c": 1,
+      "m": "households"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-takumu-1931:p0019_2",
+  "x": [
+   {
+    "rows": "dates",
+    "n": "year-end figures; 1925 South Seas Oct 1",
+    "cols": [
+     {
+      "c": 3,
+      "p": "Korea"
+     },
+     {
+      "c": 5,
+      "p": "Taiwan"
+     },
+     {
+      "c": 7,
+      "p": "Karafuto"
+     },
+     {
+      "c": 9,
+      "p": "Kwantung Leased Territory and South Manchuria Railway Zone"
+     },
+     {
+      "c": 11,
+      "p": "South Seas Mandate"
+     },
+     {
+      "c": 13,
+      "p": "Japan proper",
+      "b": "registered",
+      "n": "registered (honseki) population"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-takumu-1931:p0020_1",
+  "x": [
+   {
+    "rows": "dates",
+    "p": "Korea",
+    "b": "resident",
+    "only": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "cols": [
+     {
+      "c": 3
+     },
+     {
+      "c": 4,
+      "m": "male"
+     },
+     {
+      "c": 5,
+      "m": "female"
+     },
+     {
+      "c": 1,
+      "m": "households"
+     },
+     {
+      "c": 13,
+      "g": "japanese"
+     },
+     {
+      "c": 14,
+      "g": "japanese",
+      "m": "male"
+     },
+     {
+      "c": 15,
+      "g": "japanese",
+      "m": "female"
+     },
+     {
+      "c": 11,
+      "g": "japanese",
+      "m": "households"
+     },
+     {
+      "c": 23,
+      "g": "foreign"
+     },
+     {
+      "c": 8,
+      "g": "korean"
+     },
+     {
+      "c": 9,
+      "g": "korean",
+      "m": "male"
+     },
+     {
+      "c": 10,
+      "g": "korean",
+      "m": "female"
+     },
+     {
+      "c": 6,
+      "g": "korean",
+      "m": "households"
+     }
+    ]
+   },
+   {
+    "rows": "dates",
+    "p": "Taiwan",
+    "b": "resident",
+    "only": [
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "cols": [
+     {
+      "c": 3
+     },
+     {
+      "c": 4,
+      "m": "male"
+     },
+     {
+      "c": 5,
+      "m": "female"
+     },
+     {
+      "c": 1,
+      "m": "households"
+     },
+     {
+      "c": 13,
+      "g": "japanese"
+     },
+     {
+      "c": 14,
+      "g": "japanese",
+      "m": "male"
+     },
+     {
+      "c": 15,
+      "g": "japanese",
+      "m": "female"
+     },
+     {
+      "c": 11,
+      "g": "japanese",
+      "m": "households"
+     },
+     {
+      "c": 23,
+      "g": "foreign"
+     },
+     {
+      "c": 8,
+      "g": "taiwanese"
+     },
+     {
+      "c": 9,
+      "g": "taiwanese",
+      "m": "male"
+     },
+     {
+      "c": 10,
+      "g": "taiwanese",
+      "m": "female"
+     },
+     {
+      "c": 6,
+      "g": "taiwanese",
+      "m": "households"
+     }
+    ]
+   },
+   {
+    "rows": "dates",
+    "p": "Karafuto",
+    "b": "resident",
+    "only": [
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32
+    ],
+    "cols": [
+     {
+      "c": 3
+     },
+     {
+      "c": 4,
+      "m": "male"
+     },
+     {
+      "c": 5,
+      "m": "female"
+     },
+     {
+      "c": 1,
+      "m": "households"
+     },
+     {
+      "c": 13,
+      "g": "japanese"
+     },
+     {
+      "c": 14,
+      "g": "japanese",
+      "m": "male"
+     },
+     {
+      "c": 15,
+      "g": "japanese",
+      "m": "female"
+     },
+     {
+      "c": 11,
+      "g": "japanese",
+      "m": "households"
+     },
+     {
+      "c": 23,
+      "g": "foreign"
+     }
+    ]
+   },
+   {
+    "rows": "dates",
+    "p": "Kwantung Leased Territory and South Manchuria Railway Zone",
+    "b": "resident",
+    "only": [
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43
+    ],
+    "cols": [
+     {
+      "c": 3
+     },
+     {
+      "c": 4,
+      "m": "male"
+     },
+     {
+      "c": 5,
+      "m": "female"
+     },
+     {
+      "c": 1,
+      "m": "households"
+     },
+     {
+      "c": 13,
+      "g": "japanese"
+     },
+     {
+      "c": 14,
+      "g": "japanese",
+      "m": "male"
+     },
+     {
+      "c": 15,
+      "g": "japanese",
+      "m": "female"
+     },
+     {
+      "c": 11,
+      "g": "japanese",
+      "m": "households"
+     },
+     {
+      "c": 23,
+      "g": "foreign"
+     },
+     {
+      "c": 8,
+      "g": "chinese"
+     },
+     {
+      "c": 9,
+      "g": "chinese",
+      "m": "male"
+     },
+     {
+      "c": 10,
+      "g": "chinese",
+      "m": "female"
+     },
+     {
+      "c": 6,
+      "g": "chinese",
+      "m": "households"
+     }
+    ],
+    "n": "native column = Chinese and Manchukuo nationals"
+   },
+   {
+    "rows": "dates",
+    "p": "South Seas Mandate",
+    "b": "resident",
+    "only": [
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54
+    ],
+    "cols": [
+     {
+      "c": 3
+     },
+     {
+      "c": 4,
+      "m": "male"
+     },
+     {
+      "c": 5,
+      "m": "female"
+     },
+     {
+      "c": 1,
+      "m": "households"
+     },
+     {
+      "c": 13,
+      "g": "japanese"
+     },
+     {
+      "c": 14,
+      "g": "japanese",
+      "m": "male"
+     },
+     {
+      "c": 15,
+      "g": "japanese",
+      "m": "female"
+     },
+     {
+      "c": 11,
+      "g": "japanese",
+      "m": "households"
+     },
+     {
+      "c": 23,
+      "g": "foreign"
+     },
+     {
+      "c": 8,
+      "g": "islander"
+     },
+     {
+      "c": 9,
+      "g": "islander",
+      "m": "male"
+     },
+     {
+      "c": 10,
+      "g": "islander",
+      "m": "female"
+     },
+     {
+      "c": 6,
+      "g": "islander",
+      "m": "households"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-takumu-1931:p0021_1",
+  "skip": "occupation columns only"
+ },
+ {
+  "t": "japan-takumu-1931:p0025_1",
+  "x": [
+   {
+    "part": 0,
+    "pt": "city",
+    "in": "Korea",
+    "only": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "b": "other",
+    "cols": [
+     {
+      "c": 2,
+      "d": "1929"
+     },
+     {
+      "c": 3,
+      "d": "1930"
+     },
+     {
+      "c": 4,
+      "d": "1931"
+     }
+    ]
+   },
+   {
+    "part": 0,
+    "pt": "city",
+    "in": "Taiwan",
+    "only": [
+     26,
+     27,
+     30,
+     33,
+     41,
+     42,
+     46
+    ],
+    "b": "other",
+    "cols": [
+     {
+      "c": 2,
+      "d": "1929"
+     },
+     {
+      "c": 3,
+      "d": "1930"
+     },
+     {
+      "c": 4,
+      "d": "1931"
+     }
+    ]
+   },
+   {
+    "part": 0,
+    "pt": "town",
+    "in": "Taiwan",
+    "only": [
+     28,
+     29,
+     31,
+     32,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     43,
+     44,
+     45,
+     47,
+     48,
+     49,
+     50
+    ],
+    "b": "other",
+    "cols": [
+     {
+      "c": 2,
+      "d": "1929"
+     },
+     {
+      "c": 3,
+      "d": "1930"
+     },
+     {
+      "c": 4,
+      "d": "1931"
+     }
+    ],
+    "rp": {
+     "35": "Qingshui",
+     "37": "Fengyuan"
+    }
+   },
+   {
+    "part": 0,
+    "pt": "city",
+    "in": "Karafuto",
+    "only": [
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60,
+     61,
+     62
+    ],
+    "b": "other",
+    "cols": [
+     {
+      "c": 2,
+      "d": "1929"
+     },
+     {
+      "c": 3,
+      "d": "1930"
+     },
+     {
+      "c": 4,
+      "d": "1931"
+     }
+    ],
+    "rp": {
+     "52": "Toyohara"
+    }
+   },
+   {
+    "part": 0,
+    "pt": "city",
+    "in": "Kwantung",
+    "only": [
+     64,
+     65,
+     66,
+     67,
+     68,
+     69
+    ],
+    "b": "other",
+    "cols": [
+     {
+      "c": 2,
+      "d": "1929"
+     },
+     {
+      "c": 3,
+      "d": "1930"
+     },
+     {
+      "c": 4,
+      "d": "1931"
+     }
+    ]
+   },
+   {
+    "part": 0,
+    "pt": "city",
+    "in": "Manchuria",
+    "only": [
+     71,
+     72,
+     74,
+     76,
+     77,
+     78,
+     79,
+     80,
+     82,
+     83,
+     84,
+     86,
+     87,
+     89
+    ],
+    "b": "other",
+    "cols": [
+     {
+      "c": 2,
+      "d": "1929"
+     },
+     {
+      "c": 3,
+      "d": "1930"
+     },
+     {
+      "c": 4,
+      "d": "1931"
+     }
+    ],
+    "n": "railway zone part; consular-area figures omitted"
+   },
+   {
+    "part": 0,
+    "pt": "island",
+    "in": "South Seas",
+    "only": [
+     91,
+     92,
+     93,
+     94,
+     95,
+     96,
+     97,
+     98,
+     99,
+     100,
+     101,
+     102,
+     103,
+     104,
+     105,
+     106
+    ],
+    "b": "other",
+    "cols": [
+     {
+      "c": 2,
+      "d": "1929"
+     },
+     {
+      "c": 3,
+      "d": "1930"
+     },
+     {
+      "c": 4,
+      "d": "1931"
+     }
+    ]
+   },
+   {
+    "part": 0,
+    "pt": "city",
+    "in": "Japan",
+    "only": [
+     108,
+     109,
+     110,
+     111,
+     112,
+     113,
+     114,
+     115,
+     116
+    ],
+    "b": "census",
+    "cols": [
+     {
+      "c": 3,
+      "d": "1930-10-01"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-takumu-1931:p0037_1",
+  "skip": "farmers only"
+ },
+ {
+  "t": "japan-takumu-1931:p0042_3",
+  "skip": "fishing households only"
+ },
+ {
+  "t": "japan-takumu-1931:p0083_1",
+  "x": [
+   {
+    "pt": "country",
+    "in": "World",
+    "d": "1930-10-01",
+    "b": "census",
+    "g": "japanese",
+    "n": "Japanese subjects incl. Koreans and Taiwanese residing abroad (census totals)",
+    "rp": {
+     "0": "World",
+     "1": "Asia",
+     "2": "Europe",
+     "3": "North America",
+     "4": "South America",
+     "5": "Africa",
+     "6": "Oceania",
+     "7": "North Sakhalin",
+     "8": "Siberia",
+     "9": "China",
+     "10": "Manchuria",
+     "23": "-",
+     "40": "-",
+     "41": "-",
+     "42": "-",
+     "38": "Hawaii",
+     "24": "United States",
+     "11": "Hong Kong",
+     "15": "British Malaya",
+     "16": "-",
+     "17": "British India",
+     "18": "Dutch East Indies",
+     "19": "Philippines"
+    },
+    "cols": [
+     {
+      "c": 1
+     },
+     {
+      "c": 2,
+      "m": "male"
+     },
+     {
+      "c": 3,
+      "m": "female"
+     }
+    ]
+   }
+  ]
+ }
+]

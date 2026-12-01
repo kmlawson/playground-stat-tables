@@ -3,7 +3,7 @@
 import json, os, re, glob
 HERE = os.path.dirname(os.path.abspath(__file__)); SITE = os.path.dirname(os.path.dirname(HERE))
 TOPICS = [("Land and climate", ["土地及氣象", "土地"]), ("Population", ["人口"]), ("Justice and prisons", ["司法"]),
-          ("Religion", ["宗教", "神社及宗敎", "神社及宗教"]), ("Education", ["教育", "敎育"]), ("Public health", ["衞生", "衛生"]),
+          ("Religion", ["宗教", "神社及宗敎", "神社及宗教", "宗教及教育"]), ("Education", ["教育", "敎育", "宗教及教育"]), ("Public health", ["衞生", "衛生"]),
           ("Finance", ["財政"]), ("Agriculture, fisheries, mining and industry", ["産業", "產業", "農林業", "水産業", "水產業", "鑛業及工業"]),
           ("Commerce and banking", ["商業及金融", "商工業及金融"]), ("Trade", ["貿易"]), ("Transport", ["交通"]), ("Communications", ["通信"]),
           ("South Manchuria Railway Company", ["南滿洲鐵道株式會社"]),
