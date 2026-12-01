@@ -1,7 +1,7 @@
 You are matching recurring statistical tables across editions of the same report, so a website can link "similar tables" between editions and show them side by side.
 
 Working folder: /Users/kml/shell/projects/yearbooks/japanyearbooks/stat-tables-site/build/crosslinks
-Your mission TK2 covers these listing files (in listings/): japan-takumu--education.txt, japan-takumu--justice-and-prisons.txt, japan-takumu--finance.txt, japan-takumu--commerce-and-banking.txt, japan-takumu--land-and-climate.txt
+Your mission TAK2 covers these listing files (in listings/): japan-takumu--education.txt, japan-takumu--justice-and-prisons.txt, japan-takumu--finance.txt, japan-takumu--commerce-and-banking.txt, japan-takumu--land-and-climate.txt
 These are editions of 拓務統計 (Statistics of the Ministry of Colonial Affairs), japan-takumu-1932, -1933 and -1939 (more editions will be added later): Japanese, tables numbered and usually broken down by territory (朝鮮, 臺灣, 樺太, 關東州, 南洋群島, 內地) and year. Numbering and titles shift a little between editions (e.g. 現住戸口 / 現住戶口; 1939 drops 關東州 and splits 產業 into separate sections).
 Each listing holds every table in one topic from each edition, one line per table:
   slug | id | chapter | printed pages | title | caption | column headings | first-column row labels

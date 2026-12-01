@@ -7,7 +7,7 @@ TOPICS = [("Land and climate", ["土地及氣象", "土地"]), ("Population", ["
           ("Finance", ["財政"]), ("Agriculture, fisheries, mining and industry", ["産業", "產業", "農林業", "水産業", "水產業", "鑛業及工業"]),
           ("Commerce and banking", ["商業及金融", "商工業及金融"]), ("Trade", ["貿易"]), ("Transport", ["交通"]), ("Communications", ["通信"]),
           ("South Manchuria Railway Company", ["南滿洲鐵道株式會社"]),
-          ("Development companies (Oriental Development and others)", ["東洋拓殖株式會社", "東洋拓殖株式會社,臺灣拓殖株式會社,南洋拓殖株式會社"]),
+          ("Development companies (Oriental Development and others)", ["東洋拓殖株式會社", "東洋拓殖株式會社,臺灣拓殖株式會社,南洋拓殖株式會社", "東洋拓殖株式會社, 臺灣拓殖株式會社, 南洋拓殖株式會社"]),
           ("Emigration and Japanese abroad", ["移殖民及海外拓殖事業", "移植民及海外拓殖事業"])]
 books = sorted(os.path.basename(f)[:-5] for f in glob.glob(os.path.join(SITE, "data", "japan-takumu-*.json")) if re.match(r"japan-takumu-\d{4}\.json$", os.path.basename(f)))
 chs = {b: {t["chapter"] for t in json.load(open(os.path.join(SITE, "data", b + ".json")))} for b in books}

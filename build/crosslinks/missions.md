@@ -143,4 +143,5 @@ TI1 public-finance/monopolies/officials 67 new; TI2 justice/prisons/police 101; 
   topicmaps/taiwan-kyoiku.json (24 topics), llm_jobs/tk_topicmap.json, llm_jobs/tk_families.json (6 calls, 4 listings
   each) → families/taiwan-kyoiku--*.json: 63 families, 169 tables. Status: done.
 
-- TK1–TK3 (2026-12-01): series japan-takumu (拓務統計 1932, 1933, 1939), new series, 15 listings → families (Sonnet); done. Later editions to be added in update mode.
+- TAK1–TAK3 (2026-12-01): series japan-takumu (拓務統計 1932, 1933, 1939), new series, 15 listings → families (Sonnet); done. (First saved as TK1–TK3, which overwrote the 2026-11-18 TK1 prompt; renamed and TK1 restored.)
+- TAK4–TAK6 (2026-12-01): japan-takumu update mode, new edition 1937; 15 listings (Sonnet); done.
