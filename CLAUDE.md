@@ -84,7 +84,7 @@ Other files to read when the task needs them:
    (`{"entries": [{"level", "title", "page", "src"}]}`, every chapter and listed section); re-read uncertain page
    numbers from tight crops. Unpaged entries get a `found_leaf` from survey/mission headings — never from a dedicated
    re-read of the book. `python3 ../_pipeline/toc_leaves.py <book>/_work` maps pages to leaves via `plan/survey.json`.
-4. **Brief and missions.** Copy `build/example/BRIEF.md` (rules, JSON format, a "This book" section: language,
+4. **Brief and missions.** Copy `build/example/BRIEF_arabic.md` (Arabic figures / English text: 3-vs-8 rule) or `BRIEF_kanji.md` (kanji numerals: 一/二/三 rule) as `BRIEF.md` (rules, JSON format, a "This book" section: language,
    numerals, chapter naming, page numbering, layout quirks, units) and `MISSION.md`. `plan/make_plan.py` builds
    `missions.json` from the survey: frames grouped into table runs, a multi-frame table kept in one mission, very long
    runs cut into fragment missions (`tables/frag/`); model per mission from density and layout. `plan/prompt.py`,
@@ -101,7 +101,7 @@ Other files to read when the task needs them:
 6. **Errata slips** (正誤表) on front frames: transcribe into `_work/errata.json` and attach each correction as a note.
 7. **English layer** (title translations) — required for every Japanese, Chinese and Korean book, before the first
    build: `docs/stages/translations.md`.
-8. **BOOKS entry, build, downloads** (below), then the post-build stages, each with its own instructions:
+8. **BOOKS entry, build, downloads** (below; also `python3 build/types/make_types.py` — the home page's Type view, `build/book_types.json`: a new book that matches no rule lands in Books on particular subjects → Other and is printed; add a rule), then the post-build stages, each with its own instructions:
    - **Tags** (every book): `docs/stages/tags.md`.
    - **Similar tables / Compare** (every book in a series — including a second edition, which starts a new series;
      user, 2026-11-10): `docs/stages/similar-tables.md`.

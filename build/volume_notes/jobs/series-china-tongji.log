@@ -1,0 +1,241 @@
+OpenAI Codex v0.172.0
+--------
+workdir: /Users/kml/shell/projects/yearbooks/japanyearbooks/stat-tables-site/build/volume_notes
+model: gpt-6.2-sol
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: high
+reasoning summaries: none
+session id: 01a23118-a7c5-71e0-9fbc-41819592ae0e
+--------
+user
+You are writing a short research note for a website that publishes transcribed statistical tables from historical sources on East Asia and the Japanese Empire (1870s–1950). Visitors are mostly history students reading the tables as historical sources.
+
+Subject (series): 中華民國統計提要 (Statistical Abstract of the Republic of China)
+Volumes of it on the site:
+- 中華民國統計提要 1935 — Statistical Abstract of the Republic of China, 民國二十四年輯 (1935 compilation) — 國民政府主計處統計局 (Directorate of Statistics, National Government), Nanking, 1935
+- 中華民國統計提要 1947 — Statistical Abstract of the Republic of China, 1947 (民國三十六年) — 國民政府主計處統計局 (Directorate of Statistics, National Government), Nanking, 1947
+
+Use web search to research the series and write, in English, a Markdown note of about 700–1,200 words with these sections:
+# 中華民國統計提要 (Statistical Abstract of the Republic of China)
+## In brief — 2–3 sentences.
+## Who produced it and why — the publishing body, its place in the government/colonial administration or organisation, the purpose and intended readers, how long it ran and how it changed.
+## How the data were gathered — the reporting system behind the figures (which offices reported, censuses vs. administrative returns vs. surveys, sampling, reference dates, units, coverage of different populations such as colonised peoples, Japanese settlers, foreigners), known changes in definitions or coverage, and known weaknesses or biases.
+## Reading the tables critically — 4–7 concrete points a student should keep in mind when using these figures (e.g. what is excluded, comparability across years/territories, official framing, revisions, where the figures were copied from).
+## Further reading — 4–8 key texts that discuss this source or the statistics it rests on (scholarly books and articles in English, Japanese, Korean or Chinese; give author, title, publisher/journal, year). Prefer works you could confirm exist via search.
+## Sources consulted — the web pages and works you actually used, with URLs where available.
+
+Rules: cite only works you found; never invent a reference, page number or URL — if you are unsure a work exists, leave it out. Mark any claim you could not confirm as uncertain. Do not pad: if little is known, say so briefly. Reply with ONLY the Markdown note (no preamble).
+codex
+I’ll check the two volumes and the scholarship on Republican China’s statistical system, with particular attention to how the tables were compiled and what they cover.
+web search: 
+web search: 中華民國統計提要 民國二十四年輯 1935 國民政府 主計處 統計局 前言 數位 ...
+web search: 
+web search: 
+web search: "中華民國統計提要" "三十六" 1947 前言 pdf 民國圖書 ...
+web search: site:froginawell.net/reference/old-tables "中華民國統計提要 1935"
+web search: 
+web search: 
+web search: '中華民國統計提要 1947'
+web search: "Turning Society into Graphs" Shanxi journal Qiao author ...
+web search: 
+web search: 
+web search: 
+web search: "中華民國統計提要" "36年" 1947 人口 臺灣 統計 1946 主計處 ...
+web search: 
+web search: 
+web search: "Le petit âge d’or statistique de la décennie de Nankin" statistics Nankin ...
+web search: 
+web search: 
+web search: 
+web search: 'POPULATION BY PROVINCES'
+web search: https://books.openedition.org/pressesinalco/27790
+web search: 
+web search: 'Maritime Customs'
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 
+exec
+/bin/zsh -lc "pwd && ls -la && rg --files -g '*tongji*' -g 'AGENTS.md' ../.." in /Users/kml/shell/projects/yearbooks/japanyearbooks/stat-tables-site/build/volume_notes
+web search: Tong Lam A Passion for Facts social surveys Chinese society 1900 1949 University California Press ...
+ succeeded in 2213ms:
+/Users/kml/.zlogin:9: nice(5) failed: operation not permitted
+/Users/kml/.zlogin:zcompile:13: can't write zwc file: /Users/kml/.zcompdump.zwc
+/Users/kml/shell/projects/yearbooks/japanyearbooks/stat-tables-site/build/volume_notes
+total 72
+drwxr-xr-x   8 kml  staff    256 Dec  1 10:14 .
+drwxr-xr-x  41 kml  staff   1312 Dec  1 10:00 ..
+drwxr-xr-x  61 kml  staff   1952 Dec  1 10:14 jobs
+-rw-r--r--   1 kml  staff  10125 Dec  1 10:09 series-china-handbook.md
+-rw-r--r--   1 kml  staff  10404 Dec  1 10:14 series-china-smc.md
+-rw-r--r--   1 kml  staff      0 Dec  1 10:13 series-china-tongji.md.tmp
+-rw-r--r--   1 kml  staff  10212 Dec  1 10:13 series-china.md
+-rw-r--r--   1 kml  staff      0 Dec  1 10:14 series-chinese-yb.md.tmp
+../../topics/maps/china-tongji-1947.json
+../../topics/maps/china-tongji-1935.json
+../../downloads/china-tongji-1947-tables.xlsx
+../../downloads/china-tongji-1935-tables.xlsx
+../../data/china-tongji-1947.json
+../../data/china-tongji-1947-toc.json
+../../data/tags/books/china-tongji-1947.json
+../../data/tags/books/china-tongji-1935.json
+../../data/china-tongji-1935-toc.json
+../../data/china-tongji-1935.json
+../../build/translations/china-tongji-1947.json
+../../build/translations/china-tongji-1935.json
+../../build/crosslinks/families/china-tongji--public-finance-and-banking.json
+../../build/crosslinks/families/china-tongji--education.json
+../../build/crosslinks/families/china-tongji--area-and-population.json
+../../build/crosslinks/families/china-tongji--agriculture-forestry-and-land.json
+../../build/crosslinks/families/china-tongji--government-justice-and-officials.json
+../../build/crosslinks/families/china-tongji--social-affairs-and-public-health.json
+../../build/crosslinks/families/china-tongji--communications.json
+../../build/crosslinks/families/china-tongji--mining-industry-commerce-and-prices.json
+../../build/volume_notes/series-china-tongji.md.tmp
+../../build/volume_notes/jobs/series-china-tongji.prompt
+../../build/volume_notes/jobs/series-china-tongji.log
+../../build/crosslinks/listings/china-tongji--government-justice-and-officials.txt
+../../build/crosslinks/listings/china-tongji--agriculture-forestry-and-land.txt
+../../build/crosslinks/listings/china-tongji--social-affairs-and-public-health.txt
+../../build/crosslinks/listings/china-tongji--public-finance-and-banking.txt
+../../build/crosslinks/listings/china-tongji--communications.txt
+../../build/crosslinks/listings/china-tongji--mining-industry-commerce-and-prices.txt
+../../build/crosslinks/listings/china-tongji--education.txt
+../../build/crosslinks/listings/china-tongji--area-and-population.txt
+
+exec
+/bin/zsh -c "python3 -c '
+import json
+for year in (1935,1947):
+ f=json.load(open(f\"../../data/china-tongji-{year}.json\"))
+ print(year,type(f),list(f)[:20] if isinstance(f,dict) else len(f))
+ for k,v in f.items():
+  if isinstance(v,list): print(k,len(v),str(v[0])[:800])
+  elif isinstance(v,dict): print(k,list(v)[:18])
+  else: print(k,str(v)[:200])'" in /Users/kml/shell/projects/yearbooks/japanyearbooks/stat-tables-site/build/volume_notes
+ exited 1 in 2328ms:
+Traceback (most recent call last):
+1935 <class 'list'> 348
+  File "<string>", line 6, in <module>
+    for k,v in f.items():
+               ^^^^^^^
+AttributeError: 'list' object has no attribute 'items'
+
+exec
+/bin/zsh -c "python3 -c '
+import json
+for year in (1935,1947):
+ f=json.load(open(f\"../../data/china-tongji-{year}.json\"))
+ print(year,len(f), list(f[0]))
+ print({k:str(v)[:240] for k,v in f[0].items()})
+'" in /Users/kml/shell/projects/yearbooks/japanyearbooks/stat-tables-site/build/volume_notes
+ succeeded in 12264ms:
+1935 348 ['image', 'images', 'printed_pages', 'chapter', 'table_no', 'title', 'caption_extra', 'continued', 'parts', 'footnotes', 'transcriber_notes', 'id', 'scans', 'en']
+{'image': 'p0044', 'images': "['p0044', 'p0045']", 'printed_pages': "['4', '5']", 'chapter': '第一類 疆界與地勢', 'table_no': '1', 'title': '疆界經緯度及面積', 'caption_extra': '', 'continued': 'False', 'parts': "[{'label': None, 'columns': ['地域別', '中心位置 — 東經', '中心位置 — 北緯', '東極 — 地名', '東極 — 東經', '東極 — 北緯', '西極 — 地名', '西極 — 東經', '西極 — 北緯', '南極 — 地名', '南極 — 東經', '南極 — 北緯', '北極 — 地名', '北極 — 東經', '北極 — 北緯', '長闊 — 東至西(公里)', '長闊 — 南至北(公里)', '面積(方公里) — (甲)", 'footnotes': "['材料來源：1.位置欄係根據民國二十三年四月出版之丁文江等所編之「中華新地圖」編製或測算。 2.長闊欄係根據民國二十年一月再版之亞新地學社之「中華析類分省圖」折算。 3.面積(甲)係根據民國二十二年「申報年鑑」B——2頁曾世英測算之數字 (乙)係根據民國二十二年及二十三年內政部「內政調查統計表」第一,第二,第三,第四,第六,第十各期,其中廣西一省,係根據廣西統計局民國二十二年「第一回廣西年鑑」137-139頁數字;綏遠一省,係根據綏遠省政府民國二十二年十二月「綏遠概況」上冊", 'transcriber_notes': "['Rows: 31 as printed (總計 + 30 regions; 30 regions read from p0044 left half and p0045 right half, matched by order and by region count).', 'Row labels and place names are printed letter-spaced; spaces removed here. 總計 row prints figures on", 'id': 'p0044_1', 'scans': "[{'label': 'scan leaf 44', 'url': 'https://commons.wikimedia.org/w/index.php?title=File:NLC511-027032013016022-15763_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%B5%B1%E8%A8%88%E6%8F%90%E8%A6%81.pdf&page=44'}, {'label': 'scan leaf 45', 'url': 'h", 'en': "{'t': 'Boundaries: Latitude, Longitude and Area', 'd': 'Gives the latitude, longitude and area of the country and its provinces and other territories.'}"}
+1947 80 ['image', 'images', 'printed_pages', 'chapter', 'table_no', 'title', 'caption_extra', 'continued', 'parts', 'footnotes', 'transcriber_notes', 'id', 'scans', 'en']
+{'image': 'p0006', 'images': "['p0006']", 'printed_pages': "['1']", 'chapter': '第一類 土地與人口', 'table_no': '1', 'title': '全國土地面積(1) Area (1)', 'caption_extra': "民國三十六年五月 May, 1947\n單位： Uuit: Sq.Km. (printed 'Uuit'; unit 平方公里 = square kilometres)", 'continued': 'False', 'parts': "[{'label': None, 'columns': ['地域別 Locality', '面積 Area', '佔總面積之百分數 Percentage of total area'], 'rows': [['總計 Total', '9,736,288', '100.00'], ['江蘇 Kiangsu', '108,315', '1.11'], ['浙江 Chekiang', '102,646', '1.05'], ['安徽 Anhwei', '140,687', '1.4", 'footnotes': "['材料來源：內政部統計處根據方域司之材料編製。 Source: Compiled by the Statistical Department of the Ministry of Interior from data reported by the Department of Administration Area of the Ministry.', '說明：(1)大連，西安，漢口，廣州，各院轄市面積包括在各該省面積內。 Note:(1) The areas of the", 'transcriber_notes': "['Layout: two frames side by side (left 23 rows incl. Total; right 22 rows), one continuous list of 45 rows as printed.', 'Rows: 45 as printed (left 23 incl. Total, right 22).', 'Shensi (陜西) area cell [?]: the middle digit of 187,909 is a d", 'id': 'p0006_1', 'scans': "[{'label': 'scan leaf 6', 'url': 'https://commons.wikimedia.org/w/index.php?title=File:SSID-11330959_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%B5%B1%E8%A8%88%E6%8F%90%E8%A6%81.pdf&page=6'}]", 'en': "{'t': 'Area of the Provinces and Municipalities, May 1947', 'd': 'Area in square kilometres and percentage of the national total for each province, municipality and other territory, with a national total.'}"}
+
+web search: 
+web search: Taiwan 1946 household registration Japanese repatriation Taiwan provincial statistics 1946 statistical abstract Taiwan indigenous population historical ...
+codex
+The 1935 label refers to the compilation, while the printed volume appeared in 1936. The 1947 tables also mix reporting dates, so I’ll use specific table notes to show what can be compared across the two volumes.
+exec
+/bin/zsh -c "python3 -c '
+import json
+for year, ids in [(1935,[59,61,62,63,64,65,66,67,68,69,70,127,199]),(1947,[1,2,3,4,5,19,20,21,70,73])]:
+ print(year)
+ for t in json.load(open(f\"../../data/china-tongji-{year}.json\")):
+  if t[\"table_no\"] not in ids: continue
+  print(t[\"table_no\"],t[\"id\"],t[\"printed_pages\"][:4],t[\"title\"],t[\"caption_extra\"],str(t[\"footnotes\"])[:1450])
+  if t[\"table_no\"] in [1,2,61,73]:
+   for p in t[\"parts\"][:1]:
+    print(p[\"columns\"], [row for row in p[\"rows\"] if any(any(q in str(c) for q in (\"台灣\",\"臺灣\",\"Taiwan\",\"Tibet\",\"蒙古\",\"遼寧\",\"西藏\",\"Manch\",\"吉林\")) for c in row[:2])])
+'" in /Users/kml/shell/projects/yearbooks/japanyearbooks/stat-tables-site/build/volume_notes
+web search: 
+ succeeded in 382ms:
+1935
+1947
+
+web search: 
+exec
+/bin/zsh -c "python3 -c '
+import json
+for year, ids in [(1935,[59,61,62,63,64,65,66,67,68,69,70,127,199]),(1947,[1,2,3,4,5,19,20,21,70,73])]:
+ print(year)
+ for t in json.load(open(f\"../../data/china-tongji-{year}.json\")):
+  if t[\"table_no\"] not in map(str,ids): continue
+  print(t[\"table_no\"],t[\"id\"],t[\"printed_pages\"][:4],t[\"title\"],t[\"caption_extra\"][:220],str(t[\"footnotes\"])[:1150])
+  if t[\"table_no\"] in [\"1\",\"2\",\"61\",\"73\"]:
+   for p in t[\"parts\"]:
+    print(p[\"columns\"][:10], [row for row in p[\"rows\"] if any(any(q in str(c) for q in (\"台灣\",\"臺灣\",\"Taiwan\",\"Tibet\",\"蒙古\",\"遼寧\",\"西藏\",\"Manch\",\"吉林\",\"總計\")) for c in row[:2])][:14])
+'" in /Users/kml/shell/projects/yearbooks/japanyearbooks/stat-tables-site/build/volume_notes
+ succeeded in 1262ms:
+1935
+59 p0267_1 ['218'] 華僑人數(1) 民國二十二年 ['材料來源: 根據僑務委員會民國二十三年四月「二週年紀念特刊」55—57頁編製。', '說明: (1) 係估計數字。']
+61 p0276_1 ['226'] 人口總數  ['材料來源: 1. 江蘇省根據民政廳民國二十四年一月直接造送之材料編製。', '2. 安徽,浙江,廣西,湖南,山西,河南,綏遠七省詳「人口之性比例—❷縣別」各省分縣表之材料來源。', '3. 福建省根據民政廳民國二十年報告,但其中尙缺七縣。', '4. 廣東,貴州,四川,新疆,寧夏,山東,河北,遼寧,吉林,黑龍江,熱河十一省。南京,北平,青島三市及威海衛區,根據內政部民國二十三年四月「內政調查統計表」第八期 6—14 頁編製。甘肅省根據民政廳二十二年之報告編製。', '5. 雲南省根據民政廳民國二十一年「雲南省戶口總調查統計報告書」第一部第二表編製。', '6. 江西省根據省政府經濟委員會民國二十二年十一月「經濟旬刊」第一卷第十七期2—4頁編製。', '7. 湖北省根據省政府祕書處統計室民國二十三年九月「調查與統計」第三期9—15頁編製。', '8. 西康省根據新亞細亞月刊社民國二十二年七月「新亞細亞」第六卷第一號9—11頁編製。', '9. 青海省根據新青海社民國二十二年八月「新青海」第一卷第八期 73—74 頁編製。', '10. 陝西省根據民政廳民國二十一年調查數。', '11. 察哈爾省根據民政廳「民政彙刊」附表編製。', '12. 蒙古根據武昌亞新地學社之數。', '13. 西藏根據內政部民國十七年「各省市戶口調查統計報告」643 頁編製。', '14. 上海根據上海市公安局民國二十二年十二月直接造送之材料編製。', '15. 西京根據陝西省會公安局民國二十二年十二月直接造送之材料編製。']
+['地域別', '年份', '總數'] [['總計', '', '444,486,537'], ['遼寧', '民國十九年', '15,253,687'], ['吉林', '民國十八年', '7,337,322'], ['蒙古', '民國十七年', '1,800,000'], ['西藏', '民國十七年', '3,722,011']]
+62 p0276_2 ['226'] 平均每戶人口數  ['材料來源: 1. 江蘇,安徽,浙江,廣西,江西,山西,河南七省詳「人口之密度—❷縣別」各省分縣表之材料來源。', '2. 福建省根據民政廳民國二十年報告,但其中尙缺七縣。', '3. 雲南,貴州,湖北,四川,新疆,寧夏,陝西,山東,河北,遼寧,吉林,黑龍江,熱河十三省。南京,北平,青島三市及威海衛區,根據內政部民國二十三年四月「內政調查統計表」第八期 6—14頁編製。', '4. 青海省根據新青海社民國二十二年八月「新青海」第一卷第八期 73—74 頁編製。', '5. 察哈爾省根據察哈爾民政廳民國二十三年「察哈爾民政彙刊」附表編製。', '6. 上海根據上海市公安局民國二十二年十二月直接造送之材料編製。', '說明: (1) 就戶口數已知各省市區計算。']
+63 p0277_1 ['227', '228', '229', '230'] 人口之性比例 ❶省別; ❷縣別 (甲)安徽 民國二十二年, (乙)浙江 民國二十一年, (丙)廣西 民國二十一年, (丁)湖南 民國二十一年; continues after p0280 ['材料來源: 1.江蘇省根據民政廳民國二十四年一月直接造送之材料編製。 2.安徽,浙江,廣西,湖南,山西,河南,綏遠七省詳「人口之性比例——❷縣別」各省分縣表之材料來源。 3.福建省根據民政廳民國二十年報告,但其中尚缺七縣。 4.廣東,貴州,四川,新疆,寧夏,山東,河北,遼寧,吉林,黑龍江,熱河十一省南京,北平,青島三市及威海衛區根據內政部民國二十三年四月「內政調查統計表」第八期 6—14 頁編製。甘肅省根據民政廳二十二年之報告編製。 5.雲南省根據民政廳民國二十一年「雲南省戶口總調查統計報告書」第一部第二表編製。 6.江西省根據省政府經濟委員會民國二十二年十一月「經濟旬刊」第一卷第十七期2—4頁編製。 7.湖北省根據省政府祕書處統計室民國二十三年九月「調查與統計」第三期 9—15 頁編製。 8.西康省根據新亞細亞月刊社民國二十二年七月「新亞細亞」第六卷第一號 9—11 頁編製。 9.青海省根據新青海社民國二十二年八月「新青海」第一卷第八期 73—74 頁編製。 10.陝西省根據民政廳民國二十一年調查數。 11.察哈爾省根據察哈爾民政廳「民政彙刊」附表編製。 12.蒙古根據武昌亞新地學社之數。 13.西藏根據內政部「民國十七年各省市戶口調查統計報告」643 頁編製。 14.上海根據上海市公安局民國二十二年十二月直接造送之材料編製。 15.西京根據陝西省會公安局民國二十二年十二月直接造送之材料編製。', '說明: (1)上海特別區(即公共租界法租界)內之中外戶口均不在上列數內,上海市區內外籍戶口 9556 人因性別不詳故未列入男女各別數內。 (2)上海市公安局造送之民國二十二年十二月戶口統計表中所列特別區人口數如下: [see Shanghai part] (3)因少數省分男女性別未詳故男女數之和不等於共計人口數。 (4)就男女性別已明各省市區計算。', '(甲)安徽省 材料來源: 根據安徽省民政廳二十二年八月「安徽民政公報」第二十八期統計欄,8—9 頁編製。 說明: (1)立煌縣人口數未詳,故不列入。', '(乙)浙江省 材料來源: 根據「浙江省二十一年度行政統計」民 62 及續三頁編製。', '(丙)廣西省 材料來源: 根據廣西統計局民國二十二年「第一回廣西年鑑」137—139 頁編製。 說明: (1)係廣西統計局根據民國二十,二十一兩年民政廳及團務處調查結果估計之數字。 (2)百位數四拾五入。 (3)僑民數不列入。', '(丁) 湖南省 材料來源： 根據湖南省政府民國二十一年「湖南省人口統計」1—2 頁編製。', '(丁) 湖南省 說明： (1)外僑人口數未計入。 (2)茶陵,邵陽,常德,衡陽,江華,沅陵,溆浦,乾城,石門九縣男女數未分列,故總計數內男女
+64 p0284_1 ['234', '235', '236'] 人口數量分組 ❶省別 (年份 per row); ❷縣別 (甲)江蘇 民國二十二年; (乙)安徽 民國二十二年; (丙)浙江 民國二十一年; (丁)廣西 民國二十一年; (戊)雲南 民國二十一年; (己)江西 民國二十二年; (庚)青海 民國二十二年; (辛)山西 民國二十年; (壬)河南 民國二十二年. Column headings in ❶ are population-size groups of counties (人口分組, number ['材料來源: 1.江蘇,安徽,浙江,廣西,雲南,湖南,江西,青海,山西,河南,綏遠十一省,根據「人口數量分組——❷縣別」及「人口之密度——❷縣別」各表之材料來源。 2.湖北,新疆,陝西,河北,遼寧,黑龍江,察哈爾七省,根據內政部民國十七年「各省市戶口調查統計報告」第175頁編製。 [source note of ❶省別]', '材料來源: 根據江蘇省民政廳二十四年一月直接造送之材料編製。 [(甲)江蘇]', '材料來源: 根據安徽省民政廳二十二年八月「安徽民政公報」第二十八期統計欄8—9頁編製。 [(乙)安徽]', '說明: (1)立煌縣計19880戶,口數未詳,故不列入。 [(乙)安徽]', '材料來源: 根據「浙江省二十一年度行政統計」民68頁編製。 [(丙)浙江]', '材料來源: 根據廣西統計局民國二十二年「第一回廣西年鑑」137—139頁編製。 [(丁)廣西]', '說明: (1)係廣西統計局根據民國二十,二十一兩年民政廳及團務處調查結果估計之數字。 (2)百位數四捨五入。 (3)僑民數未列入。 [(丁)廣西]', '材料來源: 根據雲南省民政廳民國二十一年「雲南省戶口總調查統計報告書」第一部第一及第二兩表編製。 [(戊)雲南] (the lower line of this source note is read from the page preview at lower resolution)', '說明: (1)局指設治局,其數共爲十五,尚待中央核准。 [(戊)雲南]', '材料來源: 根據國民政府軍事委員會委員長南昌行營民國二十三年二月「軍政旬刊」第十三十四期統計與圖表17—24頁編製。 [(己)江西]', '說明: (1)殘匪尚未肅清,不便調查,故僅列六十五縣及一政治局。 [(己)江西]', '材料來源: 根據新青海社民國二十二年八月「新青海」第一卷第八期73—74頁編製。 [(庚)青海]', '說明: (1)各縣寺廟男女共4,546人未計入。 [(庚)青海]', '材料來源: 根據山西省政府祕書處二十三年一月「民國二十年份山西戶口統計」93—100頁編製。 [(辛)山西]', '材料來源: 根據河南省政府民國二十三年十月「四年來施政統計」8—9表編製。 [(壬)河南]']
+65 p0287_1 ['237', '238', '239', '240'] 人口之密度  ['[❶省別] 材料來源: 1.江蘇,安徽,浙江,廣西,山西,河南,綏遠七省,詳「人口之密度——❷縣別」各省分縣表之材料來源。', '[❶省別] 2.福建,廣東,雲南,貴州,湖南,江西,湖北,四川,西康,青海,新疆,甘肅,寧夏,陝西,山東,河北,遼寧,吉林,黑龍江,熱河,察哈爾,蒙古,西藏之面積,根據內政部二十二年九月「內政調查統計表」第一期第4頁編製。', '[❶省別] 3.南京市面積根據首都警察廳民國十九年「首都戶口統計」各局界內人口密度及警力分配表編製。', '[❶省別] 4.上海市面積根據上海特別市政府民國十六年「行政統計概要」第39頁編製。', '[❶省別] 5.北平市面積根據北平市政府民國二十三年一月「統計月刊」第一期第15頁編製。', '[❶省別] 6.青島市面積根據青島市政府民國二十一年上半年「行政統計彙編」公安類第3頁編製。', '[❶省別] 7.福建,廣東,雲南,貴州,湖南,江西,湖北,四川,西康,青海,新疆,甘肅,寧夏,陝西,山東,河北,遼寧,吉林,黑龍江,熱河,察哈爾二十一省,蒙古,西藏兩地方,南京,上海,北平,青島,西京五市及威海衛戶口數均詳見「人口之性比例——❶省別」表之材料來源。', '[❶省別] 8.西京面積根據陝西省會公安局報告數編製。', '[❶省別] 9.威海衛面積根據威海衛管理公署報告數編製。', '[❶省別] 說明: (1)江蘇省原有面積109,504.30方公里,除去南京面積52.16方公里及上海面積457.85方公里外,列如上數。', '[❶省別] (2)陝西省原有面積187,407.52方公里,除去西京面積14.60方公里外,列如上數。', '[❶省別] (3)山東省原有面積180,557.71方公里,除去青島面積551.71方公里及威海衛面積663.31方公里外,列如上數。', '[❶省別] (4)河北省原有面積154,438.80方公里,除去北平面積718.69方公里外,列如上數。', '[❶省別] (5)南京西京面積均指警區而言。', '[❶省別] (6)上海特別區之面積32.82方公里及人口1,504,404人,均不在上列數內。', '[(甲)江蘇省各縣] 材料來源: 1.面積根據內政部民國二十二年十一月「內政調查統計表」第三期7—11頁編製。 2.戶口數根據江蘇省民政廳二十四年一月直接造送之材料編製。', '[(乙)安徽省各縣] 材料來源: 1.面積根據內政部民國二十二年二月「內政調查統計表」第六期16—17頁編製。 2.戶口數根據安徽省民政廳二十二年八月「安徽民政公報第二十八期統計欄8—9頁編製。', '[(乙)安徽省各縣] 說明: (1)計算全省總平均密度時,暫行劃歸鄂省管轄之英山縣,及由霍山,霍邱
+66 p0293_1 ['243', '244'] 人口之年齡分配 ❶江蘇省 民國二十年; ❷雲南省 民國二十一年; ❸南京市 民國十九年; ❹上海市 民國二十二年; ❺江寧縣 民國二十二年 (❹❺ on the continuation frame 表66 (續)) ['❶ 材料來源: 根據江蘇省民政廳民國二十年調查報告編製。', '❷ 材料來源: 根據雲南省民政廳民國二十一年「雲南全省戶口總調查統計報告書」第一部第三第四及第五三表編製。', '❷ 說明: (1)廢疾人數共134,989人,因原書無年齡分配之記載,故未列入。', '❸ 材料來源: 根據首都警察廳民國十九年「首都戶口統計」各局界內居民年齡分組統計表編製。', '❹ 材料來源: 根據上海市公安局民國二十二年每月造送之材料編製。', '❹ 說明: (1)數字係全年各月之平均。', '❺ 材料來源: 根據江寧縣政府民國二十二年人口普查統計編製。']
+67 p0294_1 ['244'] 人口之婚姻狀況 ❶浙江省 民國二十一年; ❷江寧縣 民國二十二年 ['❶ 材料來源: 根據浙江省政府民國二十三年編印之「浙江省二十一年度行政統計」民85表編製。', '❷ 材料來源: 根據江蘇 江寧縣政府民國二十二年戶口普查統計結果編製。', '❷ 說明: (1)婚姻狀況未詳之男子4,269人,女子2人,年齡未詳之男子179人,女子113人,均未列入,故本表總計數,較該縣全人口數少4,563人。 (2)包括離婚人數。']
+68 p0295_1 ['245', '246', '247', '248'] 人口之職業分配  ['材料來源: 根據雲南省民政廳民國二十一年「雲南省戶口總調查統計報告書」第一部第十三，十四，十五，十六，十七，十八，十九，二十等八表編製。', '說明: (1)本表所列失業人數，係指各類有業者在調查期間暫時失業之人數，與第一欄總數無關，姑列表末，以備查考。(2)原書職業分類有學界，不當職業，家事三類，爲規定表式中所無，惟家事一項，應歸入人事服務欄中，故改列之；學界一類，係指職員人數，故併入自由職業欄；不正當職業人數，併入無業欄。', '材料來源: 根據首都警察廳民國十九年首都「戶口統計」編製。 (❷)', '材料來源: 根據江蘇江寧縣政府民國二十二年戶口普查之統計結果編製。 (❸)']
+69 p0309_2 ['259', '260', '261', '262'] 人口之識字能力  ['材料來源: 根據安徽省民政廳民國二十二年調查報告編製。 (❶)', '材料來源: 根據雲南省民政廳民國二十一年「雲南省戶口總調查統計報告書」第七第九第十二等三表編製。 (❷)', '說明: (1)本表所列人數,係指各該縣六歲至四十九歲之人數而言,其他五歲以下五十歲以上者均未計入。 (2)威信等十五設治局尚待中央核准。']
+70 p0313_1 ['263'] 人口之異動  ['材料來源: 根據南京,上海,北平,青島,杭州,福州,漢口,蘭州,濟南,天津各地公安局截至民國二十三年十二月止直接造送之材料編製。 (❶)', '材料來源: 根據南京,上海,北平,青島,杭州,福州,漢口,蘭州,濟南,天津,承德各地公安局截至二十二年十二月止直接造送之材料編製。 (❷)']
+127 p0515_1 ['462', '463'] 地價 民國二十二年 (單位:國幣銀元) — printed '民國二' on p0515 and '十二年' on p0516; title footnote marks (1)(2) printed after 價 on p0516. Headers 田 上等 最高/最低 carry (3), 平均 carries (4). ['材料來源: 內政部根據各縣政府報告編製。', '說明: (1)每公畝價格。 (2)鄉村地價。 (3)係就各該省各縣所報最高最低價格中取其衆數。 (4)就普通地價取其平均數。']
+199 p0734_1 ['676'] 信託公司 民國二十一年底 (單位：國幣銀元) ['材料來源：根據上海中國銀行總管理處經濟研究室民國二十三年六月「全國銀行年鑑」第十一章信託公司2—21頁，及上海銀行週報社二十二年一月至六月出版「銀行週報」782—805期編製。', '說明：(1) 本表根據「銀行年鑑」及「銀行週報」所載信託公司及銀行信託部十一家之資產負債表編製，表中其他一項細目如下：', '(2) 內有878,928.63元係定活期放款。']
+1947
+1 p0006_1 ['1'] 全國土地面積(1) Area (1) 民國三十六年五月 May, 1947
+單位： Uuit: Sq.Km. (printed 'Uuit'; unit 平方公里 = square kilometres) ['材料來源：內政部統計處根據方域司之材料編製。 Source: Compiled by the Statistical Department of the Ministry of Interior from data reported by the Department of Administration Area of the Ministry.', '說明：(1)大連，西安，漢口，廣州，各院轄市面積包括在各該省面積內。 Note:(1) The areas of the Independent municipalities, Dairen, Sian, Hankow and Canton are included in those of the provinces, Liaoning, Shensi, Hupeh and Kwangtung respectively.']
+['地域別 Locality', '面積 Area', '佔總面積之百分數 Percentage of total area'] [['總計 Total', '9,736,288', '100.00'], ['台灣 Taiwan', '35,961', '0.39'], ['遼寧 Liaoning', '67,259', '0.69'], ['吉林省 Kirin', '87,285', '0.90'], ['西藏地方 Tibet', '1,215,781', '12.48']]
+2 p0007_1 ['2', '3'] 全國戶口 Population  ['材料來源：內政部統計處根據各省市呈報保甲戶口編查之材料編製，其中西藏爲內政部估計數字。 Source: Compiled by the Statistical Department of the Ministry of Interior from data of the reports of population by "pao-chia" in Various provinces and municipalities, except figures for Tibet which are estimated by the Ministry.', '說明：(1)共計欄之總計係就有數字各欄分別加總者，因西藏無男女細數，故男女兩欄與共計欄之總和不符。 Note: (1) The total is obtained by adding all the figures in the "Total" column. As Tibet has no figures for males and females, the sum of "Males" and "Females" columns is not equal to the total.']
+['地域別 Locality', '戶數 No. of Households', '口數 No. of Persons — 共計(1) Total (1)', '口數 No. of Persons — 男 Males', '口數 No. of Persons — 女 Females', '每戶平均口數 Average No. of Persons per Household', '性比例 Sex Ratio', '材料時期 Period of Data'] [['總計 Total', '84,456,377', '455,592,065', '236,297,698', '215,572,306', '5.4', '110', ''], ['台灣 Taiwan', '1,000,597', '6,336,329', '3,194,209', '3,142,120', '6.3', '102', '三十五年七月 July, 1946'], ['遼寧 Liaoning', '1,938,843', '11,294,074', '5,889,409', '5,404,665', '5.8', '109', '三十五年七月 July, 1946'], ['吉林 Kirin', '1,123,917', '6,430,590', '3,393,495', '3,037,095', '5.7', '112', '三十五年七月 July, 1946'], ['西藏 Tibet', '...', '3,722,061', '...', '...', '...', '...', '十七年估計數 estimated in 1928']]
+3 p0009_1 ['4', '5', '6', '7'] 四川省九縣戶口普查 Census of Nine Hsien in Szechwan Province 民國三十一年四月及三十二年十二月 April, 1942 and Dec., 1943 ['材料來源： 國民政府主計處根據四川省九縣戶口普查總報告之材料編製，彭縣雙流及崇甯三縣，係三十一年四月材料，餘係三十二年十二月材料。', 'Source: Compiled by the Directorate of Statistics from data in the Reports on the Census of Nine Hsien in Szechwan.']
+4 p0019_1 ['14'] 耕地與農民 Acreage and Farmers 民國三十五年底 Dec. 1946 ['材料來源：農林部統計室根據國民政府主計處統計局及農林部農村經濟司之材料編製。', 'Source: Compiled by the Statistical Office of the Ministry of Agriculture and Forestry from data published by the Directorate of Statistics, National Government, and from data reported by the Department of Rural Economics of the Ministry.']
+5 p0020_1 ['15', '16', '17'] 主要農作物生產估計(1) Estimate of Principal Crops (1) (一) 種植面積 (A) Acreage Planted 單位：千市畝 Unit: 1,000 Shih-mow; (二) 收獲數量 (B) Amount Harvested 單位：千市擔 Unit: 1,000 Shih Piculs; (三) 每市畝產量 (C) Production per Shih-mow 單位：市斤 Unit: Shih Catty ['材料來源：農林部統計室根據中央農業實驗所之材料編製。', 'Source: Compiled by the Statistical Office of the Ministry of Agriculture and Forestry from data reported by the National Agricultural Research Bureau.', '說明：(1)地區包括浙江、江西、湖北、湖南、四川、河南、陝西、甘肅、青海、福建、廣東、廣西、雲南、貴州、甯夏等十五省。', '(2)包括上列十五省及江蘇、安徽、河北、山東、山西、察哈爾、綏遠等七省。', 'Notes: (1)Including 15 provinces: Chekiang, Kiangsi, Hupeh, Hunan, Szechwan, Honan, Shensi, Kansu, Chinghai, Fukien, Kwangtung, Kwangsi, Yunan, Kweichow and Ningsia.', '(2)Including: Kiangsu, Anhwei, Hopei, Shantung, Shansi, Chahar, Suiyuan and the said 15 provinces as mentioned in note 1.']
+19 p0041_1 ['36', '37', '38', '39'] 進出口貨物數量 Amount of Imports and Exports 民國二十六年至三十六年四月 1937—Apr. 1947 ['材料來源：財政部統計處根據關務署之材料編製。', '說明：(1) 係以公噸為單位。', 'Source: Compiled by the Statistical Department of the Ministry of Finance from data of Maritime Customs Administration.', 'Note: (1) Unit, M. TS.']
+20 p0047_1 ['42', '43', '44', '45'] 進出口貨物價值 Value of Imports and Exports 單位：國幣千元 Unit: C.N.C. $1,000 ['材料來源：財政部統計處根據關務署之資料編製。', 'Source: Compiled by the Statistical Department of the Ministry of Finance from data of Maritime Customs Administration.']
+21 p0053_1 ['48', '49', '50', '51'] 各重要城市躉售物價指數 Indices of Wholesale Prices of Principal Cities 基期：民國二十六年一至六月=100 Base Period: Jan.-June, 1937=100 — 公式：簡單幾何平均 Formula: Simple Geometric Average ['材料來源： 國民政府主計處統計局根據各省市政府統計處室查報之資料編製。', 'Source: Compiled by the Directorate of Statistics from data reported by the statistical departments and offices of various Provinces and municipalities.']
+70 p0127_1 ['122'] 傳染病 COMMUNICABLE DISEASES 民國三十年至三十五年 1941——1946 ['材料來源：衛生署統計室根據全國聯合防疫處等機關報告之材料編製。', 'Source: Compiled by the Statistical Office of the National Health Administration from data reported by the Joint Office of National Epidemic Control and subsidiary organizations of the Administration.']
+73 p0132_1 ['127', '128'] 鄉鎮保甲數 Numbers of Hsiang (or Chen) Pao and Chia  ['材料來源 內政部統計處根據各省市政府報部之資料編製。', 'Source: Compiled by the Statistical Department of the Ministry of Interior from data reported by various provincial and municipal governments.', '說明： (1)係偽滿數字。 (2)係估計數。 (3)係最近設置，各項數字暫缺。', 'Notes: (1) According to figures of the Puppet-Manchoukuo. (2) Figures are estimated. (3) Figures are lacking for those municipalities recently established.']
+['行政區域 Administrative Divisions', '查報時期 Period', '鄉鎮區數 Number of Hsiang Chen or Chu', '保數 Number of Pao', '甲數 Number of Chia'] [['總計 Total', '', '53,912', '641,697', '6,598,349'], ['台灣 Taiwan', '35年12月 Dec. 1946', '293', '6,304', '77,917'], ['遼寧 Liaoning', '36年 1月 Jan. 1947', '631', '10,078', '119,491'], ['吉林 Kirin', '35年 7月 July, 1946', '281', '5,536', '79,967'], ['西藏 Tibet', '', '...', '...', '...']]
+
+exec
+/bin/zsh -c "python3 -c '
+import json
+for y, nums in [(1935,[\"61\",\"63\",\"69\"]),(1947,[\"2\",\"3\",\"5\",\"19\",\"73\"])]:
+ for t in json.load(open(f\"../../data/china-tongji-{y}.json\")):
+  if t[\"table_no\"] not in nums: continue
+  print(y,t[\"table_no\"],t[\"scans\"][0][\"url\"])
+  if t[\"table_no\"] in (\"2\",\"61\"):
+   print([(r[0],r[-1] if y==1947 else r[1]) for r in t[\"parts\"][0][\"rows\"]])
+  if t[\"table_no\"] in (\"5\",\"19\",\"73\"):
+   print(t[\"parts\"][0][\"columns\"])
+   if t[\"table_no\"] == \"73\": print([r[:2] for r in t[\"parts\"][0][\"rows\"] if \"(1)\" in r[1]])
+'" in /Users/kml/shell/projects/yearbooks/japanyearbooks/stat-tables-site/build/volume_notes
+web search: 
+web search: "A Review of the Censuses and Demographic Statistics of China" Jaffe 1947 population studies doi ...
+ succeeded in 7162ms:
+1935 61 https://commons.wikimedia.org/w/index.php?title=File:NLC511-027032013016022-15763_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%B5%B1%E8%A8%88%E6%8F%90%E8%A6%81.pdf&page=276
+[('總計', ''), ('江蘇', '民國二十二年'), ('安徽', '民國二十二年'), ('浙江', '民國二十一年'), ('福建', '民國二十年'), ('廣東', '民國二十一年'), ('廣西', '民國二十二年'), ('雲南', '民國二十一年'), ('貴州', '民國二十二年'), ('湖南', '民國二十一年'), ('江西', '民國二十二年'), ('湖北', '民國二十二年'), ('四川', '民國五年'), ('西康', '民國二十二年'), ('青海', '民國二十二年'), ('新疆', '民國十七年'), ('甘肅', '民國二十二年'), ('寧夏', '民國二十二年'), ('陝西', '民國二十一年'), ('山西', '民國二十年'), ('河南', '民國二十二年'), ('山東', '民國十九年'), ('河北', '民國十九年'), ('遼寧', '民國十九年'), ('吉林', '民國十八年'), ('黑龍江', '民國十七年'), ('熱河', '民國十八年'), ('察哈爾', '民國二十二年'), ('綏遠', '民國二十一年'), ('蒙古', '民國十七年'), ('西藏', '民國十七年'), ('南京', '民國二十二年'), ('上海', '民國二十二年'), ('北平', '民國二十二年'), ('青島', '民國二十二年'), ('西京', '民國二十二年'), ('威海衛', '民國二十一年')]
+1935 63 https://commons.wikimedia.org/w/index.php?title=File:NLC511-027032013016022-15763_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%B5%B1%E8%A8%88%E6%8F%90%E8%A6%81.pdf&page=277
+1935 69 https://commons.wikimedia.org/w/index.php?title=File:NLC511-027032013016022-15763_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%B5%B1%E8%A8%88%E6%8F%90%E8%A6%81.pdf&page=309
+1947 2 https://commons.wikimedia.org/w/index.php?title=File:SSID-11330959_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%B5%B1%E8%A8%88%E6%8F%90%E8%A6%81.pdf&page=7
+[('總計 Total', ''), ('江蘇 Kiangsu', '三十五年十二月 Dec., 1946'), ('浙江 Chekiang', '三十五年九月 Sept., 1946'), ('安徽 Anhwei', '十五年七月 July, 1946'), ('江西 Kiangsi', '三十五年七月 July, 1946'), ('湖北 Hupeh', '三十五年十一月 Nov., 1946'), ('湖南 Hunan', '三十五年十月 Oct., 1946'), ('四川 Szechwan', '三十五年七月 July, 1946'), ('西康 Sikang', '三十五年七月 July, 1946'), ('河北 Hopei', '三十五年七月 July, 1946'), ('山東 Shantung', '三十五年七月 July, 1946'), ('山西 Shansi', '三十五年五月 July, 1946'), ('河南 Honan', '三十五年五月 July, 1946'), ('陜西 Shensi', '三十五年三月 Mar, 1946'), ('甘肅 Kansu', '三十五年七月 July, 1946'), ('青海 Chinghai', '三十五年七月 July, 1946'), ('福建 Fukien', '三十五年七月 July, 1946'), ('台灣 Taiwan', '三十五年七月 July, 1946'), ('廣東 Kwangtung', '三十五年七月 July, 1946'), ('廣西 Kwangsi', '三十五年七月 July, 1946'), ('雲南 Yunnan', '三十五年七月 July, 1946'), ('貴州 Kweichow', '三十五年七月 July, 1946'), ('遼寧 Liaoning', '三十五年七月 July, 1946'), ('安東 Antung', '三十五年七月 July, 1946'), ('遼北 Liaopei', '三十五年七月 July, 1946'), ('吉林 Kirin', '三十五年七月 July, 1946'), ('松江 Shungkiang', '二十九年偽滿數 Puppet-Manchoukuo issued in 1940'), ('合江 Hopkiang', '二十九年偽滿數 Puppet-Manchoukuo issued in 1940'), ('黑龍江 Heilungkiang', '三十五年十二月 Dec., 1946'), ('嫩江 Nunkiang', '二十九年偽滿數 Puppet-Manchoukuo issued in 1940'), ('興安 Hingan', '二十九年偽滿數 Puppet-Manchoukuo issued in 1940'), ('熱河 Jehol', '三十五年七月 July, 1946'), ('察哈爾 Chahar', '三十五年十二月 Dec. 1946'), ('綏遠 Suiyuan', '三十五年十二月 Dec. 1946'), ('寧夏 Ningsia', '三十五年七月 July, 1946'), ('新疆 Sinkiang', '三十二年十二月 Dec. 1943'), ('西藏 Tibet', '十七年估計數 estimated in 1928'), ('南京 Nanking', '三十五年七月 July, 1946'), ('上海 Shanghai', '三十五年七月 July, 1946'), ('北平 Peiping', '三十五年七月 July, 1946'), ('天津 Tientsin', '三十五年七月 July, 1946'), ('青島 Tsingtao', '三十五年七月 July, 1946'), ('重慶 Chungking', '三十五年七月 July, 1946'), ('大連 Dairen', '三十五年估計數 estimated in 1946'), ('哈爾濱 Harbin', '三十年八月偽滿數 Puppet-Manchoukuo issued in Aug. 1941')]
+1947 3 https://commons.wikimedia.org/w/index.php?title=File:SSID-11330959_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%B5%B1%E8%A8%88%E6%8F%90%E8%A6%81.pdf&page=9
+1947 5 https://commons.wikimedia.org/w/index.php?title=File:SSID-11330959_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%B5%B1%E8%A8%88%E6%8F%90%E8%A6%81.pdf&page=20
+['作物別 Kinds of Crop', '二十六年 1937', '二十七年 1938', '二十八年 1939', '二十九年 1940', '三十年 1941', '三十一年 1942', '三十二年 1943', '三十三年 1944', '三十四年 1945', '三十五年 十五省 1946 15 Provinces (1)', '1946 廿二省 22 Provinces (2)']
+1947 19 https://commons.wikimedia.org/w/index.php?title=File:SSID-11330959_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%B5%B1%E8%A8%88%E6%8F%90%E8%A6%81.pdf&page=41
+['貨物類別 Kinds of Merchandise', '單位 Unit', '二十六年 1937', '二十七年 1938', '二十八年 1939', '二十九年 1940', '三十年 1941', '三十一年 1942', '三十二年 1943', '三十三年 1944', '三十四年 1945', '三十五年 1946', '三十六年1—4月 Jan.—Apr. 1947']
+1947 73 https://commons.wikimedia.org/w/index.php?title=File:SSID-11330959_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%B5%B1%E8%A8%88%E6%8F%90%E8%A6%81.pdf&page=132
+['行政區域 Administrative Divisions', '查報時期 Period', '鄉鎮區數 Number of Hsiang Chen or Chu', '保數 Number of Pao', '甲數 Number of Chia']
+[['松江 Shungkiang', '29年(1) 1940(1)'], ['合江 Hopkiang', '29年(1) 1840(1)'], ['嫩江 Nunkiang', '29年(1) 1940(1)'], ['興安 Hingan', '29年(1) [?](1)'], ['哈爾濱 Harbin', '30年 8月 Aug. 1941(1)']]
+
+web search: 
+web search: 
+web search: 台灣 1946 日本人 引揚 repatriation from Taiwan Japanese 1945 1946 scholarly Taiwan postwar
+web search: 

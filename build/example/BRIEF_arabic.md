@@ -2,24 +2,26 @@
 
 <!-- Template. Copy to <BookFolder>/_work/BRIEF.md, replace every <…> placeholder, and delete
      sections that do not apply. Give each sub-agent a SHORT mission (see build/example/MISSION.md): 1–3 dense
-     pages, 3–5 ordinary table pages, or 10–20 pages of pure prose, sized to finish in under an hour. -->
+     pages, 3–5 ordinary table pages, or 10–20 pages of pure prose, sized to finish in under an hour.
+     Two versions: BRIEF_arabic.md (Arabic figures / English text: 3-vs-8 rule) and BRIEF_kanji.md (kanji
+     numerals: 一/二/三 rule). Fill in: for two-page spreads describe the left/right convention under the
+     pNNNN paragraph; multi-part scans name files `p{part}-{leaf:04d}`. In the BOOKS entry set
+     "blank_marking": true so the site shows [?] and "" differently. -->
 
 ## Checklist (read first)
-1. Read the images yourself — no OCR, Vision framework, `llm`/Gemini or text layer of any kind.
-2. Unreadable figure → `"[?]"` + a note (a cell empty in the original is `""`). Never guess; never infer a digit from a total (except the 一/二/三 and 3-vs-8 rules in rule 2 below).
-3. Transcribe as printed; never correct the source. Re-add every printed total and note whether it reconciles.
+1. Unreadable figure → `"[?]"` + a note (a cell empty in the original is `""`). Never guess; never infer a digit from a total (except the 3-vs-8 rule in rule 2 below).
+2. Transcribe as printed; never correct the source. Re-add every printed total and note whether it reconciles.
    Keep romanised names and words exactly as printed (Tokio, Kiangsu, Taihoku); never convert or modernise them.
-4. Read tables from tight crops (≤ ~2000 px wide, ≤ ~25 rows), each with its column headings in view.
-5. Note the number of rows you read for every table/part.
-6. Save each table as soon as it is done; keep tool calls small; no sub-agents; helper scripts only in your
-   own `crops/<MISSION>/` folder.
+3. Read tables from tight crops (≤ ~2000 px wide, ≤ ~25 rows), each with its column headings in view.
+4. Note the number of rows you read for every table/part.
+5. Save each table as soon as it is done; keep tool calls small; no sub-agents; helper scripts only in your
+   own `crops/<mission id>/` folder.
 
 Working dir: `<ABSOLUTE PATH TO BookFolder>/_work`
 
 Each file `full/pNNNN.jpg` (about <W>x<H> px; <where the scan comes from>) is ONE printed page.
 `pNNNN` is the scan's page index starting at 0 (for an Internet Archive item this is the leaf number
-`n` in `archive.org/details/<item>/page/n<leaf>`), not the printed page number. For two-page spreads
-say so here and describe the left/right convention; for multi-part scans name files `p{part}-{leaf:04d}`.
+`n` in `archive.org/details/<item>/page/n<leaf>`), not the printed page number.
 
 Your job: transcribe **every table** (and every long list, see below) printed on the pages in your
 batch, exactly as printed, into JSON files. Use the chapter name (e.g. "Geography") as `chapter`, and
@@ -28,27 +30,25 @@ put a sub-heading printed above an unnumbered table in `caption_extra`.
 ## Hard rules
 1. **Read the images with your own eyes (the Read tool on image crops). Do NOT use OCR of any kind** —
    no tesseract, no Apple Vision, no `llm`/Gemini or other image-description service, no PDF text layer,
-   no OCR text files that came with the scan. Transcribe what you see.
+   no OCR text files that came with the scan, no pixel-reading scripts. Transcribe what you see. Read every cell
+   from the image of THIS table — never copy figures from another table, even one that repeats the same totals.
 2. A figure you cannot read with confidence = **`"[?]"`** (the whole cell), plus an entry in
    `transcriber_notes` naming the row and column. A cell that is empty *in the original* is `""`. Never guess a
-   digit: a wrong digit is worse than a blank. **Never use a printed total (or any arithmetic) to decide what a
+   digit: a wrong digit is worse than a blank, and a figure you are only moderately sure of is `"[?]"` too. **Never use a printed total (or any arithmetic) to decide what a
    damaged digit is** — you may say in the note what the total would imply — with ONE exception: when the only
-   doubt is how a stack of 一/二/三 strokes groups (三 vs 二一 vs 一二, 二 vs 一一), write down the candidate readings
-   first; if exactly one makes the printed total reconcile, use it **and list that cell in `transcriber_notes`**,
-   e.g. `"Row '京畿道', col '1938': 一/二/三 grouping settled by the printed total (candidates 3,412 / 21,412;
-   only 3,412 reconciles)"`. Every settled cell must have such a note. If none or more than one reconciles, the
-   cell is `"[?]"`. Never write partial readings such as `"12[?]"` into a cell.
-   The same exception covers **3 vs 8** in Western figures (books in English): if a digit is still ambiguous
-   between 3 and 8 after an enlarged crop and exactly one reading makes a printed total reconcile (every other
-   cell in that sum read with confidence), use it and note it. Only printed sums, sub-totals, balances or
-   %-to-100 count — never averages, ratios, prose or other tables — and never chain.
-   (Set `"blank_marking": true` in the book's BOOKS entry so the site shows `[?]` and `""` differently.)
+   doubt is **3 vs 8** (after an enlarged crop) and exactly one reading makes a printed total reconcile (every
+   other cell in that sum read with confidence), use it **and list that cell in `transcriber_notes`**, e.g.
+   `"Row 'Tokyo', col '1932': 3 vs 8 settled by the printed total (candidates 1,234 / 1,284; only 1,234
+   reconciles)"`. Two doubtful cells in one sum = both `"[?]"`. Only printed sums, sub-totals, balances or
+   %-to-100 count — never averages, ratios, prose or other tables — and never chain. If none or more than one
+   reconciles, the cell is `"[?]"`. Never write partial readings such as `"12[?]"` into a cell.
 3. Where the table prints a total (row or column), add up the parts yourself (python3) and record in
    `transcriber_notes` whether it reconciles, e.g. `"Total 1,303,437: parts sum to 1,303,337 — does NOT
    reconcile (diff 100)"`. **Never correct the source.** Re-read the cells once more before recording a
    discrepancy.
 4. Keep figures as printed strings: commas, decimal points, `...`, `*` footnote marks, parentheses.
-   Write a printed dash as `"—"`. Keep misprints as printed and mention them in `transcriber_notes`.
+   Write a printed dash as `"—"`. Keep misprints as printed (e.g. a period where a comma is expected) and
+   mention them in `transcriber_notes`. Keep old character forms (數, 體, 會, 國, 敎, 廳); do not modernise.
 
 ## How to read
 - `./crop.sh pNNNN` → `crops/pNNNN_1.jpg`, `_2`, `_3` (three overlapping horizontal bands). Use the whole
@@ -127,14 +127,16 @@ python3 `json.dump(..., ensure_ascii=False, indent=1)`.
   total check.
 
 ## Report and saving as you go
-- Write each table's JSON the moment it is finished. After each leaf, append a line to `reports/<BATCH>.md`:
-  `- pNNNN (p. <printed page>): <files written | no tables — why>`. If you are cut off, the next agent must be
+- Write each table's JSON the moment it is finished. After each leaf, append a line to `reports/<mission id>.md`:
+  `- pNNNN (p. <printed page>): <files written | no tables — why>`, with **every section or sub-section heading
+  printed on the page** (as printed) — these place the printed contents' entries on the scan. If you are cut off, the next agent must be
   able to resume from the report and the files on disk; if the report exists when you start, resume from it.
 - At the end add a summary: table numbers seen per chapter (for gap checks), repeated or missing printed
   pages, excluded maps/charts/directories, every unreadable cell, every total that does not reconcile.
 - Do not edit files outside `tables/`, `directory/`, `chronology/`, `reports/` and `crops/`. Put helper
-  scripts in your own `crops/<MISSION>/` folder; apart from `./crop.sh` and `validate.py`, never run scripts
-  you did not write.
+  scripts in your own `crops/<mission id>/` folder; apart from `./crop.sh` and `validate.py`, never run scripts
+  you did not write. Run ImageMagick with `nice -n 15` and `MAGICK_THREAD_LIMIT=2`. Never stop to ask whether to
+  continue: finish every page.
 
 ## Before you stop
 - [ ] Every page in your mission has a report line (pages, files written or "no tables — why").
