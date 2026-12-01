@@ -1865,6 +1865,11 @@ _JT21 = {"Weights, measures and currency": ["XVI 貨幣及度量衡"], "Land and
 SERIES["japan-tokei"]["books"] = ["japan-tokei-1921"] + SERIES["japan-tokei"]["books"]
 for _k, _v in _JT21.items():
     SERIES["japan-tokei"]["topics"][_k] = {"japan-tokei-1921": _v, **SERIES["japan-tokei"]["topics"][_k]}
+# 1915 (第三十四回): chapters I–XXXIII named as in 1921; its separate chapters XXXIV–XXXVIII (Hokkaidō, Korea, Taiwan,
+# Karafuto, Kwantung) have no topic of their own (as the 1921 colonies chapter)
+SERIES["japan-tokei"]["books"] = ["japan-tokei-1915"] + SERIES["japan-tokei"]["books"]
+for _k, _v in _JT21.items():
+    SERIES["japan-tokei"]["topics"][_k] = {"japan-tokei-1915": _v, **SERIES["japan-tokei"]["topics"][_k]}
 
 
 _NY = ["nanyo-tokei-1932", "nanyo-tokei-1933", "nanyo-tokei-1934", "nanyo-tokei-1935", "nanyo-tokei-1936", "nanyo-tokei-1937",
