@@ -150,3 +150,8 @@ TKN2 | done | japan-tokei 1926 added: commerce-and-banking, justice, population
 TKN3 | done | japan-tokei 1926 added: education-shrines-and-religion, labour, public-finance
 TKN4 | done | japan-tokei 1926 added: elections-officials-military-honours-and-pensions, land-and-climate, social-work-and-welfare
 TKN5 | done | japan-tokei 1926 added: foreign-trade, mining-and-industry, transport-and-communications
+TKO1 | done | japan-tokei 1921 added (update mode): agriculture-forestry-and-fisheries, police-public-health-and-disasters, weights-measures-and-currency
+TKO2 | done | japan-tokei 1921 added: commerce-and-banking, justice, population
+TKO3 | done | japan-tokei 1921 added: education-shrines-and-religion, public-finance, social-work-and-welfare
+TKO4 | done | japan-tokei 1921 added: elections-officials-military-honours-and-pensions, land-and-climate
+TKO5 | done | japan-tokei 1921 added: foreign-trade, mining-and-industry, transport-and-communications

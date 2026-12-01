@@ -1,0 +1,1321 @@
+[
+ {
+  "t": "japan-tokei-1921:p0075_1",
+  "x": [
+   {
+    "part": 0,
+    "rows": "dates",
+    "p": "Japan proper",
+    "b": "registered",
+    "n": "本籍人口 (registered population)",
+    "cols": [
+     {
+      "c": 4
+     },
+     {
+      "c": 2,
+      "m": "male"
+     },
+     {
+      "c": 3,
+      "m": "female"
+     }
+    ]
+   },
+   {
+    "part": 1,
+    "rows": "dates",
+    "p": "Korea",
+    "g": "korean",
+    "cols": [
+     {
+      "c": 4
+     },
+     {
+      "c": 2,
+      "m": "male"
+     },
+     {
+      "c": 3,
+      "m": "female"
+     }
+    ]
+   },
+   {
+    "part": 2,
+    "rows": "dates",
+    "p": "Taiwan",
+    "g": "taiwanese",
+    "cols": [
+     {
+      "c": 4
+     },
+     {
+      "c": 2,
+      "m": "male"
+     },
+     {
+      "c": 3,
+      "m": "female"
+     }
+    ]
+   },
+   {
+    "part": 3,
+    "rows": "dates",
+    "p": "Karafuto",
+    "g": "ainu",
+    "n": "樺太人; Karafuto natives (樺太土人)",
+    "cols": [
+     {
+      "c": 4
+     },
+     {
+      "c": 2,
+      "m": "male"
+     },
+     {
+      "c": 3,
+      "m": "female"
+     }
+    ]
+   },
+   {
+    "part": 4,
+    "rows": "dates",
+    "p": "Japanese Empire",
+    "b": "registered",
+    "n": "total of registered Japanese, Koreans, Taiwanese and Karafuto natives",
+    "rd": {
+     "0": "1872-01-29",
+     "1": "1874",
+     "2": "1879",
+     "3": "1884"
+    },
+    "cols": [
+     {
+      "c": 3
+     },
+     {
+      "c": 1,
+      "m": "male"
+     },
+     {
+      "c": 2,
+      "m": "female"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-tokei-1921:p0076_1",
+  "x": [
+   {
+    "rows": "cells",
+    "p": "Japan proper",
+    "b": "registered",
+    "cells": [
+     {
+      "r": 75,
+      "c": 2,
+      "d": "1898-12-31"
+     },
+     {
+      "r": 75,
+      "c": 3,
+      "d": "1903-12-31"
+     },
+     {
+      "r": 75,
+      "c": 4,
+      "d": "1908-12-31"
+     },
+     {
+      "r": 75,
+      "c": 5,
+      "d": "1913-12-31"
+     },
+     {
+      "r": 75,
+      "c": 6,
+      "d": "1918-12-31"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-tokei-1921:p0076_2",
+  "skip": "age groups only"
+ },
+ {
+  "t": "japan-tokei-1921:p0077_1",
+  "x": [
+   {
+    "rows": "cells",
+    "p": "Japan proper",
+    "b": "registered",
+    "d": "1918-12-31",
+    "cells": [
+     {
+      "r": 131,
+      "c": 4
+     },
+     {
+      "r": 131,
+      "c": 2,
+      "m": "male"
+     },
+     {
+      "r": 131,
+      "c": 3,
+      "m": "female"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-tokei-1921:p0077_2",
+  "skip": "marital status only"
+ },
+ {
+  "t": "japan-tokei-1921:p0077_3",
+  "skip": "marital status only"
+ },
+ {
+  "t": "japan-tokei-1921:p0078_1",
+  "x": [
+   {
+    "part": 0,
+    "pt": "region",
+    "in": "Japan proper",
+    "d": "1918-12-31",
+    "rp": {
+     "0": "-",
+     "10": "-",
+     "11": "-",
+     "12": "Japan proper"
+    },
+    "cols": [
+     {
+      "c": 3,
+      "b": "registered"
+     },
+     {
+      "c": 1,
+      "m": "male",
+      "b": "registered"
+     },
+     {
+      "c": 2,
+      "m": "female",
+      "b": "registered"
+     },
+     {
+      "c": 4,
+      "m": "households",
+      "b": "resident"
+     },
+     {
+      "c": 7,
+      "b": "resident",
+      "n": "甲種 present population"
+     },
+     {
+      "c": 5,
+      "m": "male",
+      "b": "resident",
+      "n": "甲種 present population"
+     },
+     {
+      "c": 6,
+      "m": "female",
+      "b": "resident",
+      "n": "甲種 present population"
+     },
+     {
+      "c": 10,
+      "b": "estimate",
+      "n": "乙種 present population (rounded estimate)"
+     },
+     {
+      "c": 8,
+      "m": "male",
+      "b": "estimate",
+      "n": "乙種 present population (rounded estimate)"
+     },
+     {
+      "c": 9,
+      "m": "female",
+      "b": "estimate",
+      "n": "乙種 present population (rounded estimate)"
+     }
+    ]
+   },
+   {
+    "part": 1,
+    "pt": "prefecture",
+    "in": "Japan",
+    "d": "1918-12-31",
+    "rp": {
+     "47": "-",
+     "48": "Japan proper"
+    },
+    "cols": [
+     {
+      "c": 3,
+      "b": "registered"
+     },
+     {
+      "c": 1,
+      "m": "male",
+      "b": "registered"
+     },
+     {
+      "c": 2,
+      "m": "female",
+      "b": "registered"
+     },
+     {
+      "c": 4,
+      "m": "households",
+      "b": "resident"
+     },
+     {
+      "c": 7,
+      "b": "resident",
+      "n": "甲種 present population"
+     },
+     {
+      "c": 5,
+      "m": "male",
+      "b": "resident",
+      "n": "甲種 present population"
+     },
+     {
+      "c": 6,
+      "m": "female",
+      "b": "resident",
+      "n": "甲種 present population"
+     },
+     {
+      "c": 10,
+      "b": "estimate",
+      "n": "乙種 present population (rounded estimate)"
+     },
+     {
+      "c": 8,
+      "m": "male",
+      "b": "estimate",
+      "n": "乙種 present population (rounded estimate)"
+     },
+     {
+      "c": 9,
+      "m": "female",
+      "b": "estimate",
+      "n": "乙種 present population (rounded estimate)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-tokei-1921:p0078_2",
+  "x": [
+   {
+    "part": 0,
+    "pt": "region",
+    "in": "Japan proper",
+    "b": "resident",
+    "rp": {
+     "0": "-",
+     "10": "-",
+     "11": "Japan proper"
+    },
+    "cols": [
+     {
+      "c": 3,
+      "d": "1919-12-31"
+     },
+     {
+      "c": 1,
+      "m": "male",
+      "d": "1919-12-31"
+     },
+     {
+      "c": 2,
+      "m": "female",
+      "d": "1919-12-31"
+     },
+     {
+      "c": 6,
+      "d": "1920-12-31"
+     },
+     {
+      "c": 4,
+      "m": "male",
+      "d": "1920-12-31"
+     },
+     {
+      "c": 5,
+      "m": "female",
+      "d": "1920-12-31"
+     }
+    ]
+   },
+   {
+    "part": 1,
+    "pt": "prefecture",
+    "in": "Japan",
+    "b": "resident",
+    "rp": {
+     "47": "Japan proper"
+    },
+    "cols": [
+     {
+      "c": 3,
+      "d": "1919-12-31"
+     },
+     {
+      "c": 1,
+      "m": "male",
+      "d": "1919-12-31"
+     },
+     {
+      "c": 2,
+      "m": "female",
+      "d": "1919-12-31"
+     },
+     {
+      "c": 6,
+      "d": "1920-12-31"
+     },
+     {
+      "c": 4,
+      "m": "male",
+      "d": "1920-12-31"
+     },
+     {
+      "c": 5,
+      "m": "female",
+      "d": "1920-12-31"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-tokei-1921:p0079_1",
+  "x": [
+   {
+    "part": 1,
+    "rows": "cells",
+    "p": "Japan proper",
+    "b": "resident",
+    "cells": [
+     {
+      "r": 12,
+      "c": 4,
+      "d": "1918-12-31"
+     },
+     {
+      "r": 12,
+      "c": 5,
+      "d": "1913-12-31"
+     },
+     {
+      "r": 12,
+      "c": 6,
+      "d": "1908-12-31"
+     },
+     {
+      "r": 12,
+      "c": 7,
+      "d": "1903-12-31"
+     },
+     {
+      "r": 12,
+      "c": 8,
+      "d": "1898-12-31"
+     },
+     {
+      "r": 12,
+      "c": 9,
+      "d": "1893-12-31"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-tokei-1921:p0079_2",
+  "x": [
+   {
+    "pt": "city",
+    "in": "Japan",
+    "b": "resident",
+    "rp": {
+     "81": "-",
+     "82": "-"
+    },
+    "cols": [
+     {
+      "c": 1,
+      "d": "1918-12-31"
+     },
+     {
+      "c": 2,
+      "d": "1913-12-31"
+     },
+     {
+      "c": 3,
+      "d": "1908-12-31"
+     },
+     {
+      "c": 4,
+      "d": "1903-12-31"
+     },
+     {
+      "c": 5,
+      "d": "1898-12-31"
+     },
+     {
+      "c": 6,
+      "m": "households",
+      "d": "1918-12-31"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-tokei-1921:p0080_1",
+  "x": [
+   {
+    "pt": "town",
+    "in": "Japan",
+    "d": "1918-12-31",
+    "b": "resident",
+    "rp": {
+     "293": "-",
+     "1": "-",
+     "4": "-",
+     "21": "-",
+     "44": "-",
+     "82": "-",
+     "292": "-"
+    },
+    "n": "towns of 10,000+; 計 sub-total rows are not places",
+    "cols": [
+     {
+      "c": 2
+     },
+     {
+      "c": 3,
+      "m": "households"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-tokei-1921:p0081_1",
+  "x": [
+   {
+    "pt": "town",
+    "in": "Japan",
+    "d": "1918-12-31",
+    "b": "resident",
+    "rp": {
+     "193": "-"
+    },
+    "n": "villages of 10,000+; 總計 row dropped",
+    "cols": [
+     {
+      "c": 2
+     },
+     {
+      "c": 3,
+      "m": "households"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-tokei-1921:p0092_1",
+  "skip": "vital events only"
+ },
+ {
+  "t": "japan-tokei-1921:p0099_1",
+  "x": [
+   {
+    "part": 0,
+    "rows": "dates",
+    "p": "Japan proper",
+    "g": "foreign",
+    "b": "other",
+    "n": "foreign residents (notification-based)",
+    "cols": [
+     {
+      "c": 4
+     },
+     {
+      "c": 2,
+      "m": "male"
+     },
+     {
+      "c": 3,
+      "m": "female"
+     },
+     {
+      "c": 1,
+      "m": "households"
+     }
+    ]
+   },
+   {
+    "part": 1,
+    "pt": "prefecture",
+    "in": "Japan",
+    "d": "1919-12-31",
+    "g": "foreign",
+    "b": "other",
+    "n": "foreign residents (notification-based)",
+    "rp": {
+     "47": "Japan proper"
+    },
+    "cols": [
+     {
+      "c": 4
+     },
+     {
+      "c": 2,
+      "m": "male"
+     },
+     {
+      "c": 3,
+      "m": "female"
+     },
+     {
+      "c": 1,
+      "m": "households"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-tokei-1921:p0393_4",
+  "x": [
+   {
+    "part": 0,
+    "rows": "dates",
+    "p": "Korea",
+    "b": "resident",
+    "cols": [
+     {
+      "c": 4,
+      "g": "japanese"
+     },
+     {
+      "c": 2,
+      "m": "male",
+      "g": "japanese"
+     },
+     {
+      "c": 3,
+      "m": "female",
+      "g": "japanese"
+     },
+     {
+      "c": 1,
+      "m": "households",
+      "g": "japanese"
+     },
+     {
+      "c": 8,
+      "g": "korean"
+     },
+     {
+      "c": 6,
+      "m": "male",
+      "g": "korean"
+     },
+     {
+      "c": 7,
+      "m": "female",
+      "g": "korean"
+     },
+     {
+      "c": 5,
+      "m": "households",
+      "g": "korean"
+     },
+     {
+      "c": 12,
+      "g": "foreign"
+     },
+     {
+      "c": 10,
+      "m": "male",
+      "g": "foreign"
+     },
+     {
+      "c": 11,
+      "m": "female",
+      "g": "foreign"
+     },
+     {
+      "c": 9,
+      "m": "households",
+      "g": "foreign"
+     },
+     {
+      "c": 16,
+      "g": "all"
+     },
+     {
+      "c": 14,
+      "m": "male",
+      "g": "all"
+     },
+     {
+      "c": 15,
+      "m": "female",
+      "g": "all"
+     },
+     {
+      "c": 13,
+      "m": "households",
+      "g": "all"
+     }
+    ]
+   },
+   {
+    "part": 1,
+    "pt": "province",
+    "in": "Korea",
+    "d": "1918-12-31",
+    "b": "resident",
+    "rp": {
+     "13": "Korea"
+    },
+    "cols": [
+     {
+      "c": 4,
+      "g": "japanese"
+     },
+     {
+      "c": 2,
+      "m": "male",
+      "g": "japanese"
+     },
+     {
+      "c": 3,
+      "m": "female",
+      "g": "japanese"
+     },
+     {
+      "c": 1,
+      "m": "households",
+      "g": "japanese"
+     },
+     {
+      "c": 8,
+      "g": "korean"
+     },
+     {
+      "c": 6,
+      "m": "male",
+      "g": "korean"
+     },
+     {
+      "c": 7,
+      "m": "female",
+      "g": "korean"
+     },
+     {
+      "c": 5,
+      "m": "households",
+      "g": "korean"
+     },
+     {
+      "c": 12,
+      "g": "foreign"
+     },
+     {
+      "c": 10,
+      "m": "male",
+      "g": "foreign"
+     },
+     {
+      "c": 11,
+      "m": "female",
+      "g": "foreign"
+     },
+     {
+      "c": 9,
+      "m": "households",
+      "g": "foreign"
+     },
+     {
+      "c": 16,
+      "g": "all"
+     },
+     {
+      "c": 14,
+      "m": "male",
+      "g": "all"
+     },
+     {
+      "c": 15,
+      "m": "female",
+      "g": "all"
+     },
+     {
+      "c": 13,
+      "m": "households",
+      "g": "all"
+     }
+    ]
+   },
+   {
+    "part": 2,
+    "rows": "dates",
+    "p": "Taiwan",
+    "b": "resident",
+    "cols": [
+     {
+      "c": 4,
+      "g": "japanese"
+     },
+     {
+      "c": 2,
+      "m": "male",
+      "g": "japanese"
+     },
+     {
+      "c": 3,
+      "m": "female",
+      "g": "japanese"
+     },
+     {
+      "c": 1,
+      "m": "households",
+      "g": "japanese"
+     },
+     {
+      "c": 8,
+      "g": "taiwanese"
+     },
+     {
+      "c": 6,
+      "m": "male",
+      "g": "taiwanese"
+     },
+     {
+      "c": 7,
+      "m": "female",
+      "g": "taiwanese"
+     },
+     {
+      "c": 5,
+      "m": "households",
+      "g": "taiwanese"
+     },
+     {
+      "c": 12,
+      "g": "foreign"
+     },
+     {
+      "c": 10,
+      "m": "male",
+      "g": "foreign"
+     },
+     {
+      "c": 11,
+      "m": "female",
+      "g": "foreign"
+     },
+     {
+      "c": 9,
+      "m": "households",
+      "g": "foreign"
+     },
+     {
+      "c": 16,
+      "g": "all"
+     },
+     {
+      "c": 14,
+      "m": "male",
+      "g": "all"
+     },
+     {
+      "c": 15,
+      "m": "female",
+      "g": "all"
+     },
+     {
+      "c": 13,
+      "m": "households",
+      "g": "all"
+     }
+    ],
+    "rd": {
+     "0": "1907",
+     "1": "1908",
+     "2": "1909",
+     "3": "1910",
+     "4": "1911",
+     "5": "1912",
+     "6": "1913",
+     "7": "1914",
+     "8": "1915",
+     "9": "1916",
+     "10": "1917",
+     "11": "1918"
+    }
+   },
+   {
+    "part": 3,
+    "pt": "district",
+    "in": "Taiwan",
+    "d": "1918-12-31",
+    "b": "resident",
+    "rp": {
+     "12": "Taiwan"
+    },
+    "cols": [
+     {
+      "c": 4,
+      "g": "japanese"
+     },
+     {
+      "c": 2,
+      "m": "male",
+      "g": "japanese"
+     },
+     {
+      "c": 3,
+      "m": "female",
+      "g": "japanese"
+     },
+     {
+      "c": 1,
+      "m": "households",
+      "g": "japanese"
+     },
+     {
+      "c": 8,
+      "g": "taiwanese"
+     },
+     {
+      "c": 6,
+      "m": "male",
+      "g": "taiwanese"
+     },
+     {
+      "c": 7,
+      "m": "female",
+      "g": "taiwanese"
+     },
+     {
+      "c": 5,
+      "m": "households",
+      "g": "taiwanese"
+     },
+     {
+      "c": 12,
+      "g": "foreign"
+     },
+     {
+      "c": 10,
+      "m": "male",
+      "g": "foreign"
+     },
+     {
+      "c": 11,
+      "m": "female",
+      "g": "foreign"
+     },
+     {
+      "c": 9,
+      "m": "households",
+      "g": "foreign"
+     },
+     {
+      "c": 16,
+      "g": "all"
+     },
+     {
+      "c": 14,
+      "m": "male",
+      "g": "all"
+     },
+     {
+      "c": 15,
+      "m": "female",
+      "g": "all"
+     },
+     {
+      "c": 13,
+      "m": "households",
+      "g": "all"
+     }
+    ]
+   },
+   {
+    "part": 4,
+    "rows": "dates",
+    "p": "Karafuto",
+    "b": "resident",
+    "cols": [
+     {
+      "c": 4,
+      "g": "japanese"
+     },
+     {
+      "c": 2,
+      "m": "male",
+      "g": "japanese"
+     },
+     {
+      "c": 3,
+      "m": "female",
+      "g": "japanese"
+     },
+     {
+      "c": 1,
+      "m": "households",
+      "g": "japanese"
+     },
+     {
+      "c": 8,
+      "g": "ainu"
+     },
+     {
+      "c": 6,
+      "m": "male",
+      "g": "ainu"
+     },
+     {
+      "c": 7,
+      "m": "female",
+      "g": "ainu"
+     },
+     {
+      "c": 5,
+      "m": "households",
+      "g": "ainu"
+     },
+     {
+      "c": 12,
+      "g": "foreign"
+     },
+     {
+      "c": 10,
+      "m": "male",
+      "g": "foreign"
+     },
+     {
+      "c": 11,
+      "m": "female",
+      "g": "foreign"
+     },
+     {
+      "c": 9,
+      "m": "households",
+      "g": "foreign"
+     },
+     {
+      "c": 16,
+      "g": "all"
+     },
+     {
+      "c": 14,
+      "m": "male",
+      "g": "all"
+     },
+     {
+      "c": 15,
+      "m": "female",
+      "g": "all"
+     },
+     {
+      "c": 13,
+      "m": "households",
+      "g": "all"
+     }
+    ],
+    "rd": {
+     "0": "1908",
+     "1": "1909",
+     "2": "1910",
+     "3": "1911",
+     "4": "1912",
+     "5": "1913",
+     "6": "1914",
+     "7": "1915",
+     "8": "1916",
+     "9": "1917",
+     "10": "1918"
+    }
+   },
+   {
+    "part": 5,
+    "rows": "dates",
+    "p": "Kwantung Leased Territory and South Manchuria Railway Zone",
+    "b": "resident",
+    "cols": [
+     {
+      "c": 4,
+      "g": "japanese"
+     },
+     {
+      "c": 2,
+      "m": "male",
+      "g": "japanese"
+     },
+     {
+      "c": 3,
+      "m": "female",
+      "g": "japanese"
+     },
+     {
+      "c": 1,
+      "m": "households",
+      "g": "japanese"
+     },
+     {
+      "c": 8,
+      "g": "chinese"
+     },
+     {
+      "c": 6,
+      "m": "male",
+      "g": "chinese"
+     },
+     {
+      "c": 7,
+      "m": "female",
+      "g": "chinese"
+     },
+     {
+      "c": 5,
+      "m": "households",
+      "g": "chinese"
+     },
+     {
+      "c": 12,
+      "g": "foreign"
+     },
+     {
+      "c": 10,
+      "m": "male",
+      "g": "foreign"
+     },
+     {
+      "c": 11,
+      "m": "female",
+      "g": "foreign"
+     },
+     {
+      "c": 9,
+      "m": "households",
+      "g": "foreign"
+     },
+     {
+      "c": 16,
+      "g": "all"
+     },
+     {
+      "c": 14,
+      "m": "male",
+      "g": "all"
+     },
+     {
+      "c": 15,
+      "m": "female",
+      "g": "all"
+     },
+     {
+      "c": 13,
+      "m": "households",
+      "g": "all"
+     }
+    ],
+    "rd": {
+     "0": "1907",
+     "1": "1908",
+     "2": "1909",
+     "3": "1910",
+     "4": "1911",
+     "5": "1912",
+     "6": "1913",
+     "7": "1914",
+     "8": "1915",
+     "9": "1916",
+     "10": "1917",
+     "11": "1918"
+    },
+    "n": "Kwantung and zone (州内州外); 本地人 = Chinese"
+   },
+   {
+    "part": 6,
+    "pt": "district",
+    "in": "Kwantung Leased Territory and South Manchuria Railway Zone",
+    "d": "1918-12-31",
+    "b": "resident",
+    "rp": {
+     "0": "Kwantung Leased Territory",
+     "1": "South Manchuria Railway Zone",
+     "2": "Kwantung Leased Territory and South Manchuria Railway Zone"
+    },
+    "cols": [
+     {
+      "c": 4,
+      "g": "japanese"
+     },
+     {
+      "c": 2,
+      "m": "male",
+      "g": "japanese"
+     },
+     {
+      "c": 3,
+      "m": "female",
+      "g": "japanese"
+     },
+     {
+      "c": 1,
+      "m": "households",
+      "g": "japanese"
+     },
+     {
+      "c": 8,
+      "g": "chinese"
+     },
+     {
+      "c": 6,
+      "m": "male",
+      "g": "chinese"
+     },
+     {
+      "c": 7,
+      "m": "female",
+      "g": "chinese"
+     },
+     {
+      "c": 5,
+      "m": "households",
+      "g": "chinese"
+     },
+     {
+      "c": 12,
+      "g": "foreign"
+     },
+     {
+      "c": 10,
+      "m": "male",
+      "g": "foreign"
+     },
+     {
+      "c": 11,
+      "m": "female",
+      "g": "foreign"
+     },
+     {
+      "c": 9,
+      "m": "households",
+      "g": "foreign"
+     },
+     {
+      "c": 16,
+      "g": "all"
+     },
+     {
+      "c": 14,
+      "m": "male",
+      "g": "all"
+     },
+     {
+      "c": 15,
+      "m": "female",
+      "g": "all"
+     },
+     {
+      "c": 13,
+      "m": "households",
+      "g": "all"
+     }
+    ],
+    "n": "本地人 = Chinese"
+   }
+  ]
+ },
+ {
+  "t": "japan-tokei-1921:p0395_1",
+  "skip": "vital events only"
+ },
+ {
+  "t": "japan-tokei-1921:p0395_2",
+  "skip": "deaths by month"
+ },
+ {
+  "t": "japan-tokei-1921:p0396_1",
+  "skip": "deaths by age"
+ },
+ {
+  "t": "japan-tokei-1921:p0397_1",
+  "x": [
+   {
+    "part": 0,
+    "rows": "dates",
+    "p": "Hokkaido",
+    "g": "ainu",
+    "b": "other",
+    "cols": [
+     {
+      "c": 3
+     },
+     {
+      "c": 1,
+      "m": "male"
+     },
+     {
+      "c": 2,
+      "m": "female"
+     }
+    ]
+   },
+   {
+    "part": 1,
+    "pt": "district",
+    "in": "Hokkaido",
+    "d": "1919-12-31",
+    "g": "ainu",
+    "b": "other",
+    "rp": {
+     "11": "Hokkaido"
+    },
+    "cols": [
+     {
+      "c": 3
+     },
+     {
+      "c": 1,
+      "m": "male"
+     },
+     {
+      "c": 2,
+      "m": "female"
+     }
+    ]
+   }
+  ]
+ }
+]

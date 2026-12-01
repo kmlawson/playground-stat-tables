@@ -90,7 +90,9 @@ Other files to read when the task needs them:
    runs cut into fragment missions (`tables/frag/`); model per mission from density and layout. `plan/prompt.py`,
    `plan/next.py` and a `launch.sh` drive them; `validate.py` checks files. Directories and chronologies get their own
    missions. Each mission writes `reports/<MID>.md` (one line per frame, every heading seen). Run on a rolling basis;
-   reply to the user per mission only "N done, M left".
+   reply to the user per mission only "N done, M left" — taken from `python3 ../_pipeline/progress.py <Book>` (disk:
+   reports + agy replies vs missions + launched; also printed at the end of `plan/nx.sh`), never from counting
+   completion notices (user, 2026-12-01). When it says "ALL DONE", start assembly at once.
    **Prep-only requests** ("prepare X for extraction", no launch): once the survey and missions are ready, report
    to the user how many tables (estimated from the survey), how many missions, and which model(s) they will use
    (with counts per model), then wait for the go-ahead.

@@ -1849,6 +1849,22 @@ _JT26 = {"Weights, measures and currency": ["16 貨幣及度量衡"], "Land and 
 SERIES["japan-tokei"]["books"] = ["japan-tokei-1926"] + _JT
 for _k, _v in _JT26.items():
     SERIES["japan-tokei"]["topics"][_k] = {"japan-tokei-1926": _v, **SERIES["japan-tokei"]["topics"][_k]}
+# 1921 (第三十九回): Roman-numbered chapters; the colonies chapter XXXIV has no topic of its own (as in 1926)
+_JT21 = {"Weights, measures and currency": ["XVI 貨幣及度量衡"], "Land and climate": ["I 土地", "II 氣象"],
+         "Population": ["III 人口"],
+         "Agriculture, forestry and fisheries": ["IV 農業", "V 家畜及家禽", "VI 山林及狩獵", "VII 漁業及製鹽"],
+         "Mining and industry": ["VIII 鑛業", "IX 工業及賃金", "XIII 電氣事業及瓦斯事業"],
+         "Commerce and banking": ["XI 內國商業及會社", "XII 產業組合及同業組合", "XVII 銀行及金融", "XVIII 保險"],
+         "Foreign trade": ["X 外國貿易"], "Transport and communications": ["XIV 交通", "XV 通信及郵便爲替貯金事業"],
+         "Social work and welfare": ["XIX 官廳使用現業員共濟組合", "XX 救育及慈惠"],
+         "Education, shrines and religion": ["XXIII 敎育", "XXIV 社寺及敎會"],
+         "Police, public health and disasters": ["XXI 災害", "XXII 衛生", "XXV 警察"],
+         "Justice": ["XXVI 裁判及登記", "XXVII 監獄"], "Public finance": ["XXX 財政"],
+         "Elections, officials, military, honours and pensions": ["XXVIII 陸軍", "XXIX 海軍", "XXXI 爵位勳章及褒章", "XXXII 議員選擧",
+                                                                 "XXXIII 官吏公吏及恩給"]}
+SERIES["japan-tokei"]["books"] = ["japan-tokei-1921"] + SERIES["japan-tokei"]["books"]
+for _k, _v in _JT21.items():
+    SERIES["japan-tokei"]["topics"][_k] = {"japan-tokei-1921": _v, **SERIES["japan-tokei"]["topics"][_k]}
 
 
 _NY = ["nanyo-tokei-1932", "nanyo-tokei-1933", "nanyo-tokei-1934", "nanyo-tokei-1935", "nanyo-tokei-1936", "nanyo-tokei-1937",
