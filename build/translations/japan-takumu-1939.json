@@ -1,0 +1,654 @@
+{
+ "_chapters": {
+  "圖表": "Charts",
+  "土地": "Land",
+  "人口": "Population",
+  "司法": "Justice",
+  "教育": "Education",
+  "神社及宗敎": "Shrines and Religion",
+  "衛生": "Public Health",
+  "財政": "Finance",
+  "農林業": "Agriculture and Forestry",
+  "水産業": "Fisheries",
+  "鑛業及工業": "Mining and Industry",
+  "商業及金融": "Commerce and Finance",
+  "貿易": "Trade",
+  "交通": "Transport",
+  "通信": "Communications",
+  "東洋拓殖株式會社,臺灣拓殖株式會社,南洋拓殖株式會社": "Oriental Development, Taiwan Development and South Seas Development Companies",
+  "移植民及海外拓殖事業": "Emigration and Overseas Colonisation",
+  "附錄": "Appendix"
+ },
+ "p0010_1": {
+  "t": "Area and Population, 1939",
+  "d": "Area in square kilometres and population for Japan Proper, Korea, Taiwan, the Kwantung Leased Territory, the South Sea Islands and Karafuto, as transcribed from the printed dot charts for 1939."
+ },
+ "p0012_1": {
+  "t": "Geographical Position: Extreme Points of Each Territory",
+  "d": "Easternmost, westernmost, southernmost and northernmost points of the whole territory, Korea, Taiwan (main island, Pescadores, Spratly Islands), Karafuto, the South Sea Islands and Japan Proper, with place name and latitude and longitude in degrees, minutes and seconds."
+ },
+ "p0012_2": {
+  "t": "Area by Territory and Province",
+  "d": "Area in square kilometres with per-mille shares of each territory and of the whole, for Korea, Taiwan, Karafuto, the South Sea Islands and Japan Proper and their provinces or other subdivisions."
+ },
+ "p0012_3": {
+  "t": "Households and Population at the Census",
+  "d": "Households (ordinary and quasi-households), population by sex, density per square kilometre, persons per household, males per 100 females and five-year increase, for the overseas territories as a group, Korea, Taiwan, Karafuto, the South Sea Islands, the Kwantung Leased Territory and Railway Zone, and Japan Proper."
+ },
+ "p0013_1": {
+  "t": "Comparative Series of Resident Population, 1897–1939",
+  "d": "Actual numbers and index numbers of resident population by year, 1897–1939, for the total, Korea, Taiwan, Karafuto, the South Sea Islands and the Kwantung Leased Territory and Railway Zone."
+ },
+ "p0013_2": {
+  "t": "Resident Population by Region, End of 1939",
+  "d": "Resident population by sex and by nationality group (Japan Proper people, natives, other Japanese, foreigners) at the end of 1939, by province or branch office for Korea, Taiwan, Karafuto, the South Sea Islands and the Kwantung Leased Territory."
+ },
+ "p0014_1": {
+  "t": "Resident Households and Population",
+  "d": "Households and population (total, male, female) for all residents, Japan Proper people, natives, other Japanese and foreigners, for Korea, Taiwan, Karafuto, the South Sea Islands and Japan Proper, 1930–1939."
+ },
+ "p0015_1": {
+  "t": "Population by Occupation",
+  "d": "Population by main occupation group, divided into Japan Proper people, natives, other Japanese and foreigners, for Korea (1930–1939) and for Taiwan, Karafuto, the Kwantung Leased Territory and Railway Zone, and Japan Proper (1930 census only)."
+ },
+ "p0018_1": {
+  "t": "Marriages and Divorces",
+  "d": "Marriages and divorces by nationality group, with divorces per 100 marriages, for Korea, Taiwan, Karafuto, the South Sea Islands and Japan Proper, 1930–1939."
+ },
+ "p0018_2": {
+  "t": "Births",
+  "d": "Births by sex and by nationality group (Japan Proper people, natives, other Japanese, foreigners), for Korea, Taiwan, Karafuto, the South Sea Islands and Japan Proper, 1930–1939."
+ },
+ "p0019_1": {
+  "t": "Deaths",
+  "d": "Deaths by sex and by nationality group (Japan Proper people, natives, other Japanese, foreigners), for Korea, Taiwan, Karafuto, the South Sea Islands and Japan Proper, 1930–1939."
+ },
+ "p0019_2": {
+  "t": "Natural Increase of Population",
+  "d": "Births, deaths and natural increase, with rates per thousand population, for Korea, Taiwan, Karafuto, the South Sea Islands and Japan Proper, 1930–1939."
+ },
+ "p0020_1": {
+  "t": "Population of Principal Cities",
+  "d": "Population of principal cities in 1937 and 1938, and in 1939 by nationality group, with province or district, for Korea, Taiwan, Karafuto, the South Sea Islands and Japan Proper."
+ },
+ "p0022_1": {
+  "t": "Civil Conciliation Cases",
+  "d": "Civil conciliation cases received (carried over, new) and disposed of (settled, failed, withdrawn, other), with cases pending, for Korea, Taiwan and the South Sea Islands, 1935–1939."
+ },
+ "p0022_2": {
+  "t": "Civil Cases of First Instance",
+  "d": "Civil first-instance cases received, disposed of by judgment, withdrawal, settlement or otherwise, and pending, for Korea, Taiwan and Karafuto, 1935–1939."
+ },
+ "p0022_3": {
+  "t": "Civil Appeal Cases",
+  "d": "Civil appeal cases received, disposed of and pending, for Korea, Taiwan and Karafuto, 1935–1939."
+ },
+ "p0022_4": {
+  "t": "Civil Final Appeal Cases",
+  "d": "Civil final-appeal cases received, disposed of by judgment, withdrawal, settlement or otherwise, and pending, for Korea, Taiwan and Japan Proper, 1935–1939."
+ },
+ "p0023_1": {
+  "t": "Civil Interlocutory Appeals and Retrials",
+  "d": "Civil interlocutory appeals disposed of (dismissed, quashed, withdrawn, other) and pending, and civil retrial cases handled, for Korea, Taiwan and Karafuto, 1935–1939."
+ },
+ "p0023_2": {
+  "t": "Settlements, Payment Orders and Other Cases",
+  "d": "Settlement cases (concluded, failed, other), payment orders, provisional attachments and dispositions, compulsory execution and bankruptcy, for Korea, Taiwan and Karafuto, 1935–1939."
+ },
+ "p0024_1": {
+  "t": "Registrations",
+  "d": "Registrations by number of cases and items for land and buildings, by type of registration, for Korea, Taiwan and Karafuto, 1935–1939."
+ },
+ "p0025_1": {
+  "t": "Notarial Acts and Fixed-Date Certifications",
+  "d": "Notarial acts by kind (legal acts, protests, attestations, execution clauses and others) and certifications of fixed date, for Korea, Taiwan and Karafuto, 1935–1939."
+ },
+ "p0025_2": {
+  "t": "Procurators' Investigation Cases",
+  "d": "Cases received by procurators (carried over, new) and disposed of (prosecuted, not prosecuted, transferred, other), with cases pending, for Korea, Taiwan and Karafuto, 1935–1939."
+ },
+ "p0025_3": {
+  "t": "Preliminary Examination Cases",
+  "d": "Preliminary examination cases received, disposed of (committed for trial, dismissed, other) and pending, for Korea, Taiwan and Karafuto, 1935–1939."
+ },
+ "p0025_4": {
+  "t": "Criminal Cases of First Instance",
+  "d": "Criminal first-instance cases received, disposed of (guilty, not guilty, exemption, appeal dismissed, other) and pending, for Korea, Taiwan and Karafuto, 1935–1939."
+ },
+ "p0026_1": {
+  "t": "Criminal Appeal Cases",
+  "d": "Criminal appeal cases received, disposed of (guilty, not guilty, exemption, dismissed, withdrawn, other) and pending, for Korea, Taiwan and Karafuto, 1935–1939."
+ },
+ "p0026_2": {
+  "t": "Criminal Final Appeal Cases",
+  "d": "Criminal final-appeal cases received, disposed of and pending, for Korea, Taiwan and Japan Proper, 1935–1939."
+ },
+ "p0026_3": {
+  "t": "Persons Convicted in Criminal Cases of First Instance",
+  "d": "Persons found guilty at first instance by penalty (death, penal servitude, imprisonment, fine, detention, minor fine), for Korea, Taiwan and Karafuto, 1935–1939."
+ },
+ "p0026_4": {
+  "t": "Summary Criminal Cases",
+  "d": "Summary criminal cases received, disposed of and pending, and persons sentenced by penalty, for Korea, Taiwan and Karafuto, 1935–1939."
+ },
+ "p0027_1": {
+  "t": "Admissions to and Discharges from Prisons",
+  "d": "Persons admitted to and discharged from prisons, convicts by manner of discharge (expiry, death, parole, suspension, other) and accused and suspects, for Korea, Taiwan and Karafuto, 1935–1939."
+ },
+ "p0027_2": {
+  "t": "Prison Population, 31 December",
+  "d": "Prison population on 31 December by sex for convicts, persons held in workhouses, and accused and suspects, for Korea, Taiwan and Karafuto, 1935–1939."
+ },
+ "p0027_3": {
+  "t": "Schools Overview, 1939",
+  "d": "Schools, teachers and students by type of school or named institution, for Korea, Taiwan, Karafuto, the South Sea Islands and Japan Proper, school year 1939."
+ },
+ "p0028_1": {
+  "t": "Universities",
+  "d": "Schools, teachers and students (present, admitted, graduated, by faculty, preparatory and special courses) at the imperial universities of Keijo and Taihoku and others, 1930–1939."
+ },
+ "p0028_2": {
+  "t": "Higher Schools",
+  "d": "Schools, teachers by rank and students (present, admitted, graduated, by ordinary and higher courses) for higher schools, 1930–1939."
+ },
+ "p0028_3": {
+  "t": "Specialised Colleges",
+  "d": "Schools, classes, teachers and students by field (medicine, commerce, engineering, letters, law, other) for specialised colleges in Korea, Taiwan and elsewhere, 1930–1939."
+ },
+ "p0028_4": {
+  "t": "Normal Schools",
+  "d": "Schools, teachers and students (present and admitted, by ordinary, advanced and short courses) for normal schools in Korea, Taiwan and elsewhere, 1930–1939."
+ },
+ "p0029_1": {
+  "t": "Middle Schools",
+  "d": "Schools, classes, teachers, students (present, per school, per teacher, admitted, graduated) for middle schools in Korea, Taiwan and elsewhere, 1930–1939."
+ },
+ "p0030_1": {
+  "t": "Girls' Higher Schools",
+  "d": "Schools, classes, teachers, students (present, per school, per teacher, admitted, graduated) for girls' higher schools in Korea, Taiwan and elsewhere, 1930–1939."
+ },
+ "p0030_2": {
+  "t": "Vocational Schools",
+  "d": "Schools, teachers and students (present, admitted, graduated) for all vocational schools and for commercial, technical, agricultural and other types, 1930–1939."
+ },
+ "p0031_1": {
+  "t": "Vocational Continuation Schools",
+  "d": "Schools, teachers and students (present, admitted, graduated) for vocational continuation schools in Korea, Taiwan and elsewhere, 1930–1939."
+ },
+ "p0032_1": {
+  "t": "School-Age Children, Japan Proper People",
+  "d": "School-age children of the Japan Proper population by sex, divided into those who have reached the school-entry age and those who have not, for Korea, Taiwan and Karafuto, 1935–1939."
+ },
+ "p0032_2": {
+  "t": "School-Age Children, Natives",
+  "d": "School-age children among the native population, divided into those who have reached the school-entry age and those who have not, for Taiwan and the South Sea Islands, 1930–1939."
+ },
+ "p0032_3": {
+  "t": "School Attendance and Non-Attendance of School-Age Children, Japan Proper People",
+  "d": "School-age children of the Japan Proper population attending and not attending school by sex, with attendance percentages, for Korea and Taiwan, 1930–1939."
+ },
+ "p0033_1": {
+  "t": "Elementary Schools and Classes",
+  "d": "Elementary schools (ordinary, ordinary-and-higher, higher) and classes by course, for Korea, Taiwan and elsewhere, 1930–1939."
+ },
+ "p0033_2": {
+  "t": "Elementary School Teachers",
+  "d": "Elementary school teachers by sex and qualification (regular full-course, regular special-subject, assistant and others), for Korea, Taiwan and elsewhere, 1930–1939."
+ },
+ "p0034_1": {
+  "t": "Elementary School Pupils",
+  "d": "Elementary school pupils by sex and by ordinary, higher and supplementary course, with pupils per school and per teacher, for Korea, Taiwan and elsewhere, 1930–1939."
+ },
+ "p0034_2": {
+  "t": "Elementary School Admissions and Graduations",
+  "d": "Admissions to and graduations from elementary schools by sex and by ordinary, higher and supplementary course, for Korea, Taiwan and elsewhere, 1930–1939."
+ },
+ "p0035_1": {
+  "t": "Native Primary Schools: Classes and Teachers",
+  "d": "Schools, branch classrooms, classes by course and teachers by sex for primary schools for natives, in Korea, Taiwan, Karafuto and elsewhere, 1930–1939."
+ },
+ "p0036_1": {
+  "t": "Native Primary Education: Pupils",
+  "d": "Pupils in primary education for natives by sex and by ordinary, higher and supplementary course, with pupils per school and per teacher, for Korea, Taiwan and the South Sea Islands, 1930–1939."
+ },
+ "p0036_2": {
+  "t": "Native Primary Education: Admissions and Graduations",
+  "d": "Admissions to and graduations from primary education for natives by sex and by ordinary, higher and supplementary course, for Korea, Taiwan and the South Sea Islands, 1930–1939."
+ },
+ "p0037_1": {
+  "t": "Shrines",
+  "d": "Shrines and Shinto priests by shrine rank (government-supported, prefectural, unranked) and minor shrines, for Korea, Taiwan, Karafuto and Japan Proper, 1930–1939."
+ },
+ "p0038_1": {
+  "t": "Buddhism",
+  "d": "Temples, preaching stations, preachers and adherents, in total and by sect, for Korea, Taiwan, Karafuto, the South Sea Islands and Japan Proper, 1930–1939."
+ },
+ "p0039_1": {
+  "t": "Christianity",
+  "d": "Preaching stations, preachers and adherents, in total and by denomination, for Korea, Taiwan, Karafuto, the South Sea Islands and Japan Proper, 1930–1939."
+ },
+ "p0040_1": {
+  "t": "Shinto Sects",
+  "d": "Preaching stations, preachers and adherents, in total and by sect, for Korea, Taiwan, Karafuto, the South Sea Islands and Japan Proper, 1930–1939."
+ },
+ "p0041_1": {
+  "t": "Medical Institutions and Personnel",
+  "d": "Hospitals (government, public, private), physicians, licensed practitioners, dentists, vaccinators, pharmacists and midwives, for Korea, Taiwan, Karafuto, the South Sea Islands and Japan Proper, 1930–1939."
+ },
+ "p0042_1": {
+  "t": "Infectious Diseases",
+  "d": "Patients, deaths and death rates for all infectious diseases and by disease (cholera, dysentery, typhoid and others), for Korea, Taiwan, Karafuto, the South Sea Islands and Japan Proper, 1930–1939."
+ },
+ "p0043_1": {
+  "t": "Ministry of Colonial Affairs: General Account Expenditure",
+  "d": "Final-account expenditure of the Ministry of Colonial Affairs under the General Account, by ordinary and extraordinary items, in yen, for fiscal 1935–1939."
+ },
+ "p0043_2": {
+  "t": "Special Accounts: Revenue and Expenditure",
+  "d": "Final-account revenue and expenditure in yen (ordinary and extraordinary), expenditure index and expenditure per head, for the special accounts of Korea, Taiwan, Karafuto and the South Sea Islands, 1912–1940 (1940 budget)."
+ },
+ "p0044_1": {
+  "t": "Treasury Supplementary Grants",
+  "d": "Final-account Treasury supplementary grants in yen to Korea, Taiwan, Karafuto, the South Sea Islands and the Kwantung Leased Territory, by year 1897–1939, with cumulative totals."
+ },
+ "p0045_1": {
+  "t": "National Taxes Paid",
+  "d": "Number of taxpayers and amounts of national taxes paid (land tax, business profits tax, interest tax, fishery tax and others) in yen, for Korea, Taiwan, Karafuto, the South Sea Islands and Japan Proper, fiscal 1930–1939."
+ },
+ "p0047_1": {
+  "t": "Domestic Tax Burden",
+  "d": "Assessed tax amounts, burden per household and burden per head in yen, for Korea, Taiwan, Karafuto and the South Sea Islands, fiscal 1915–1939."
+ },
+ "p0047_2": {
+  "t": "National Debt and Borrowings",
+  "d": "Total debt, national bonds and borrowings in yen, for Korea, Taiwan, Karafuto and the South Sea Islands, fiscal 1915–1939."
+ },
+ "p0048_1": {
+  "t": "Local Finance: Revenue and Expenditure",
+  "d": "Final-account local revenue (ordinary, extraordinary, taxes, Treasury grants) and expenditure in yen, for Korea (provincial), Taiwan (prefectural and branch office) and the South Sea Islands (local), 1917–1940."
+ },
+ "p0048_2": {
+  "t": "Local Taxes",
+  "d": "Local tax by kind with amounts in yen and burden per household and per head, for Korea, Taiwan, Karafuto, the South Sea Islands and Japan Proper, 1935–1939."
+ },
+ "p0048_3": {
+  "t": "Monopoly Revenue",
+  "d": "Final-account monopoly revenue in yen by tobacco, salt, opium, ginseng, liquor and other, for Korea and Taiwan (camphor) and others, 1935–1939."
+ },
+ "p0049_1": {
+  "t": "Local Bonds",
+  "d": "Local bonds outstanding in yen by purpose (education, health, industry, public works, social services, other), for Korea (provincial, city and township bonds) and others, 1935–1939."
+ },
+ "p0049_2": {
+  "t": "Farming Households and Population",
+  "d": "Farming households by nationality group and by tenure (owner, tenant, slash-and-burn) and farming population, for Korea and Taiwan, 1930–1939."
+ },
+ "p0050_1": {
+  "t": "Cultivated Area",
+  "d": "Cultivated area by paddy and dry field, single and double cropping, owner and tenant cultivation, and per farm household, in chō (Taiwan: kō), for Korea and Taiwan, 1930–1939."
+ },
+ "p0051_1": {
+  "t": "Agricultural Products, 1937–1939",
+  "d": "Planted area, harvest, harvest per tan and value by crop (rice, barley, wheat, pulses, grains, vegetables, industrial crops and others) with total value, for 1937, 1938 and 1939, by territory."
+ },
+ "p0055_1": {
+  "t": "Cocoon Production",
+  "d": "Mulberry area, sericulture households, egg sheets set out, cocoon yield and value, for spring and summer-autumn silkworms, for Korea, Taiwan and Japan Proper, 1930–1939."
+ },
+ "p0055_2": {
+  "t": "Livestock and Poultry: Cattle",
+  "d": "Cattle-raising households, head by sex and breed (native and foreign), births and slaughter, for Korea, Taiwan, Karafuto, the South Sea Islands and Japan Proper, 1930–1939."
+ },
+ "p0056_1": {
+  "t": "Livestock and Poultry: Horses",
+  "d": "Horse-raising households, head by sex and breed (native and foreign), births, slaughter and deaths, for Korea, Taiwan, Karafuto, the South Sea Islands and Japan Proper, 1930–1939."
+ },
+ "p0056_2": {
+  "t": "Livestock and Poultry: Pigs",
+  "d": "Pig-raising households, head by sex and breed (native and foreign), births and slaughter, for Korea, Taiwan, Karafuto, the South Sea Islands and Japan Proper, 1930–1939."
+ },
+ "p0057_1": {
+  "t": "Livestock and Poultry: Goats and Sheep",
+  "d": "Households, head by sex, births, slaughter and deaths of goats and of sheep, for Korea, Taiwan, Karafuto, the South Sea Islands and Japan Proper, 1930–1939."
+ },
+ "p0057_2": {
+  "t": "Livestock and Poultry: Others",
+  "d": "Numbers of donkeys, mules, rabbits, foxes, chickens, ducks, geese, turkeys and bees, for Korea, Taiwan, Karafuto, the South Sea Islands and Japan Proper, 1930–1939."
+ },
+ "p0058_1": {
+  "t": "Livestock Products",
+  "d": "Quantity and value of livestock products (hides, meat, milk and others) by animal, for Korea, Taiwan and others, 1930–1939."
+ },
+ "p0059_1": {
+  "t": "Animals Slaughtered",
+  "d": "Slaughterhouses, total value and head and value of cattle, calves, horses, pigs and goats slaughtered, for Korea, Taiwan and others, 1930–1939."
+ },
+ "p0060_1": {
+  "t": "Forest and Field Area",
+  "d": "Total area of forest and grassland, and by state, public and private ownership, in chō (Taiwan: kō), for Korea, Taiwan and others, 1930–1939."
+ },
+ "p0060_2": {
+  "t": "Forest Products",
+  "d": "Quantity and value of timber, firewood, charcoal, bamboo and special products, with total value, for Korea, Taiwan and others, 1930–1939."
+ },
+ "p0061_1": {
+  "t": "Fishing Households and Population",
+  "d": "Households and population engaged in fishing, aquaculture and fish processing, for Korea, Taiwan and others, 1930–1939."
+ },
+ "p0062_1": {
+  "t": "Fish Catch",
+  "d": "Quantity and value of fish and other marine products caught by species, for Korea, Taiwan, Karafuto and the South Sea Islands, 1936–1939."
+ },
+ "p0063_1": {
+  "t": "Processed Marine Products",
+  "d": "Quantity and value of processed marine products (food, dried, salted, oils and others) in 1936–1939, Korea block."
+ },
+ "p0066_1": {
+  "t": "Salt Production",
+  "d": "Salt producers, salt-field area, and output quantity and value for solar and boiled salt, for Korea and Taiwan, 1930–1939."
+ },
+ "p0066_2": {
+  "t": "Aquaculture",
+  "d": "Aquaculture grounds and output by species (laver, oyster, eel, carp and others) for 1937–1939, by territory."
+ },
+ "p0067_1": {
+  "t": "Fishing Boats",
+  "d": "Fishing boats in total, powered (steam, engine) and unpowered by tonnage class, for Korea, Taiwan and others, 1930–1939."
+ },
+ "p0067_2": {
+  "t": "Mining Claims",
+  "d": "Mining claims worked and idle, with number and area in tsubo, by mineral, for 1936 and 1937, by territory."
+ },
+ "p0068_1": {
+  "t": "Mineral Production",
+  "d": "Quantity and value of mineral production by mineral (gold, silver, copper, lead, iron, coal, petroleum and others), for 1935–1938, by territory."
+ },
+ "p0068_2": {
+  "t": "Factories",
+  "d": "Factories and workers (male, female) in total and by industry (textile, metal, machinery, ceramics, chemicals and others), for Korea, Taiwan and others, 1930–1939."
+ },
+ "p0069_1": {
+  "t": "Industrial Products",
+  "d": "Quantity and value of industrial products by industry (textiles, metals, machinery, chemicals and others), for 1935–1938, by territory."
+ },
+ "p0072_1": {
+  "t": "Electric Power Industry",
+  "d": "Electric utilities, generating capacity and plants, lamp customers and lamps, and power installations, for Korea, Taiwan and others, 1930–1939."
+ },
+ "p0073_1": {
+  "t": "Companies by Type of Organisation",
+  "d": "Companies, nominal and paid-up capital in thousand yen, in total and by joint-stock, limited partnership and general partnership companies, for Korea, Taiwan and others, 1930–1939."
+ },
+ "p0073_2": {
+  "t": "Companies by Line of Business",
+  "d": "Companies and capital in thousand yen, in total and by business (agriculture and forestry, fisheries, commerce and others), for Korea, Taiwan and others, 1930–1939."
+ },
+ "p0074_1": {
+  "t": "Banks: Summary",
+  "d": "Head offices, branches, nominal and paid-up capital, reserves, deposits received and paid out, net profit and dividends in thousand yen, for Korea, Taiwan and others, 1930–1939."
+ },
+ "p0075_1": {
+  "t": "Bank of Korea and Bank of Taiwan: Capital, Receipts and Payments, Profit and Dividends",
+  "d": "Branches, capital, reserves, receipts, payments, net profit, dividends and dividend rate in yen, for the Bank of Korea and the Bank of Taiwan, 1930–1939."
+ },
+ "p0075_2": {
+  "t": "Banknotes Issued and Outstanding",
+  "d": "Amount brought forward, issued during the year, total, redeemed and outstanding at year-end in yen, for the Bank of Korea and the Bank of Taiwan, 1930–1939."
+ },
+ "p0075_3": {
+  "t": "Bank Deposits",
+  "d": "Total amounts received and balances of deposits (government, time, current, special current, notice and others) in thousand yen, for Korea, Taiwan and others, 1930–1939."
+ },
+ "p0076_1": {
+  "t": "Bank Loans",
+  "d": "Total amounts lent and outstanding balances of loans, overdrafts and discounted bills in thousand yen, for Korea, Taiwan and others, 1930–1939."
+ },
+ "p0077_1": {
+  "t": "Industrial Cooperatives",
+  "d": "Industrial cooperatives in total and by type (credit, marketing, purchasing, utilisation and combinations), for Korea, Taiwan and others, 1930–1939."
+ },
+ "p0078_1": {
+  "t": "Vessels Entering Ports in Foreign Trade",
+  "d": "Number and tonnage of vessels entering ports, in total and by steamers, sailing vessels and others, with tonnage per vessel, for Korea, Taiwan and others, 1930–1939."
+ },
+ "p0078_2": {
+  "t": "Vessels Leaving Ports in Foreign Trade",
+  "d": "Number and tonnage of vessels leaving ports, in total and by steamers, sailing vessels and others, with tonnage per vessel, for Korea, Taiwan and others, 1930–1939."
+ },
+ "p0079_1": {
+  "t": "Value of Foreign Trade",
+  "d": "Total, exports, imports and trade balance in yen for Korea, Taiwan, the South Seas and Japan Proper (with Karafuto), by year 1912–1939."
+ },
+ "p0079_2": {
+  "t": "Value of Domestic Trade",
+  "d": "Total, shipments out, shipments in and balance in yen for Korea, Taiwan, Karafuto and others, by year 1912–1939."
+ },
+ "p0081_1": {
+  "t": "Principal Exports and Shipments Out",
+  "d": "Unit, quantity and value of principal export and shipment-out commodities, with totals for exports and shipments to Japan Proper, for 1935–1939, Korea first."
+ },
+ "p0085_1": {
+  "t": "Principal Imports and Shipments In",
+  "d": "Unit, quantity and value of principal import and shipment-in commodities, with totals for imports and shipments from Japan Proper, for 1935–1939, Korea block (items 1–55)."
+ },
+ "p0090_1": {
+  "t": "Exports, Shipments Out, Imports and Shipments In by Port",
+  "d": "Value in yen of exports and shipments out and of imports and shipments in at each port, for Korea, Taiwan, Karafuto and the South Sea Islands, 1936–1939."
+ },
+ "p0090_2": {
+  "t": "Government Railways",
+  "d": "Stations, kilometres in operation and land area in square metres (line, stations, other), for Korea, Taiwan and others, 1930–1939."
+ },
+ "p0092_1": {
+  "t": "Private Railways",
+  "d": "Companies, kilometres in operation, capital, operating results in yen, government subsidies and passengers and parcels carried, for Korea, Taiwan, Karafuto and Japan Proper, 1930–1939."
+ },
+ "p0093_1": {
+  "t": "Vehicles",
+  "d": "Motor and ordinary bicycles, horse carts, ox carts, hand carts, rickshaws and other vehicles, for Korea, Taiwan, Karafuto, the South Sea Islands and Japan Proper, 1930–1939."
+ },
+ "p0093_2": {
+  "t": "Subsidised Shipping Routes",
+  "d": "Vessels used, gross tonnage, voyages, nautical miles, cargo and passengers on routes designated by the Governments-General of Korea and Taiwan, the Karafuto Government and the South Seas Government, 1928–1938."
+ },
+ "p0094_1": {
+  "t": "Ships",
+  "d": "Steam and sailing vessels by tonnage class, registered and unregistered, number and tonnage, for Korea, Taiwan, the South Sea Islands and Japan Proper, 1930–1939 (Japan Proper 1935–1939)."
+ },
+ "p0095_1": {
+  "t": "Aids to Navigation",
+  "d": "Night marks (lighthouses, beacons, leading lights, light buoys and others) and day marks (stakes, buoys, mooring buoys and others), for Korea, Taiwan and others, 1930–1939."
+ },
+ "p0095_2": {
+  "t": "Postal and Telecommunication Offices and Lines",
+  "d": "Post, telegraph, telephone exchange and public telephone offices, and postal and telegraph line kilometres, for Korea, Taiwan and others, 1930–1939."
+ },
+ "p0096_1": {
+  "t": "Ordinary Mail",
+  "d": "Mail accepted and delivered, in total and by ordinary, registered and insured mail, for Korea, Taiwan and others (Japan Proper in thousands), 1930–1939."
+ },
+ "p0096_2": {
+  "t": "Parcel Post",
+  "d": "Parcels accepted (paid, free) and delivered, in total and by ordinary, registered and insured, for Korea, Taiwan, Karafuto, the South Sea Islands and Japan Proper, 1930–1939."
+ },
+ "p0097_1": {
+  "t": "Telegrams",
+  "d": "Telegrams sent, received and relayed, domestic and foreign, paid and free, for Korea, Taiwan and Karafuto, 1935–1939."
+ },
+ "p0097_2": {
+  "t": "Telephone Subscribers and Calls",
+  "d": "Subscribers by nationality group, subscription applications waiting, and calls within and outside subscription areas, for Korea, Taiwan and Karafuto, 1935–1939."
+ },
+ "p0097_3": {
+  "t": "Postal Savings",
+  "d": "Deposits and withdrawals (number and amount) and outstanding balance in yen, for Korea, Taiwan and others, 1930–1939."
+ },
+ "p0098_1": {
+  "t": "Postal Transfer Savings",
+  "d": "Subscribers joining and leaving, receipts and payments (number and amount) and balances in yen, for Korea, Taiwan and others, 1930–1939."
+ },
+ "p0098_2": {
+  "t": "Postal Money Orders",
+  "d": "Money orders issued and paid, domestic and foreign, by number and amount in yen, for Korea, Taiwan and others, 1930–1939."
+ },
+ "p0099_1": {
+  "t": "Simple Life Insurance",
+  "d": "New policies, reinstatements, terminations (death, maturity, surrender, lapse), and policies in force at year-end, in yen, for Korea, Taiwan, Karafuto, the South Sea Islands and Japan Proper, 1934–1939."
+ },
+ "p0099_2": {
+  "t": "Postal Annuities",
+  "d": "New contracts, terminations, and contracts in force at year-end, with premiums and annuity amounts in yen, for Taiwan, Karafuto, the South Sea Islands and Japan Proper, 1934–1939."
+ },
+ "p0099_3": {
+  "t": "Oriental Development Company: Capital",
+  "d": "Authorised, paid-up and unpaid capital by half-year, 1909–1940."
+ },
+ "p0099_4": {
+  "t": "Oriental Development Company: Shares",
+  "d": "Shares held by the government, the Imperial Household, imperial and royal family members and others, by old, new and second new issues, at the end of December 1939."
+ },
+ "p0100_1": {
+  "t": "Oriental Development Company: Financial Position, Assets",
+  "d": "Assets in yen (unpaid capital, loans, agency loans, securities, special-business funds) by year and half-year, 1928–1939."
+ },
+ "p0100_2": {
+  "t": "Oriental Development Company: Financial Position, Liabilities",
+  "d": "Liabilities in yen (capital, reserves, debentures issued, time deposits, borrowings and others) by year and half-year, 1928–1939."
+ },
+ "p0101_1": {
+  "t": "Oriental Development Company: Profit and Loss, Profits",
+  "d": "Profit items in yen (loan interest, securities income, special-business income, land, forest and building income and others) by year and half-year, 1928–1939."
+ },
+ "p0101_2": {
+  "t": "Oriental Development Company: Profit and Loss, Losses",
+  "d": "Loss items in yen (salaries, allowances, travel, taxes, repairs, supplies, exchange loss and others) and net profit by year and half-year, 1928–1939."
+ },
+ "p0102_1": {
+  "t": "Oriental Development Company: Loans Outstanding by Region and Purpose",
+  "d": "Loans outstanding in yen at December 1939 by purpose (land improvement, irrigation, farming, forestry, sericulture, fisheries, mining and others) for Korea, Manchuria, North China and the South Seas."
+ },
+ "p0102_2": {
+  "t": "Oriental Development Company: Disposal of Profits",
+  "d": "Profit (net profit and amount brought forward) and its disposal (reserves, directors' bonuses, government payment, dividends, dividend rate) in yen by year and half-year, 1910–1939."
+ },
+ "p0102_3": {
+  "t": "Oriental Development Company: Loans Made and Recovered",
+  "d": "Loans made, amounts recovered and balance outstanding in yen by year and half-year, 1910–1939."
+ },
+ "p0103_1": {
+  "t": "Taiwan Development Company: Capital",
+  "d": "Authorised, paid-up and unpaid capital, 1936–1939."
+ },
+ "p0103_10": {
+  "t": "South Seas Development Company: Financial Position, Assets",
+  "d": "Assets in yen (unpaid capital, government contribution in kind, mining rights, buildings, vessels, machinery, loans, securities and others) by half-year, 1936–1939."
+ },
+ "p0103_11": {
+  "t": "South Seas Development Company: Financial Position, Liabilities",
+  "d": "Liabilities in yen (capital, reserves, debentures issued, borrowings, unpaid accounts, deposits and others) by half-year, 1936–1939."
+ },
+ "p0103_12": {
+  "t": "South Seas Development Company: Profit and Loss, Profits",
+  "d": "Profit items in yen (phosphate, loan interest, securities, shipping and shipbuilding income and others) by half-year, 1936–1939."
+ },
+ "p0103_13": {
+  "t": "South Seas Development Company: Profit and Loss, Losses",
+  "d": "Loss items in yen (salaries, wages, travel, taxes, interest, repairs, supplies, transport and others) by half-year, 1936–1939."
+ },
+ "p0103_14": {
+  "t": "South Seas Development Company: Disposal of Profits",
+  "d": "Profit (net profit, amount brought forward) and its disposal (reserves, amount carried forward, dividends, dividend rate) in yen by half-year, 1936–1939."
+ },
+ "p0103_2": {
+  "t": "Taiwan Development Company: Shares",
+  "d": "Total shares and shares held by the government and by private holders at year-end, 1936–1939."
+ },
+ "p0103_3": {
+  "t": "Taiwan Development Company: Financial Position, Assets",
+  "d": "Assets in yen (unpaid capital, land, loans, deposits, fixtures, investments, operating land and buildings and others) at year-end, 1936–1939."
+ },
+ "p0103_4": {
+  "t": "Taiwan Development Company: Financial Position, Liabilities",
+  "d": "Liabilities in yen (capital, reserves, development bonds, staff savings, borrowings and others) at year-end, 1936–1939."
+ },
+ "p0103_5": {
+  "t": "Taiwan Development Company: Profit and Loss",
+  "d": "Profits in yen by source (land, interest, investments, subsidies and others) and losses, 1936–1939."
+ },
+ "p0103_6": {
+  "t": "Taiwan Development Company: Disposal of Profits",
+  "d": "Profit (net profit, amount brought forward) and its disposal (reserves, directors' bonuses, dividend at 6 per cent a year, amount carried forward) in yen, 1936–1939."
+ },
+ "p0103_7": {
+  "t": "Taiwan Development Company: Loans Made and Recovered",
+  "d": "Loans made, amounts recovered and balance outstanding in yen, 1936–1939."
+ },
+ "p0103_8": {
+  "t": "South Seas Development Company: Capital",
+  "d": "Authorised, paid-up and unpaid capital by half-year, 1936–1939."
+ },
+ "p0103_9": {
+  "t": "South Seas Development Company: Shares",
+  "d": "Number of shares, par value and paid-up amount per share, held by the government and by private holders, at the end of December 1939."
+ },
+ "p0104_1": {
+  "t": "Manchurian Group Farm Settlers Sent Out: Cumulative Table",
+  "d": "Settlement waves (first to ninth), settler group names, destination, year sent out and number sent, as of the end of February 1940."
+ },
+ "p0105_1": {
+  "t": "Manchurian Group Farm Settlers: Personnel",
+  "d": "Settlers entering, losses, replacements and current numbers by group, plus wives, children under 15 and over 16 and total population, by settlement wave (first to ninth), as of the end of February 1940."
+ },
+ "p0105_2": {
+  "t": "Manchurian Group Settlements: Livestock Kept",
+  "d": "Horses, mules, donkeys, cattle, sheep, goats, pigs, bees, chickens and ducks by settlement wave and group, as of the end of May 1939."
+ },
+ "p0106_1": {
+  "t": "Manchurian Group Farm Settlers Sent Out by Prefecture",
+  "d": "Settlers sent out from each prefecture (Hokkaido to Okinawa and others) by settlement wave (first to ninth), with totals."
+ },
+ "p0107_1": {
+  "t": "Manchurian Group Settlements: Crops Planted",
+  "d": "Area planted and harvest by crop (rice, soybeans, other pulses, wheat, barley, oats, sorghum, millet, vegetables, potatoes, tobacco and others) for each settlement wave and group, end of 1939."
+ },
+ "p0109_1": {
+  "t": "Youth Volunteer Corps: Applicants and Admissions",
+  "d": "Allotted places, applicants, accepted persons and entrants to the Uchihara training centre for 1939 and 1940, by prefecture, as of 12 December 1940."
+ },
+ "p0110_1": {
+  "t": "Emigrants to Brazil and Argentina with Subsidised Passage",
+  "d": "Subsidised emigrants by handling company, in persons, for 1932–1939 fiscal years (1939 back to 1931)."
+ },
+ "p0110_2": {
+  "t": "Brazil Emigrants Handled by Kaigai Kogyo Kabushiki Kaisha, by Prefecture",
+  "d": "Emigrants by prefecture of origin, cumulative since the first voyage in 1908 and by year 1932–1940."
+ },
+ "p0111_1": {
+  "t": "Japanese Emigrants Handled by Kaigai Kogyo Kabushiki Kaisha",
+  "d": "Emigrants by destination (Brazil, Cuba, Peru, Colombia, Mexico, the Philippines, Australia and others) by year, 1917–1926 and 1927–1940."
+ },
+ "p0111_2": {
+  "t": "Reference: Emigrants Handled by Other Emigration Companies, 1897 to November 1917",
+  "d": "Number of persons by destination country (Brazil, Peru, Mexico, Hawaii, Guam, Tahiti, the Philippines, New Caledonia, Australia, Singapore, Borneo, Oceania), 1897 to November 1917."
+ },
+ "p0111_3": {
+  "t": "Japanese Emigrants to South America by Handling Organisation",
+  "d": "Emigrants to South America by handling body (emigration cooperatives, South America Development Company, Amazon Industry Company, Nihon Rikkokai overseas school), 1929–1939."
+ },
+ "p0111_4": {
+  "t": "Immigrants Entering Brazil by Nationality",
+  "d": "Immigrants by nationality (Portuguese, Japanese, Polish, Italian, German and others), 1935–1939."
+ },
+ "p0111_5": {
+  "t": "Emigrants of Various Countries",
+  "d": "Emigrants by country (Denmark, Finland, Germany, Britain, the Netherlands, Switzerland, Norway and others), 1935–1938."
+ },
+ "p0111_6": {
+  "t": "Japanese Plantation Enterprises in the South Seas by Region",
+  "d": "Companies or farms, investment, leased, cleared, planted and productive area (in acres) and output, in total and for the Philippines, British Malaya, the Dutch East Indies, British North Borneo and Sarawak, as of January 1934."
+ },
+ "p0113_1": {
+  "t": "Reference Works",
+  "d": "Titles of statistical publications consulted and the issuing office, for Korea, Taiwan, Karafuto, the South Sea Islands, Japan Proper and the Oriental Development Company."
+ }
+}

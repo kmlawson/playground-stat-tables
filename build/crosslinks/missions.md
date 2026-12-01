@@ -142,3 +142,5 @@ TI1 public-finance/monopolies/officials 67 new; TI2 justice/prisons/police 101; 
 - Topic map and families by Sonnet 5.5 through the llm CLI (user: this series via llm/agy), not sub-agents:
   topicmaps/taiwan-kyoiku.json (24 topics), llm_jobs/tk_topicmap.json, llm_jobs/tk_families.json (6 calls, 4 listings
   each) → families/taiwan-kyoiku--*.json: 63 families, 169 tables. Status: done.
+
+- TK1–TK3 (2026-12-01): series japan-takumu (拓務統計 1932, 1933, 1939), new series, 15 listings → families (Sonnet); done. Later editions to be added in update mode.

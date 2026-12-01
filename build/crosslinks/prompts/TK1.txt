@@ -1,8 +1,8 @@
 You are matching recurring statistical tables across editions of the same report, so a website can link "similar tables" between editions and show them side by side.
 
 Working folder: /Users/kml/shell/projects/yearbooks/japanyearbooks/stat-tables-site/build/crosslinks
-Your mission TK1 covers these listing files (in listings/): taiwan-shakai-kyoiku--general-survey-and-civic-education.txt, taiwan-shakai-kyoiku--youth-education.txt, taiwan-shakai-kyoiku--adult-and-general-social-education.txt
-These are two editions (October 1935 and February 1937) of the Government-General of Taiwan's overview of social education, 臺灣社會敎育概要 (Japanese, old character forms; the 1935 edition prints 教 and the 1937 edition 敎 — treat them as the same character). Most tables are by province and district (州廳別) as of April 1935 or May 1936. Book folders Taiwan_Shakai_Kyoiku_1935 and Taiwan_Shakai_Kyoiku_1937.
+Your mission TK1 covers these listing files (in listings/): japan-takumu--agriculture-fisheries-mining-and-industry.txt, japan-takumu--population.txt, japan-takumu--communications.txt, japan-takumu--south-manchuria-railway-company.txt, japan-takumu--religion.txt
+These are editions of 拓務統計 (Statistics of the Ministry of Colonial Affairs), japan-takumu-1932, -1933 and -1939 (more editions will be added later): Japanese, tables numbered and usually broken down by territory (朝鮮, 臺灣, 樺太, 關東州, 南洋群島, 內地) and year. Numbering and titles shift a little between editions (e.g. 現住戸口 / 現住戶口; 1939 drops 關東州 and splits 產業 into separate sections).
 Each listing holds every table in one topic from each edition, one line per table:
   slug | id | chapter | printed pages | title | caption | column headings | first-column row labels
 TASK: group tables that are THE SAME RECURRING TABLE printed in different editions into families (build families/X.json from scratch; if it exists, replace it).
