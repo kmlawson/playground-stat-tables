@@ -23,7 +23,7 @@ THEMED = [
  ('Household budgets and time use', r'^japan-kakei-|^taiwan-kakei-|^japan-seikatsu-jikan-|^japan-nichiyohin-|^japan-kaji-'),
  ('Labour and women\'s work', r'^japan-labor-conditions-|^japan-industrial-labour-|^japan-rodo-nenkan-|^japan-shiyonin-|^japan-daishoten-|^japan-naishoku-|^japan-shokugyo-fujin|^japan-fujin-sensen-'),
  ('Social surveys and welfare', r'^korea-keishu-|^korea-domakumin-|^china-peking-|^manchukuo-minsei-|^china-farm-economy-|^china-flood-|^japan-jutaku-'),
- ('Economy, trade and industry', r'^japan-commercial-|^japan-military-industries-|^japan-ussbs-|^china-handbook-|^pacific-survey-|^daitoa-koeki-|^korea-fuzan-|^japan-hyakkaten-|^korea-economic-history-|^taiwan-kaiun-|^japan-railways-|^japan-kenchiku-'),
+ ('Economy, trade and industry', r'^japan-commercial-|^japan-military-industries-|^japan-ussbs-|^china-handbook-|^pacific-survey-|^daitoa-koeki-|^korea-fuzan-|^japan-hyakkaten-|^korea-economic-history-|^taiwan-kaiun-|^japan-railways-|^japan-kenchiku-|^japan-shinsai-'),
  ('Travel and hotels', r'^japan-hotels-|^japan-kanko-|^japan-kankochi-|^japan-coupon-ryokan-'),
  ('Religion, missions and folk belief', r'^korea-ruiji-|^korea-fugeki-|^china-mission-|^china-christian-'),
  ('Directories and who\'s who', r'^japan-directory-|^manchukuo-directory-|^manchuria-jinmeiroku-|^japan-tokyo-trade-'),
