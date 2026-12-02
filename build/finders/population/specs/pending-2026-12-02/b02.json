@@ -1,0 +1,656 @@
+[
+ {
+  "t": "manchukuo-kokusei-graph-1938:p0012_2",
+  "x": [
+   {
+    "part": 0,
+    "rows": "cells",
+    "cells": [
+     {
+      "r": 2,
+      "c": 1,
+      "p": "Asia",
+      "d": "1932-12-31"
+     },
+     {
+      "r": 3,
+      "c": 1,
+      "p": "Europe",
+      "d": "1932-12-31"
+     },
+     {
+      "r": 4,
+      "c": 1,
+      "p": "Africa",
+      "d": "1932-12-31"
+     },
+     {
+      "r": 5,
+      "c": 1,
+      "p": "North America",
+      "d": "1932-12-31"
+     },
+     {
+      "r": 6,
+      "c": 1,
+      "p": "South America",
+      "d": "1932-12-31"
+     },
+     {
+      "r": 7,
+      "c": 1,
+      "p": "Central America",
+      "d": "1932-12-31"
+     },
+     {
+      "r": 8,
+      "c": 1,
+      "p": "Oceania",
+      "d": "1932-12-31"
+     }
+    ],
+    "b": "estimate",
+    "mult": 1000000,
+    "n": "continents, graph figures in millions"
+   },
+   {
+    "part": 0,
+    "rows": "cells",
+    "cells": [
+     {
+      "r": 0,
+      "c": 1,
+      "p": "Japan",
+      "d": "~1938"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "p": "Manchukuo",
+      "d": "~1938"
+     }
+    ],
+    "b": "estimate",
+    "mult": 1000000,
+    "n": "graph figures in millions, undated"
+   }
+  ]
+ },
+ {
+  "t": "manchukuo-kokusei-graph-1938:p0013_1",
+  "x": [
+   {
+    "pt": "region",
+    "in": "World",
+    "d": "1932-12-31",
+    "b": "estimate",
+    "mult": 1000000,
+    "rp": {
+     "2": "North America",
+     "3": "Central America",
+     "8": "World",
+     "7": "Antarctica"
+    },
+    "cols": [
+     {
+      "c": 3
+     }
+    ],
+    "n": "figures in millions (continents)"
+   }
+  ]
+ },
+ {
+  "t": "manchukuo-kokusei-graph-1938:p0013_2",
+  "x": [
+   {
+    "pt": "colony",
+    "in": "World",
+    "d": "1935-10-01",
+    "b": "census",
+    "rp": {
+     "0": "Japanese Empire",
+     "1": "Japan proper",
+     "2": "Korea",
+     "3": "Taiwan",
+     "4": "Karafuto",
+     "5": "Kwantung Leased Territory and South Manchuria Railway Zone",
+     "6": "South Seas Mandate"
+    },
+    "cols": [
+     {
+      "c": 2
+     },
+     {
+      "c": 3,
+      "m": "male"
+     },
+     {
+      "c": 4,
+      "m": "female"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "manchukuo-kokusei-graph-1938:p0013_3",
+  "x": [
+   {
+    "pt": "province",
+    "in": "Manchuria",
+    "d": "1937-12-31",
+    "b": "other",
+    "rp": {
+     "0": "Manchukuo",
+     "1": "Hsinking"
+    },
+    "n": "caption 康德四年末; Manchukuo total equals the 1936 figure in the trend table",
+    "cols": [
+     {
+      "c": 3
+     },
+     {
+      "c": 4,
+      "m": "male"
+     },
+     {
+      "c": 5,
+      "m": "female"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "manchukuo-kokusei-graph-1938:p0013_4",
+  "skip": "density only"
+ },
+ {
+  "t": "manchukuo-kokusei-graph-1938:p0014_1",
+  "x": [
+   {
+    "part": 0,
+    "rows": "dates",
+    "p": "Manchukuo",
+    "b": "estimate",
+    "mult": 1000,
+    "cols": [
+     {
+      "c": 1,
+      "g": "all"
+     }
+    ]
+   },
+   {
+    "part": 2,
+    "rows": "dates",
+    "p": "Manchukuo",
+    "b": "estimate",
+    "mult": 1000,
+    "cols": [
+     {
+      "c": 1,
+      "g": "korean"
+     }
+    ]
+   },
+   {
+    "part": 3,
+    "rows": "dates",
+    "p": "Manchukuo",
+    "b": "estimate",
+    "mult": 1000,
+    "cols": [
+     {
+      "c": 1,
+      "g": "manchu"
+     }
+    ]
+   },
+   {
+    "part": 4,
+    "rows": "dates",
+    "p": "Manchukuo",
+    "b": "estimate",
+    "mult": 1000,
+    "cols": [
+     {
+      "c": 1,
+      "g": "japanese"
+     }
+    ],
+    "n": "Japanese from Japan proper (內地人)"
+   },
+   {
+    "part": 5,
+    "rows": "dates",
+    "p": "Manchukuo",
+    "b": "estimate",
+    "mult": 1000,
+    "cols": [
+     {
+      "c": 1,
+      "g": "foreign"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "manchukuo-kokusei-graph-1938:p0016_1",
+  "x": [
+   {
+    "pt": "province",
+    "in": "Manchuria",
+    "b": "other",
+    "rp": {
+     "0": "Manchukuo",
+     "14": "Harbin",
+     "15": "North Manchuria Special District",
+     "20": "-",
+     "21": "Kwantung Leased Territory",
+     "22": "South Manchuria Railway Zone"
+    },
+    "cols": [
+     {
+      "c": 1,
+      "m": "total",
+      "d": "1932"
+     },
+     {
+      "c": 2,
+      "m": "male",
+      "d": "1932"
+     },
+     {
+      "c": 3,
+      "m": "female",
+      "d": "1932"
+     },
+     {
+      "c": 4,
+      "m": "total",
+      "d": "1933"
+     },
+     {
+      "c": 5,
+      "m": "male",
+      "d": "1933"
+     },
+     {
+      "c": 6,
+      "m": "female",
+      "d": "1933"
+     },
+     {
+      "c": 7,
+      "m": "total",
+      "d": "1934"
+     },
+     {
+      "c": 8,
+      "m": "male",
+      "d": "1934"
+     },
+     {
+      "c": 9,
+      "m": "female",
+      "d": "1934"
+     },
+     {
+      "c": 10,
+      "m": "total",
+      "d": "1935"
+     },
+     {
+      "c": 11,
+      "m": "male",
+      "d": "1935"
+     },
+     {
+      "c": 12,
+      "m": "female",
+      "d": "1935"
+     },
+     {
+      "c": 13,
+      "m": "total",
+      "d": "1936"
+     },
+     {
+      "c": 14,
+      "m": "male",
+      "d": "1936"
+     },
+     {
+      "c": 15,
+      "m": "female",
+      "d": "1936"
+     },
+     {
+      "c": 16,
+      "m": "total",
+      "d": "1937"
+     },
+     {
+      "c": 17,
+      "m": "male",
+      "d": "1937"
+     },
+     {
+      "c": 18,
+      "m": "female",
+      "d": "1937"
+     }
+    ],
+    "n": "State Council statistics office; 1932-37 = 大同1-康德4"
+   }
+  ]
+ },
+ {
+  "t": "manchukuo-kokusei-graph-1938:p0017_1",
+  "x": [
+   {
+    "pt": "province",
+    "in": "Manchuria",
+    "d": "1937-12-31",
+    "b": "other",
+    "cols": [
+     {
+      "c": 1
+     },
+     {
+      "c": 2,
+      "g": "manchu"
+     },
+     {
+      "c": 3,
+      "g": "japanese"
+     },
+     {
+      "c": 4,
+      "g": "korean"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "manchukuo-kokusei-graph-1938:p0018_3",
+  "skip": "percentages only"
+ },
+ {
+  "t": "manchukuo-kokusei-graph-1938:p0018_4",
+  "x": [
+   {
+    "rows": "cells",
+    "b": "census",
+    "cells": [
+     {
+      "r": 0,
+      "c": 1,
+      "p": "Japan proper",
+      "d": "1935-10-01"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "manchukuo-kokusei-graph-1938:p0019_1",
+  "x": [
+   {
+    "pt": "city",
+    "in": "Manchuria",
+    "d": "1937-12-31",
+    "b": "other",
+    "rp": {
+     "0": "Mukden",
+     "1": "Harbin",
+     "2": "Hsinking",
+     "3": "Antung",
+     "4": "Fushun",
+     "5": "Yingkow",
+     "6": "Kirin",
+     "7": "Chinchow",
+     "8": "牡丹江",
+     "9": "Tsitsihar",
+     "10": "Liaoyang",
+     "11": "Anshan",
+     "12": "Szepingkai",
+     "13": "Kiamusze",
+     "14": "Tiehling",
+     "15": "Fuyu",
+     "16": "Chengteh",
+     "17": "Shuangcheng",
+     "18": "Taonan",
+     "19": "Hulan",
+     "20": "Chengchiatun",
+     "21": "Tungliao",
+     "22": "Chihfeng",
+     "23": "Shanchengchen",
+     "24": "Hsian-hsien, Manchukuo",
+     "25": "通化",
+     "26": "Suihua",
+     "27": "Haicheng",
+     "28": "Hsinmin",
+     "29": "Kaiyuan",
+     "30": "Keshan",
+     "31": "Fuchin",
+     "32": "Payen",
+     "33": "Penhsihu",
+     "34": "Dairen"
+    },
+    "cols": [
+     {
+      "c": 1
+     },
+     {
+      "c": 2,
+      "m": "male"
+     },
+     {
+      "c": 3,
+      "m": "female"
+     }
+    ],
+    "n": "康德4年 city figures; Dairen added for reference"
+   }
+  ]
+ },
+ {
+  "t": "manchukuo-kokusei-graph-1938:p0020_1",
+  "x": [
+   {
+    "pt": "region",
+    "in": "World",
+    "d": "1932-12-31",
+    "b": "estimate",
+    "mult": 1000000,
+    "rp": {
+     "2": "North America",
+     "5": "-",
+     "7": "-"
+    },
+    "cols": [
+     {
+      "c": 3
+     }
+    ],
+    "n": "大同1年末, millions"
+   }
+  ]
+ },
+ {
+  "t": "manchukuo-kokusei-graph-1938:p0020_2",
+  "x": [
+   {
+    "rows": "cells",
+    "b": "census",
+    "mult": 1000,
+    "n": "including dependencies",
+    "cells": [
+     {
+      "r": 0,
+      "c": 2,
+      "p": "World",
+      "d": "~1935"
+     },
+     {
+      "r": 1,
+      "c": 2,
+      "p": "Manchukuo",
+      "d": "1937"
+     },
+     {
+      "r": 2,
+      "c": 2,
+      "p": "Japan",
+      "d": "1935"
+     },
+     {
+      "r": 3,
+      "c": 2,
+      "p": "China",
+      "d": "1930"
+     },
+     {
+      "r": 4,
+      "c": 2,
+      "p": "Germany",
+      "d": "1933"
+     },
+     {
+      "r": 5,
+      "c": 2,
+      "p": "Austria",
+      "d": "1934"
+     },
+     {
+      "r": 6,
+      "c": 2,
+      "p": "Italy",
+      "d": "1931"
+     },
+     {
+      "r": 7,
+      "c": 2,
+      "p": "Soviet Union",
+      "d": "1926"
+     },
+     {
+      "r": 8,
+      "c": 2,
+      "p": "United Kingdom",
+      "d": "1931"
+     },
+     {
+      "r": 9,
+      "c": 2,
+      "p": "France",
+      "d": "1931"
+     },
+     {
+      "r": 10,
+      "c": 2,
+      "p": "Spain",
+      "d": "1930"
+     },
+     {
+      "r": 11,
+      "c": 2,
+      "p": "Belgium",
+      "d": "1930"
+     },
+     {
+      "r": 12,
+      "c": 2,
+      "p": "Netherlands",
+      "d": "1930"
+     },
+     {
+      "r": 13,
+      "c": 2,
+      "p": "Denmark",
+      "d": "1930"
+     },
+     {
+      "r": 14,
+      "c": 2,
+      "p": "United States",
+      "d": "1930"
+     },
+     {
+      "r": 15,
+      "c": 2,
+      "p": "Brazil",
+      "d": "1933"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "manchukuo-kokusei-graph-1938:p0020_3",
+  "skip": "density only"
+ },
+ {
+  "t": "manchukuo-kokusei-graph-1938:p0020_4",
+  "skip": "occupation percentages"
+ },
+ {
+  "t": "manchukuo-kokusei-graph-1938:p0021_1",
+  "x": [
+   {
+    "rows": "cells",
+    "b": "census",
+    "mult": 1000,
+    "n": "thousands; 1930 (Japan, US), 1931 (UK, France, Italy), 1933 (Germany)",
+    "cells": [
+     {
+      "r": 0,
+      "c": 1,
+      "p": "Japan",
+      "d": "1930",
+      "m": "male"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "p": "Japan",
+      "d": "1930",
+      "m": "female"
+     }
+    ]
+   },
+   {
+    "part": 1,
+    "rows": "cells",
+    "b": "estimate",
+    "cells": [
+     {
+      "r": 0,
+      "c": 1,
+      "p": "Manchukuo",
+      "d": "1937",
+      "m": "male"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "p": "Manchukuo",
+      "d": "1937",
+      "m": "female"
+     }
+    ],
+    "n": "State Council estimate, thousands",
+    "mult": 1000
+   }
+  ]
+ },
+ {
+  "t": "manchukuo-kokusei-graph-1938:p0034_1",
+  "skip": "percentages only"
+ }
+]
