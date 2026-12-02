@@ -161,3 +161,4 @@ TKF3 | done | japan-tokei 1915 added: education-shrines-and-religion, public-fin
 TKF4 | done | japan-tokei 1915 added: elections-officials-military-honours-and-pensions, land-and-climate
 TKF5 | done | japan-tokei 1915 added: foreign-trade, mining-and-industry, transport-and-communications
 | TJ1–TJ6 | done | korea-tokanfu-1916 added to korea-tokei (update mode; 21 topics) — left out on 2026-11-25 (quota), done 2026-12-02 |
+| KW1–KW6 | done | korea-tokanfu-1930 added to korea-tokei (update mode; 21 topics; 507 of 516 tables linked) — 2026-12-02 |

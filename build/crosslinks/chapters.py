@@ -2117,6 +2117,12 @@ for _top, _chs in SERIES["korea-tokei"]["topics"].items():
     if "korea-tokanfu-1913" in _chs:
         _chs["korea-tokanfu-1916"] = [{"15 土地調査": "15 土地調查", "21 教育": "21 教育", "22 社寺及教會": "22 社寺及敎會"}.get(c, c) for c in _chs["korea-tokanfu-1913"]]
 
+# 2026-12-02: 統計年報 1930 (昭和5) added to korea-tokei (update mode); chapters as 1928 except 17 衛生
+SERIES["korea-tokei"]["books"] = ["korea-tokanfu-1908", "korea-tokanfu-1913", "korea-tokanfu-1916", "korea-tokanfu-1919", "korea-tokanfu-1922", "korea-tokanfu-1928", "korea-tokanfu-1930", "korea-tokanfu-1939"]
+for _top, _chs in SERIES["korea-tokei"]["topics"].items():
+    if "korea-tokanfu-1928" in _chs:
+        _chs["korea-tokanfu-1930"] = [{"17 衞生": "17 衛生"}.get(c, c) for c in _chs["korea-tokanfu-1928"]]
+
 SERIES["taiwan-kyoiku"] = {"name": "臺灣の教育 / 臺灣の學校教育",
   "books": ["taiwan-kyoiku-1933", "taiwan-kyoiku-1936", "taiwan-gakko-kyoiku-1941"],
   "topics": {
