@@ -15,7 +15,7 @@ Other files to read when the task needs them:
 - `docs/stages/` — one file per later stage (translations, tags, similar tables, topics and maps, finder pages):
   read the one for the stage you are at.
 - `../queue.md` — the book log (what is done, where, which model, special instructions per book).
-- `docs/later-tasks.md` — agreed tasks not yet done (e.g. moving the git database off Oma); check it when idle.
+- `docs/later-tasks.md` — agreed tasks not yet done; check it when idle.
 
 ## Where things are
 
@@ -34,7 +34,9 @@ Other files to read when the task needs them:
   change only when asked); `added_dates.json`; `leafmaps/`; `translations/<slug>.json`; `tags/`; `topics/`;
   `crosslinks/`; `finders/`; `example/` (templates `BRIEF.md`, `MISSION.md`).
 - **Next to the repo:** `../_pipeline/` (`toc_leaves.py`, `kits/`), `../_codex/`, `../_haiku/`, `../_review/`, `../_toc/`.
-- **Git:** this checkout is a worktree whose git directory is on `/Volumes/Oma` — git fails if Oma is not mounted.
+- **Git:** this checkout is a worktree of the bare repository `~/shell/projects/yearbooks/stat-tables-site.git` on the
+  local disk (moved off Oma on 2026-12-02; history before 2026-11-17 squashed — the old history is in
+  `/Volumes/Oma/stat-tables-site-git-backup-2026-12-02.bundle`). Oma is only needed for scan backups.
 
 ## Hard rules (every book, every sub-agent prompt)
 
