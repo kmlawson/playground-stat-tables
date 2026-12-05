@@ -30,7 +30,7 @@ the earlier years' totals are shown — illogical. Better: provinces as bars (st
 Only tables where a change would clearly help (skip ones that are fine — most are). For each, also say whether the fix is a
 *general rule* (would apply to many tables — describe the detectable pattern precisely) or a *one-off* for this table.
 
-Write `/Users/kml/shell/projects/yearbooks/japanyearbooks/stat-tables-site/build/topics/review/suggestions_<N>.json`:
+Write `/Users/kml8/shell/projects/old-tables/stat-tables-site/build/topics/review/suggestions_<N>.json`:
 `[{"key": "<slug:id>", "part": 0, "problem": "...", "suggestion": "...", "scope": "rule"|"one-off", "rule": "<pattern, if rule>"}]`
 It must parse. Then reply in ≤8 lines: number of suggestions, and the 3–5 most common general patterns you saw.
 Work from the batch file only. No sub-agents. Never write in /tmp. Never run scripts you did not write.

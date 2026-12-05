@@ -7,7 +7,12 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(os.path.dirname(HERE))
 ROOT = os.path.dirname(SITE) + '/'
 sys.path.insert(0, os.path.join(SITE, 'build'))
-P = os.path.expanduser('~/.claude/projects/') + re.sub(r'[^A-Za-z0-9]', '-', ROOT.rstrip('/')) + '/'
+# Claude Code files transcripts under the folder a session was started in; the project has lived in several places
+# (2026-12-05: T7, then ~/shell/projects/old-tables), so read every one of them.
+_PD = os.path.expanduser('~/.claude/projects/')
+PS = sorted({_PD + re.sub(r'[^A-Za-z0-9]', '-', d.rstrip('/')) + '/' for d in (
+    ROOT, os.path.expanduser('~/shell/projects/old-tables'), '/Volumes/T7/shell/yearbooks/japanyearbooks',
+    os.path.expanduser('~/shell/projects/yearbooks/japanyearbooks'))})
 import build_site as B
 OUT = os.path.expanduser('~/.cache/stat-tables-cost/parsed.json')
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
@@ -54,7 +59,7 @@ orch = collections.defaultdict(lambda: collections.defaultdict(lambda: [0, 0, 0,
 orch_ts = collections.defaultdict(list)
 sessions_of = collections.defaultdict(set)
 orch_s = {}                                        # session -> book -> {'u': {model: usage}, 'ts': [first, last]}
-for f in sorted(glob.glob(P + '*.jsonl')):
+for f in sorted(g for P in PS for g in glob.glob(P + '*.jsonl')):
     sid = os.path.basename(f)[:-6]
     seen = {}            # msg id -> book
     cur = None
@@ -114,7 +119,7 @@ for f in sorted(glob.glob(P + '*.jsonl')):
 
 # exact usage from surviving sub-agent transcripts
 sub = {}
-for f in glob.glob(P + '*/subagents/**/*.jsonl', recursive=True):
+for f in (g for P in PS for g in glob.glob(P + '*/subagents/**/*.jsonl', recursive=True)):
     aid = re.sub(r'^agent-', '', os.path.basename(f)[:-6])
     msgs = {}; model = None
     for line in open(f, encoding='utf-8', errors='replace'):

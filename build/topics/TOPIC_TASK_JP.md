@@ -28,7 +28,7 @@ Rules:
 - Health, hygiene, public welfare, finance, trade, agriculture, communications etc. are out of scope — leave untagged.
 - Untagged tables are simply omitted.
 
-Output: write `/Users/kml/shell/projects/yearbooks/japanyearbooks/stat-tables-site/build/topics/jp_tags_<N>.json` where N is your
+Output: write `/Users/kml8/shell/projects/old-tables/stat-tables-site/build/topics/jp_tags_<N>.json` where N is your
 listing number:
 `{"<slug>:<id>": [["population","by nationality"], ["education","teachers"]], ...}`
 It must parse (check with `python3 -m json.tool`). Use only the labels above, spelled exactly.

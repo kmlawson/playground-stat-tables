@@ -1,6 +1,6 @@
 # Chapter-to-topic mapping for a series (one agent per series)
 
-Working folder: /Users/kml/shell/projects/yearbooks/japanyearbooks/stat-tables-site/build/crosslinks
+Working folder: /Users/kml8/shell/projects/old-tables/stat-tables-site/build/crosslinks
 Input: topicmap_input/<series>.md — the series' existing topics (if any) and every chapter of the new editions.
 Output: topicmaps/<series>.json:
 {"name": "<series name>", "books": ["<new edition slugs>"], "topics": {"<topic>": {"<slug>": ["<chapter name exactly as listed>", ...]}}}

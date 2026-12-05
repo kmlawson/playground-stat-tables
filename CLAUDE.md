@@ -34,9 +34,12 @@ Other files to read when the task needs them:
   change only when asked); `added_dates.json`; `leafmaps/`; `translations/<slug>.json`; `tags/`; `topics/`;
   `crosslinks/`; `finders/`; `example/` (templates `BRIEF.md`, `MISSION.md`).
 - **Next to the repo:** `../_pipeline/` (`toc_leaves.py`, `kits/`), `../_codex/`, `../_haiku/`, `../_review/`, `../_toc/`.
-- **Git:** this checkout is a worktree of the bare repository `~/shell/projects/yearbooks/stat-tables-site.git` on the
-  local disk (moved off Oma on 2026-12-02; history before 2026-11-17 squashed — the old history is in
-  `/Volumes/Oma/stat-tables-site-git-backup-2026-12-02.bundle`). Oma is only needed for scan backups.
+- **Where the project lives** (user, 2026-12-05): `~/shell/projects/old-tables/` on the local disk is the project
+  root. This repo is `stat-tables-site/` in it, a plain clone of GitHub `playground-stat-tables` with its own `.git`
+  (history before 2026-11-17 squashed; the old history is in `/Volumes/Oma/stat-tables-site-git-backup-2026-12-02.bundle`).
+  Beside it: `_pipeline/`, `_codex/`, `_haiku/`, `_review/`, `_toc/`, `_research/`, `queue.md` and the book folders
+  (transcriptions; page images of finished books are not kept). No external drive is needed to work. The old copies
+  on T7 (`/Volumes/T7/shell/yearbooks/japanyearbooks`) and Oma are archives, not to be worked in.
 
 ## Hard rules (every book, every sub-agent prompt)
 
@@ -118,14 +121,16 @@ Other files to read when the task needs them:
 11. **Clean up — always, right after the book is pushed and the deploy has succeeded** (user, 2026-11-10; part of
     publishing, not optional, not left to the user): `bash ../_pipeline/cleanup_book.sh <Name_Year> "<title> <edition>
     <year> (<source id>)" [<Oma subfolder>]`. It backs the downloaded frames (`full/`, or `full_orig/` if pages were
-    rotated) up to `/Volumes/Oma/Book Scans/` as a lossless img2pdf PDF and checks the page count; then deletes `full/`,
-    `full_orig/`, `rot/`, `crops/`, `sheets/` and the `plan/` image copies with `find -delete` (no `rm` prompts). It stops
-    without deleting if Oma is not mounted or the page count differs. Never deletes `tables/`, `directory/`,
+    rotated) up as a lossless img2pdf PDF to `/Volumes/Oma/Book Scans/` if Oma is mounted, else to
+    `/Volumes/T7/Book Scans/` if T7 is mounted, and checks the page count; if neither drive is mounted it makes no backup
+    (user, 2026-12-05: the images can always be downloaded again). Then it deletes `full/`, `full_orig/`, `rot/`,
+    `crops/`, `sheets/` and the `plan/` image copies with `find -delete` (no `rm` prompts). It stops without deleting
+    only if a backup's page count differs. Never deletes `tables/`, `directory/`,
     `chronology/`, `toc.json`, `reports/` or plan scripts. **First save the cost ledger (see "Cost records" below) —
     never delete a transcript before that. Then, by hand, delete only your own session's finished
     sub-agent transcripts** (`find ~/.claude/projects/<project>/<your session id>/subagents -type f -delete`, literal
-    path, once none of your agents is running) — never another session's (user, 2026-11-10). Record "scan on Oma,
-    images deleted" in `STATUS.md` and `../queue.md`.
+    path, once none of your agents is running) — never another session's (user, 2026-11-10). Record "scan on Oma" (or T7, or "no backup"),
+    "images deleted" in `STATUS.md` and `../queue.md`.
 
 ## Cost records (user, 2026-11-17)
 
@@ -167,7 +172,7 @@ online), `item`, `model`, `blank_marking: True`; optional `group`. Home-page sec
 - `git status` and the recent log first; if another session is working in this checkout, use your own worktree.
 - Branch from `origin/main` with `--no-track`.
 - `python3 build/bump_version.py` before building for anything more than a minor fix; give the new number in the reply.
-- Build (`nice`): `STAT_TABLES_ROOT=/Users/kml/shell/projects/yearbooks/japanyearbooks python3 build/build_site.py
+- Build (`nice`): `python3 build/build_site.py
   --changed` after adding or editing a book or two (~30–45 s): only books whose inputs changed are recomputed and only
   their pages rewritten; everything shared is rebuilt from the cached per-book data. Without `--changed` (or with
   `--full`) everything is recomputed (~2 min); do that after changing build code, templates or shared configuration —

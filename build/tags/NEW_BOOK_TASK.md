@@ -1,6 +1,6 @@
 # Tagging task — one batch of a newly published book
 
-Site directory: `/Users/kml/shell/projects/yearbooks/japanyearbooks/stat-tables-site`
+Site directory: `/Users/kml8/shell/projects/old-tables/stat-tables-site`
 
 You classify existing transcriptions; you do not transcribe or correct anything. No OCR, no images.
 

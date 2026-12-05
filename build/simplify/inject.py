@@ -17,13 +17,13 @@ HAN = re.compile(r"[\u3400-\u9fff\uf900-\ufaff\U00020000-\U0003134f]")
 def write_js(root=ROOT):
     """simp.js = simp_template.js + the tables cut down to the characters the site actually shows."""
     used = set()
-    files = glob.glob(os.path.join(root, "data", "**", "*.json"), recursive=True)
+    files = [f for f in glob.glob(os.path.join(root, "data", "**", "*.json"), recursive=True) if not os.path.basename(f).startswith("._")]
     for dp, dns, fns in os.walk(root):
         rel = os.path.relpath(dp, root)
         if rel != "." and rel.split(os.sep)[0] in SKIP_DIRS:
             dns[:] = []
             continue
-        files += [os.path.join(dp, f) for f in fns if f.endswith(".html")]
+        files += [os.path.join(dp, f) for f in fns if f.endswith(".html") and not f.startswith("._")]
     # characters per file, cached by size and mtime (build/cache/simp_chars.pkl): only new or changed files are read
     import pickle
     cf = os.path.join(root, "build", "cache", "simp_chars.pkl")
@@ -72,7 +72,7 @@ def inject(root=ROOT):
             dns[:] = []
             continue
         for fn in fns:
-            if not fn.endswith(".html"):
+            if not fn.endswith(".html") or fn.startswith("._"):   # macOS AppleDouble files on exFAT/FAT drives
                 continue
             path = os.path.join(dp, fn)
             rel = os.path.relpath(path, root).replace(os.sep, "/")
