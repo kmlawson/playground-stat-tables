@@ -2172,6 +2172,6 @@ SERIES["japan-takumu"] = {"name": "拓務統計 (Statistics of the Ministry of C
 
 # 統計便覽 (pocket statistical handbook of the Government-General of Korea), 2026-12-05. The handbooks have no chapters,
 # so the series has one topic that takes every table (chapter None); one matching agent covers the whole series.
-SERIES["korea-binran"] = {"name": "統計便覽 (Government-General of Korea)",
+SERIES["korea-binran"] = {"name": "統計便覽 (Pocket Statistical Handbook of Korea)",
   "books": ["korea-binran-1921", "korea-binran-1922", "korea-binran-1923", "korea-binran-1925"],
   "topics": {"All tables": {"korea-binran-1921": [None], "korea-binran-1922": [None], "korea-binran-1923": [None], "korea-binran-1925": [None]}}}
