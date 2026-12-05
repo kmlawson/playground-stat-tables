@@ -162,3 +162,4 @@ TKF4 | done | japan-tokei 1915 added: elections-officials-military-honours-and-p
 TKF5 | done | japan-tokei 1915 added: foreign-trade, mining-and-industry, transport-and-communications
 | TJ1–TJ6 | done | korea-tokanfu-1916 added to korea-tokei (update mode; 21 topics) — left out on 2026-11-25 (quota), done 2026-12-02 |
 | KW1–KW6 | done | korea-tokanfu-1930 added to korea-tokei (update mode; 21 topics; 507 of 516 tables linked) — 2026-12-02 |
+- KB1 (2026-12-05, Sonnet): korea-binran (new series, 1921 + 1922; books without chapters → one topic "All tables" with chapter None) — done, 52 families, 104 tables.

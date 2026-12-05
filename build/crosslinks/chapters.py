@@ -2169,3 +2169,9 @@ SERIES["japan-takumu"] = {"name": "拓務統計 (Statistics of the Ministry of C
     "South Manchuria Railway Company": {"japan-takumu-1931": ["南滿洲鐵道株式會社"], "japan-takumu-1932": ["南滿洲鐵道株式會社"], "japan-takumu-1933": ["南滿洲鐵道株式會社"]},
     "Development companies (Oriental Development and others)": {"japan-takumu-1931": ["東洋拓殖株式會社"], "japan-takumu-1932": ["東洋拓殖株式會社"], "japan-takumu-1933": ["東洋拓殖株式會社"], "japan-takumu-1934": ["東洋拓殖株式會社"], "japan-takumu-1935": ["東洋拓殖株式會社"], "japan-takumu-1936": ["東洋拓殖株式會社, 臺灣拓殖株式會社, 南洋拓殖株式會社"], "japan-takumu-1937": ["東洋拓殖株式會社, 臺灣拓殖株式會社, 南洋拓殖株式會社"], "japan-takumu-1938": ["東洋拓殖株式會社, 臺灣拓殖株式會社, 南洋拓殖株式會社"], "japan-takumu-1939": ["東洋拓殖株式會社,臺灣拓殖株式會社,南洋拓殖株式會社"]},
     "Emigration and Japanese abroad": {"japan-takumu-1931": ["移植民及海外拓殖事業"], "japan-takumu-1932": ["移殖民及海外拓殖事業"], "japan-takumu-1933": ["移植民及海外拓殖事業"], "japan-takumu-1934": ["移植民及海外拓殖事業"], "japan-takumu-1935": ["移植民及海外拓殖事業"], "japan-takumu-1936": ["移殖民及海外拓殖事業"], "japan-takumu-1937": ["移殖民及海外拓殖事業"], "japan-takumu-1938": ["移植民及海外拓殖事業"], "japan-takumu-1939": ["移植民及海外拓殖事業"]}}}
+
+# 統計便覽 (pocket statistical handbook of the Government-General of Korea), 2026-12-05. The handbooks have no chapters,
+# so the series has one topic that takes every table (chapter None); one matching agent covers the whole series.
+SERIES["korea-binran"] = {"name": "統計便覽 (Government-General of Korea)",
+  "books": ["korea-binran-1921", "korea-binran-1922"],
+  "topics": {"All tables": {"korea-binran-1921": [None], "korea-binran-1922": [None]}}}

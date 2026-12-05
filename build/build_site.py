@@ -957,6 +957,16 @@ BOOKS = [
      "item": "https://dl.ndl.go.jp/pid/908263",
      "model": "Sonnet 5.5",
      "blank_marking": True},
+    {"slug": "korea-binran-1922", "dir": "Chosen_Tokei_Binran_1922",
+     "title": "統計便覽 1922", "subtitle": "Tōkei binran (Pocket Statistical Handbook of Korea), 大正十一年 (Taishō 11), figures mainly for 大正十年 (1921)",
+     "publisher": "朝鮮總督府 (Government-General of Korea), 京城",
+     "blurb": "The Government-General of Korea's pocket statistical handbook for 1922, now a small bound booklet: 58 numbered tables giving the main figures for the end of 1921 or fiscal 1921 by province, most with comparison rows for earlier years — area and climate, administrative divisions, households and population, birth and death rates, principal towns, occupations, farmland, crops, sericulture, livestock, forests, mining, fisheries, salt, prices and wages, banks and financial associations, companies and factories, trade, harbours, roads, railways, shipping, posts and savings, electric power, the colonial budget and taxes, ginseng, local finance, irrigation and school associations, schools, relief hospitals, shrines, temples and missions, hospitals, epidemics, waterworks, courts, police, prisons, and the number of Koreans who understood Japanese. A map of population density by province opens the booklet.",
+     "source": "LLM-transcribed from the National Diet Library scan (NDL pid 974982).",
+     "gaps": "All 58 numbered tables are transcribed, with two unnumbered sub-tables (after tables 28 and 34) and the small population-density table printed on the map (61 tables, about 4,100 figure cells); the cover, the contents and the pie chart are not. Each table was read once by a Claude Sonnet agent from tight crops of the two-page spreads, with no second reading; tables 42 and 48 run across two spreads and are joined. 46 cells could not be read and are marked [?]. Printed totals were re-added; those that do not add up are kept as printed and noted, and where a digit was ambiguous only between 3 and 8 and exactly one reading made a printed total reconcile, that reading is used and noted. The same tables, a year later, are in the 統計便覽 1923 booklet (bound into 朝鮮總督府統計年報 1922).",
+     "scan": "https://dl.ndl.go.jp/pid/974982/1/{leaf}",
+     "item": "https://dl.ndl.go.jp/pid/974982",
+     "model": "Sonnet 5.5",
+     "blank_marking": True},
     {"slug": "korea-tokanfu-1928", "dir": "Chosen_Sotokufu_Tokei_1928",
      "title": "朝鮮總督府統計年報 1928", "subtitle": "Chōsen Sōtokufu tōkei nenpō (Statistical Annual of the Government-General of Korea), 昭和三年 (Shōwa 3), published 1930",
      "publisher": "朝鮮總督府, 京城, 1930 (昭和五年)",
@@ -3110,6 +3120,8 @@ def crosslinks(all_tables):
                 continue
             for b in present:
                 for chap in members[b]:
+                    if chap is None:  # a book without chapters (topic "All tables"): linked by table only
+                        continue
                     others = [{"s": o, "e": ed[o], "c": members[o]} for o in present if o != b]
                     out[b]["ch"].setdefault(chap, []).append({"t": topic, "o": others})
     byid = {(b, t["id"]): t for b, ts in all_tables.items() for t in ts}
@@ -4480,12 +4492,14 @@ const isNum=s=>/^[\s(]*[-—–]?[\d.,]+[)*%]*\s*$/.test(s)||/^[—–-]$/.test(
 const warnRe=/not reconcile|unreadable|illegible|uncertain|could not|does not/i;
 T.forEach(t=>{t._text=fold([t.title,t.en&&t.en.t,t.en&&t.en.d,t.table_no,t.caption_extra,t.context,t.chapter,...(t.parts||[]).flatMap(p=>[p.label,...p.columns,...p.rows.flat()]),...(t.parts||[]).flatMap(p=>[...p.columns,...p.rows.flat()]).filter(c=>typeof c==="string"&&KN(c,KNFULL)!==c).map(c=>KN(c,KNFULL)),...(t.footnotes||[])].join(" ").toLowerCase());
  t._warn=(t.transcriber_notes||[]).some(n=>warnRe.test(n));});
-const chapters=[...new Set(T.map(t=>t.chapter||"(no chapter)"))];
+// a book without chapters lists its tables under "All Tables" (user, 2026-12-05)
+const NOCH=T.some(t=>t.chapter)?"(no chapter)":"All Tables";
+const chapters=[...new Set(T.map(t=>t.chapter||NOCH))];
 chapters.forEach(c=>$("#ch").insertAdjacentHTML("beforeend",`<option value="${esc(c)}">${esc(c)}${CHEN[c]?" — "+esc(CHEN[c]):""}</option>`));
 function label(t){return (t.table_no?`Table ${t.table_no}. `:"")+(t.title||"")+(t.continued?" (continued)":"")}
 function renderList(){const q=fold($("#q").value.trim().toLowerCase()),ch=$("#ch").value,fl=$("#flag").checked;let h="",last=null,n=0;
- T.forEach((t,i)=>{if(ch&&(t.chapter||"(no chapter)")!==ch)return;if(fl&&!t._warn)return;if(q&&!q.split(/\s+/).every(w=>t._text.includes(w)))return;
-  const c=t.chapter||"(no chapter)";if(c!==last){h+=`<div class="ch" data-ch="${esc(c)}">${esc(c)}${chE(c)}</div>`;last=c}
+ T.forEach((t,i)=>{if(ch&&(t.chapter||NOCH)!==ch)return;if(fl&&!t._warn)return;if(q&&!q.split(/\s+/).every(w=>t._text.includes(w)))return;
+  const c=t.chapter||NOCH;if(c!==last){h+=`<div class="ch" data-ch="${esc(c)}">${esc(c)}${chE(c)}</div>`;last=c}
   h+=`<a href="#${t.id}" data-i="${i}">${esc(label(t))}<small>p. ${esc((t.printed_pages||[]).join(", "))}${HIDEIMG?"":" · "+esc(t.image)}${t._warn?" · ⚠":""}</small></a>`;n++});
  $("#list").innerHTML=h||"<p style='padding:10px'>No matches.</p>";mark()}
 function hl(s,q){s=esc(s);if(!q)return s;q.split(/\s+/).filter(Boolean).forEach(w=>{s=s.replace(new RegExp("("+foldRe(w)+")","ig"),"<mark>$1</mark>")});return s}
@@ -4575,7 +4589,7 @@ $("#cmp").addEventListener("change",e=>{if(e.target.id!=="cmpsel")return;const v
 $("#cmp").addEventListener("click",e=>{if(e.target.id==="cmpx"){closeCmp();return}const b=e.target.closest("button[data-act]");if(b&&cmpT)act(b,cmpT)});
 const LLMWARN=`<div class="llmwarn" role="note"><b>Warning:</b> These tables were transcribed by the vision model of __MODEL__. Before using any of these figures, you must verify specific statistics with the original source which is linked to whenever possible.</div>`;
 function filtered(){const q=fold($("#q").value.trim().toLowerCase()),ch=$("#ch").value,fl=$("#flag").checked;
- return T.filter(t=>(!ch||(t.chapter||"(no chapter)")===ch)&&(!fl||t._warn)&&(!q||q.split(/\s+/).every(w=>t._text.includes(w))))}
+ return T.filter(t=>(!ch||(t.chapter||NOCH)===ch)&&(!fl||t._warn)&&(!q||q.split(/\s+/).every(w=>t._text.includes(w))))}
 let mode="one",cur=null;
 function dirCards(){if(!DIRCARDS)return "";const card=c=>`<a class="chbtn" href="directory.html#s=${encodeURIComponent(c.s)}">${esc(c.l)}<small>${c.n.toLocaleString()} entr${c.n===1?"y":"ies"}</small></a>`;
  const pl=DIRCARDS.places.map(x=>({...x,l:pyd(x.l)})),bg=DIRCARDS.big||0;
@@ -4583,7 +4597,7 @@ function dirCards(){if(!DIRCARDS)return "";const card=c=>`<a class="chbtn" href=
 function dirSec(top){if(!DIRSEC)return "";const g=DIRSEC.groups;
  return `<h2 style="margin:${top?0:28}px 0 6px">Directory</h2><div class="chsum">${DIRSEC.total.toLocaleString()} directory entr${DIRSEC.total===1?"y":"ies"}${g.length>1?` in ${g.length} sections`:""}. Choose a section to open the directory.</div><div class="chgrid" style="--chfs:15px">`+
   g.map(c=>`<a class="chbtn" href="directory.html${c.s?"#s="+encodeURIComponent(c.s):""}">${esc(c.l)}<small>${c.n.toLocaleString()} entr${c.n===1?"y":"ies"}</small></a>`).join("")+`</div>`}
-function showHome(){mode="home";cur=null;document.body.classList.add("bookhome");closeCmp();const n={};T.forEach(t=>{const c=t.chapter||"(no chapter)";n[c]=(n[c]||0)+1});
+function showHome(){mode="home";cur=null;document.body.classList.add("bookhome");closeCmp();const n={};T.forEach(t=>{const c=t.chapter||NOCH;n[c]=(n[c]||0)+1});
  if(DIRCARDS){$("#main").innerHTML=`<div class="chhead">Contents</div>`+(PAGENOTE?`<p class="booknote">${esc(PAGENOTE)}</p>`:"")+origLink()+QSTAT+ptoc()+dirCards()+`<h2 style="margin:28px 0 6px">Tables</h2><div class="chsum">${T.length} table${T.length===1?"":"s"} in ${chapters.length} section${chapters.length===1?"":"s"}. Choose a section, or pick a single table from the list.</div><div class="chgrid" style="--chfs:15px">`+
   chapters.map(c=>`<a class="chbtn" href="#ch=${encodeURIComponent(c)}">${esc(c)}${chE(c,"che3")}<small>${n[c]} table${n[c]===1?"":"s"}</small></a>`).join("")+`</div>`+LLMWARN;$("#main").scrollTop=0;mark();anSync();return}
  $("#main").innerHTML=`<div class="chhead">Contents</div>`+(PAGENOTE?`<p class="booknote">${esc(PAGENOTE)}</p>`:"")+origLink()+QSTAT+ptoc()+(DIRSEC&&DIRSEC.first?dirSec(true):"")+`<h2 style="margin:${DIRSEC&&DIRSEC.first?28:0}px 0 6px">Chapters</h2><div class="chsum">${T.length} table${T.length===1?"":"s"} in ${chapters.length} chapter${chapters.length===1?"":"s"}. Choose a chapter, or pick a single table from the list.</div><div class="chgrid" id="chgrid">`+
