@@ -17,7 +17,7 @@ OFFICIAL = [  # (section, regex)
 YEARBOOK = r'^japan-1[89]\d\d|^japan-19\d\d|^china-1[89]\d\d|^china-19\d\d|^china-cyb-|^manchuria-year-book-|^manchoukuo-19|^japan-manchoukuo-|^far-east-|^korea-nenkan-|^manchuria-19\d\d$|^japan-handbook-clement-|^japan-20th-century-|^taiwan-annai-|^china-provinces-|^japan-toshi-'
 THEMED = [
  ('Population and censuses', r'^korea-kokusei-|^korea-kani-kokusei-|^japan-population-pressure-|^japan-kakyo-gensei-|^japan-kyoto-chosen-'),
- ('Education and students', r'^japan-education-|^korea-education-|^taiwan-education-|^japan-gakusei-|^japan-jogakko-|^japan-shintai-|^japan-sotei-|^taiwan-kyoiku-|^taiwan-gakko-kyoiku-|^taiwan-shakai-kyoiku-|^china-education-|^japan-yomimono-'),
+ ('Education and students', r'^japan-education-|^korea-education-|^taiwan-education-|^japan-gakusei-|^japan-jogakko-|^japan-shintai-|^japan-sotei-|^taiwan-kyoiku-|^taiwan-gakko-kyoiku-|^taiwan-shakai-kyoiku-|^china-education-'),
  ('Health and sanitation', r'^japan-sanitary|^korea-boeki-'),
  ('Police, crime and censorship', r'^japan-keishicho-|^korea-hanzai-|^japan-film-kenetsu-'),
  ('Household budgets and time use', r'^japan-kakei-|^taiwan-kakei-|^japan-seikatsu-jikan-|^japan-nichiyohin-|^japan-kaji-'),
@@ -26,6 +26,7 @@ THEMED = [
  ('Economy, trade and industry', r'^japan-commercial-|^japan-military-industries-|^japan-ussbs-|^china-handbook-|^pacific-survey-|^daitoa-koeki-|^korea-fuzan-|^japan-hyakkaten-|^korea-economic-history-|^taiwan-kaiun-|^japan-railways-|^japan-kenchiku-|^japan-shinsai-'),
  ('Travel and hotels', r'^japan-hotels-|^japan-kanko-|^japan-kankochi-|^japan-coupon-ryokan-'),
  ('Religion, missions and folk belief', r'^korea-ruiji-|^korea-fugeki-|^china-mission-|^china-christian-'),
+ ('Reading and libraries', r'^japan-dokusho-|^japan-yomimono-'),
  ('Directories and who\'s who', r'^japan-directory-|^manchukuo-directory-|^manchuria-jinmeiroku-|^japan-tokyo-trade-'),
  ('Colonial rule and politics', r'^taiwan-teikokushugi-|^korea-case-of-korea-|^taiwan-aborigines-|^japan-press-politics-|^korea-modern-korea-'),
 ]
