@@ -241,7 +241,11 @@ function cells(s){
  if(typeof s!=="string")return s;const w=s.trim();
  if(WHOLE.test(w)&&!/^[〇零]+$/.test(w))return pos(w);
  return conv(s.replace(YEN,(m,a,b,o,str)=>isDig(str[o-1])?m:pos(a)+"."+pos(b)),false)}
-return (s,full)=>full==="cells"?cells(s):conv(s,full)})();
+// full="digits" (tables of counts in kanji numerals): a cell that is one digit and nothing else (九, 三) converts, so a
+// figure column is not left half kanji (九 beside 29; user, 2026-12-05); the rest of the text gets the cautious rules.
+// Unlike "cells" it has no 、-as-decimal rule: 大正六、六、一七 and lists like 一、二、三 stay as printed.
+const ONE=/^[一二三四五六七八九]$/;
+return (s,full)=>full==="cells"?cells(s):full==="digits"?(typeof s==="string"&&ONE.test(s.trim())?pos(s.trim()):conv(s,false)):conv(s,full)})();
 
 const KNFULL=false;let NF="a";try{NF=localStorage.getItem("numform")||"a"}catch(e){}
 const kn=(s,q)=>NF==="a"?KN(s,KNFULL):s;
@@ -410,6 +414,9 @@ function showChapter(ch){const q=$("#q").value.trim();const ts=filtered();mode="
  enterAt=null;mark();anSync()}
 let enterAt=null;
 // #<table id>~<part>.<row>.<col> (links from the Population page): open the table and mark that cell
+// A table box (.tw) is as wide as its table (width:fit-content) but scrolls past 70vh; where scrollbars take space (Safari, Windows, macOS "always show"), the vertical scrollbar is taken out of that width and clips the last column (user, 2026-12-05). Widen such a box by its scrollbar.
+function fixTW(){document.querySelectorAll("#main .tw").forEach(tw=>{tw.style.width="";const sb=tw.offsetWidth-tw.clientWidth;if(sb>2&&tw.scrollHeight>tw.clientHeight&&tw.scrollWidth>tw.clientWidth)tw.style.width=(tw.scrollWidth+sb)+"px"})}
+{let q=0;const go=()=>{if(!q){q=1;requestAnimationFrame(()=>{q=0;fixTW()})}};const m=document.getElementById("main");if(m)new MutationObserver(go).observe(m,{childList:true,subtree:true});addEventListener("resize",go);addEventListener("load",go)}
 function hlCell(p,r,c){const tw=document.querySelector(`#main .tw[data-p="${p}"]`);const tr=tw&&tw.querySelector(`tr[data-i="${r}"]`);if(!tr)return;
  tr.classList.add("hlrow");const td=tr.children[c];if(td)td.classList.add("hlcell");setTimeout(()=>(td||tr).scrollIntoView({block:"center",inline:"center"}),30)}
 function route(){const h=decodeURIComponent(location.hash.slice(1));

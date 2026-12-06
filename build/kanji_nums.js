@@ -54,5 +54,9 @@ function cells(s){
  if(typeof s!=="string")return s;const w=s.trim();
  if(WHOLE.test(w)&&!/^[〇零]+$/.test(w))return pos(w);
  return conv(s.replace(YEN,(m,a,b,o,str)=>isDig(str[o-1])?m:pos(a)+"."+pos(b)),false)}
-return (s,full)=>full==="cells"?cells(s):conv(s,full)})();
+// full="digits" (tables of counts in kanji numerals): a cell that is one digit and nothing else (九, 三) converts, so a
+// figure column is not left half kanji (九 beside 29; user, 2026-12-05); the rest of the text gets the cautious rules.
+// Unlike "cells" it has no 、-as-decimal rule: 大正六、六、一七 and lists like 一、二、三 stay as printed.
+const ONE=/^[一二三四五六七八九]$/;
+return (s,full)=>full==="cells"?cells(s):full==="digits"?(typeof s==="string"&&ONE.test(s.trim())?pos(s.trim()):conv(s,false)):conv(s,full)})();
 if(typeof module!=="undefined")module.exports=KN;

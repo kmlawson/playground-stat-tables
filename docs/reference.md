@@ -45,6 +45,10 @@ The paths inside still name the book they came from — edit them first.
 
 `build/kanji_nums.js`, inlined in every book page, shows positional numbers (`五〇〇瓦` → `500瓦`, `第一三類` →
 `第13類`) as Arabic with an Arabic / As printed switch; the data, CSV, Excel and Full Search keep the printed form.
+Modes, set per book with `"kanji_full"` in its BOOKS entry: none (cautious: lone digits stay kanji), `True` (also
+single digits and 十百千 numbers before a unit), `"digits"` (a cell that is one digit and nothing else converts — for
+every table of counts in kanji; user, 2026-12-05), `"cells"` (a whole-number cell converts and 、 + two digits is a
+yen.sen decimal — only for price listings). `node build/check_kanji_mode.js [slug]` finds tables left half in kanji.
 BOOKS flag `"kanji_full": True` also converts single digits and 十百千 before a unit (`五寸五分`); only 百貨店年鑑
 has it. `"kanji_full": "cells"` is for listings whose figure columns hold bare numbers (クーポン旅館一覧 1936): a
 cell that is only a number converts whatever its length, and 、 between yen and sen is a decimal point (二、五〇 →

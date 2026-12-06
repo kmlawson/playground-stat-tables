@@ -108,7 +108,7 @@ Other files to read when the task needs them:
 6. **Errata slips** (正誤表) on front frames: transcribe into `_work/errata.json` and attach each correction as a note.
 7. **English layer** (title translations) — required for every Japanese, Chinese and Korean book, before the first
    build: `docs/stages/translations.md`.
-8. **BOOKS entry, build, downloads** (below; also `python3 build/types/make_types.py` — the home page's Type view, `build/book_types.json`: a new book that matches no rule lands in Books on particular subjects → Other and is printed; add a rule), then the post-build stages, each with its own instructions:
+8. **BOOKS entry, build, downloads** (below; also `python3 build/types/make_types.py` — the home page's Type view, `build/book_types.json`: a new book that matches no rule lands in Books on particular subjects → Other and is printed; add a rule; a book with kanji-numeral figures needs `"kanji_full"` and a clean `node build/check_kanji_mode.js <slug>`, see BOOKS entry), then the post-build stages, each with its own instructions:
    - **Tags** (every book): `docs/stages/tags.md`.
    - **Similar tables / Compare** (every book in a series — including a second edition, which starts a new series;
      user, 2026-11-10): `docs/stages/similar-tables.md`.
@@ -166,6 +166,14 @@ is gone can only be estimated from its completion notice.
 online), `item`, `model`, `blank_marking: True`; optional `group`. Home-page sections come from the slug prefix
 (`japan-`, `china-`, `korea-`, `taiwan-`, `manch…`) or `group`. Name books by edition year. Slugs: 朝鮮年鑑 =
 `korea-nenkan-YYYY`, 朝鮮事情 = `korea-YYYY`, 中華民國統計提要 = `china-tongji-YYYY`.
+
+**Kanji numerals kept as printed need `kanji_full`** (user, 2026-12-05). The page shows kanji figures as Arabic
+(`build/kanji_nums.js`, display only), but by default it leaves a lone digit alone (九, 三 may be a word or a name), so a
+column of counts reads 九 | 29 | 三, left-aligned and half in kanji. Every book whose tables hold figures in kanji
+numerals gets `"kanji_full": "digits"` (a cell that is one digit converts; dates and lists such as 大正六、六、一七 or
+一、二、三 stay as printed); listings with yen and sen printed 二、五〇 get `"cells"` (、 then two digits is a decimal
+point — wrong anywhere else). Before committing a kanji book run `node build/check_kanji_mode.js <slug>`: it must
+print nothing (run it without a slug to check the whole site).
 
 ## Building and publishing (this session runs the repo — user, 2026-10-06)
 

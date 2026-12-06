@@ -240,9 +240,13 @@ function cells(s){
  if(typeof s!=="string")return s;const w=s.trim();
  if(WHOLE.test(w)&&!/^[〇零]+$/.test(w))return pos(w);
  return conv(s.replace(YEN,(m,a,b,o,str)=>isDig(str[o-1])?m:pos(a)+"."+pos(b)),false)}
-return (s,full)=>full==="cells"?cells(s):conv(s,full)})();
+// full="digits" (tables of counts in kanji numerals): a cell that is one digit and nothing else (九, 三) converts, so a
+// figure column is not left half kanji (九 beside 29; user, 2026-12-05); the rest of the text gets the cautious rules.
+// Unlike "cells" it has no 、-as-decimal rule: 大正六、六、一七 and lists like 一、二、三 stay as printed.
+const ONE=/^[一二三四五六七八九]$/;
+return (s,full)=>full==="cells"?cells(s):full==="digits"?(typeof s==="string"&&ONE.test(s.trim())?pos(s.trim()):conv(s,false)):conv(s,full)})();
 
-const KNFULL=false;let NF="a";try{NF=localStorage.getItem("numform")||"a"}catch(e){}
+const KNFULL="digits";let NF="a";try{NF=localStorage.getItem("numform")||"a"}catch(e){}
 const kn=(s,q)=>NF==="a"?KN(s,KNFULL):s;
 const ORIG={"u": "https://dl.ndl.go.jp/pid/1145163", "l": "the National Diet Library Digital Collections"};const CITE={"a": "", "t": "圖書館における讀書傾向調査 1934", "p": "社團法人日本圖書館協會 (Japan Library Association; edited by its 調査部), 東京, 1934 (昭和9年3月30日發行); printed by 三秀舍", "u": "https://dl.ndl.go.jp/pid/1145163"};
 const PTOC=[{"l": 1, "t": "はしがき", "p": "1", "u": "https://dl.ndl.go.jp/pid/1145163/1/3"}, {"l": 1, "t": "調査の目的", "p": "1", "u": "https://dl.ndl.go.jp/pid/1145163/1/3"}, {"l": 1, "t": "調査準備", "p": "2", "u": "https://dl.ndl.go.jp/pid/1145163/1/4"}, {"l": 1, "t": "調査時日", "p": "2", "u": "https://dl.ndl.go.jp/pid/1145163/1/4"}, {"l": 1, "t": "調査項目", "p": "2", "u": "https://dl.ndl.go.jp/pid/1145163/1/4"}, {"l": 1, "t": "調査人員調について", "p": "4", "u": "https://dl.ndl.go.jp/pid/1145163/1/6"}, {"l": 2, "t": "性別調", "p": "4", "u": "https://dl.ndl.go.jp/pid/1145163/1/6"}, {"l": 2, "t": "年齢別調", "p": "4", "u": "https://dl.ndl.go.jp/pid/1145163/1/6"}, {"l": 2, "t": "職業別調", "p": "5", "u": "https://dl.ndl.go.jp/pid/1145163/1/6", "k": [["p0006_1", "1. 性別調"], ["p0006_2", "2. 年齢別調"], ["p0006_3", "3. 職業別調"]]}, {"l": 1, "t": "圖書綜合調について", "p": "6", "u": "https://dl.ndl.go.jp/pid/1145163/1/7", "k": [["p0007_1", "3ノ1. 職業別百分比"]]}, {"l": 2, "t": "年齢期別・部門別觀察", "p": "9", "u": "https://dl.ndl.go.jp/pid/1145163/1/8", "k": [["p0008_1", "4. 圖書綜合調"], ["p0008_2", "4ノ1. 圖書綜合調(百分比)"], ["p0009_1", "5. 學生綜合調"], ["p0010_1", "5ノ1. 學生綜合調(百分比)"], ["p0010_2", "6. 有業者綜合調"]]}, {"l": 2, "t": "讀みたい圖書の觀察", "p": "14", "u": "https://dl.ndl.go.jp/pid/1145163/1/11", "k": [["p0011_1", "6ノ1. 有業者綜合調（百分比）"], ["p0011_2", "7. 讀みたい圖書"], ["p0011_3", "7. 讀みたい圖書 (百分比)"]]}, {"l": 1, "t": "文學書調について", "p": "16", "u": "https://dl.ndl.go.jp/pid/1145163/1/12"}, {"l": 2, "t": "現代文學分類別調", "p": "17", "u": "https://dl.ndl.go.jp/pid/1145163/1/12", "k": [["p0012_1", "8. 文學書分類別調"], ["p0012_2", "8ノ1. 文學書分類別調（百分比）"], ["p0013_1", "9. 現代文學書分類別調"], ["p0013_2", "9ノ1. 現代文學書分類別調（百分比）"]]}, {"l": 1, "t": "愛讀雜誌調について", "p": "20", "u": "https://dl.ndl.go.jp/pid/1145163/1/14", "k": [["p0014_1", "[愛讀雜誌の部門別と各部門に編入せられる雜誌名]"], ["p0014_2", "10. 學生愛讀雜誌調"], ["p0015_1", "11. 有業者愛讀雜誌調"]]}, {"l": 2, "t": "雜誌綜合調", "p": "23", "u": "https://dl.ndl.go.jp/pid/1145163/1/16"}, {"l": 2, "t": "雜誌個別調", "p": "24", "u": "https://dl.ndl.go.jp/pid/1145163/1/16", "k": [["p0016_1", "12. 愛讀雜誌個別調（男）"], ["p0016_2", "13. 愛讀雜誌個別調（女）"]]}];
@@ -264,7 +268,7 @@ const CJK=/[\u3040-\u30ff\u3400-\u9fff\uf900-\ufaff]/;  // never italicise Asian
 const QSTAT="<div class=\"qstat\" title=\"Cells marked unreadable (red hatch) or containing a printed or doubtful ?\">Unreadable or “?” cells: <b>22</b> of 3,500 (0.63%) · Tables with more than 20% such cells: <b>0</b> of 21</div>";const PAGENOTE="";
 const XL={"ch": {}, "tb": {}};
 const FL={};   // tables whose figures are on a finder page (build/finders/): [[label, href, title]]
-const CHEN={"圖書綜合調について": "Books: all classes", "愛讀雜誌調について": "Favourite magazines", "文學書調について": "Literature", "調査人員調について": "The people surveyed"};
+const CHEN={"調査人員調について": "The people surveyed", "圖書綜合調について": "Books: all classes", "文學書調について": "Literature", "愛讀雜誌調について": "Favourite magazines"};
 const chE=(c,cls)=>CHEN[c]?`<span class="${cls||"che"}">${esc(CHEN[c])}</span>`:"";
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -409,6 +413,9 @@ function showChapter(ch){const q=$("#q").value.trim();const ts=filtered();mode="
  enterAt=null;mark();anSync()}
 let enterAt=null;
 // #<table id>~<part>.<row>.<col> (links from the Population page): open the table and mark that cell
+// A table box (.tw) is as wide as its table (width:fit-content) but scrolls past 70vh; where scrollbars take space (Safari, Windows, macOS "always show"), the vertical scrollbar is taken out of that width and clips the last column (user, 2026-12-05). Widen such a box by its scrollbar.
+function fixTW(){document.querySelectorAll("#main .tw").forEach(tw=>{tw.style.width="";const sb=tw.offsetWidth-tw.clientWidth;if(sb>2&&tw.scrollHeight>tw.clientHeight&&tw.scrollWidth>tw.clientWidth)tw.style.width=(tw.scrollWidth+sb)+"px"})}
+{let q=0;const go=()=>{if(!q){q=1;requestAnimationFrame(()=>{q=0;fixTW()})}};const m=document.getElementById("main");if(m)new MutationObserver(go).observe(m,{childList:true,subtree:true});addEventListener("resize",go);addEventListener("load",go)}
 function hlCell(p,r,c){const tw=document.querySelector(`#main .tw[data-p="${p}"]`);const tr=tw&&tw.querySelector(`tr[data-i="${r}"]`);if(!tr)return;
  tr.classList.add("hlrow");const td=tr.children[c];if(td)td.classList.add("hlcell");setTimeout(()=>(td||tr).scrollIntoView({block:"center",inline:"center"}),30)}
 function route(){const h=decodeURIComponent(location.hash.slice(1));

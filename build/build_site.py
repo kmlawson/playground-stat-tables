@@ -1017,7 +1017,7 @@ BOOKS = [
      "item": "https://commons.wikimedia.org/wiki/File:CNTS-00048000300_朝鮮.內地.臺灣比較統計要覽.pdf",
      "model": "Sonnet 5.5",
      "blank_marking": True},
-    {"slug": "korea-shisei-30nen-1940", "dir": "Chosen_Shisei_30nen_1940",
+    {"slug": "korea-shisei-30nen-1940", "kanji_full": "digits", "dir": "Chosen_Shisei_30nen_1940",
      "title": "施政三十年史 1940", "subtitle": "Shisei sanjūnen shi (Thirty Years of Administration [in Korea]), the Government-General of Korea's official history, 1910–1940",
      "publisher": "朝鮮總督府, 京城, 1940 (昭和十五年)",
      "blurb": "The Government-General of Korea's official history of its first thirty years of rule, published for the thirtieth anniversary of annexation, arranged by the terms of the successive governors-general (寺內, 長谷川, 齋藤, 山梨, 宇垣, 南). Set into the narrative are tables on the governors-general and directors-general, the budget and its revenue and expenditure by year, taxes and the tax system, monopolies (tobacco, ginseng, salt, opium), the national debt, local administration (new and enlarged 府 and 邑), area and population by province and city, Japanese, Koreans and foreigners in Korea and Koreans in Japan, agriculture, mining and industry, railways, electricity, shipping and air routes, broadcasting, foreign trade, banks, financial associations and savings, the army volunteer system, schools, religion (temples, churches, missionaries and believers), Korean settlers in Manchuria, and other subjects; a chronology (年表) from before annexation to May 1940 closes the book.",
@@ -1628,7 +1628,7 @@ BOOKS = [
      "item": "https://dl.ndl.go.jp/pid/1908486",
      "model": "Opus 5.5, Sonnet 5.5",
      "blank_marking": True},
-    {"slug": "japan-keishicho-1925", "dir": "Keishicho_Tokei_1925",
+    {"slug": "japan-keishicho-1925", "kanji_full": "digits", "dir": "Keishicho_Tokei_1925",
      "title": "警視廳統計書 1925", "subtitle": "Keishichō tōkeisho (Statistical Report of the Metropolitan Police Board), 大正14年 (1925)",
      "publisher": "警視總監官房文書課 (Secretariat, Superintendent-General of the Metropolitan Police), 東京, 1926 (大正15年12月20日發行)",
      "blurb": "The annual statistical report of the Tokyo Metropolitan Police Board for 1925, two years after the Great Kantō Earthquake, covering Tokyo prefecture station by station: the fifteen wards of the city of Tokyo, the surrounding counties and the islands. It gives the board's organisation and duties, police and fire stations, telephones and hospitals, officials, their pay, ages, appointments and dismissals, duty, sickness and injuries, awards and punishments, the mutual-aid association, pensions and the national and prefectural police budgets; fires and their causes; households and population with resident foreigners; firearms and explosives, meetings, labour disputes, hunting licences; pawnshops, second-hand dealers, inns, employment agents and scriveners; theatres, cinemas, variety halls and their audiences, restaurants, geisha, licensed prostitutes, entertainers and juvenile smoking and drinking; vehicles, rickshaws, cars, traffic accidents and boats; factories and workers; building permits; infectious diseases, vaccination, mental patients, hospitals, doctors, midwives and pharmacists, food and drink inspection, slaughterhouses and dogs; suicides, murders and accidental deaths; lost and found property; missing persons, lost children, protective custody and petitions; crime by type, month, station and method, arrests by age, occupation and motive, stolen property; summary convictions for police offences, detention and fines; and a closing section on the Izu and Ogasawara islands.",
@@ -1811,7 +1811,7 @@ BOOKS = [
      "item": "https://dl.ndl.go.jp/pid/1461176",
      "model": "Sonnet 5.5, Haiku 5.5",
      "blank_marking": True},
-    {"slug": "japan-shinsai-mokuzai-1924", "dir": "Kanto_Shinsai_Mokuzai_1924",
+    {"slug": "japan-shinsai-mokuzai-1924", "kanji_full": "digits", "dir": "Kanto_Shinsai_Mokuzai_1924",
      "title": "關東大震災ト木材及薪炭 1924", "subtitle": "Kantō daishinsai to mokuzai oyobi shintan (The Great Kantō Earthquake and Timber, Firewood and Charcoal), 1924",
      "publisher": "農商務省山林局 (Forestry Bureau, Ministry of Agriculture and Commerce) 編; 帝國森林會, 東京",
      "blurb": "The Forestry Bureau's report on timber, firewood and charcoal after the Great Kantō Earthquake of 1 September 1923: households, people, timber dealers, charcoal merchants and sawmills hit by the disaster in Tokyo and Yokohama; how the trade revived; temporary buildings; the timber and fuel bought and donated for relief by the 臨時震災救護事務局 and the 復興局; arrivals, imports, stocks and demand in the Tokyo and Yokohama markets; prices before and after the quake; rail and sea freight and cartage rates; and the effects on forestry in the prefectures around the disaster area and in the Osaka, Nagoya, Akita and Aomori timber markets.",
@@ -1941,7 +1941,7 @@ BOOKS = [
      "item": "https://dl.ndl.go.jp/pid/1445688",
      "model": "Sonnet 5.5",
      "blank_marking": True},
-    {"slug": "japan-sotei-1941", "dir": "Sotei_Kyoiku_1941",
+    {"slug": "japan-sotei-1941", "kanji_full": "digits", "dir": "Sotei_Kyoiku_1941",
      "title": "壯丁教育調査概況 1941", "subtitle": "壯丁教育調査概況 昭和16年度 (Survey of the Education of Conscripts, 1941)",
      "publisher": "文部省國民教育局 (Ministry of Education, National Education Bureau), 東京, 1943 (凡例 dated 昭和18年3月; marked 秘, confidential)",
      "blurb": "The Ministry of Education's confidential report on the schooling and attainment of the 664,680 young men examined for conscription in 1941 (壯丁). It gives their level of schooling — from no schooling and unfinished primary school to university — by prefecture, by city and countryside, and year by year since 1932; why men had not attended or had left the national (primary) school; and the results of the written test set to them at the examination (ethics and civics, Japanese, arithmetic and science): rates of correct answers by question, by level of schooling, by region and by prefecture, compared with schoolchildren's results; and their occupations by prefecture and by city and countryside.",
@@ -1971,7 +1971,7 @@ BOOKS = [
      "item": "https://dl.ndl.go.jp/pid/1277269",
      "model": "Opus 5.5, Sonnet 5.5",
      "blank_marking": True},
-    {"slug": "japan-kyoto-chosen-1937", "dir": "Kyoto_Chosa_41",
+    {"slug": "japan-kyoto-chosen-1937", "kanji_full": "digits", "dir": "Kyoto_Chosa_41",
      "title": "市內在住朝鮮出身者に關する調査", "subtitle": "京都市社會課 調査報告 第四十一號 (Survey of Korean-Born Residents of Kyoto City, Kyoto City Social Section Report No. 41), 昭和12年1月",
      "publisher": "京都市社會課 (Kyoto City Social Section), 京都, 1937 (昭和12年1月30日發行; not for sale)",
      "blurb": "The Kyoto City Social Section's survey of the city's Korean-born residents, made between April 1935 and March 1936 as a relief-work project for unemployed salaried men: the addresses of all Koreans were copied from the ward and police registers, and 7,422 households (26,550 persons) were then visited and tabulated, with 444 landlords who let to Koreans. An introductory chapter sets out conditions in colonial Korea (population, farm tenancy and rents, industry and wages, migration to Japan). The survey tables then give the growth of the Korean population of Kyoto and its distribution by ward and by school district, compared with the 1935 census; year of arrival in Japan, length of residence, previous place of residence, home province, intention to settle and reasons for coming to Japan and to Kyoto; housing (overcrowded districts, ownership, building materials, rooms and mats, households and persons per house, rent and deposits, arrears, electric light, kitchens and lavatories, moves) and the landlords' survey; household size, sex and age, occupations, income by source, expenditure, surpluses and deficits and how they were met; sickness and treatment, births; children and school attendance; education; command of Japanese, intermarriage, Japanese living in Korean households, payment of ward dues and voting rights; and work: occupations in Korea, in Japan and at present, how jobs were found, wage systems and rates, monthly earnings, length of employment and registration as unemployed. The book closes with a list of the Social Section's survey reports. Tables are given in Japanese with the old character forms as printed; the kanji numerals are converted to Arabic figures.",
@@ -2092,7 +2092,7 @@ BOOKS = [
      "scan": "https://dl.ndl.go.jp/pid/1900109/1/{leaf}",
      "item": "https://dl.ndl.go.jp/pid/1900109",
      "model": "Opus 5.5",
-     "blank_marking": True},
+     "blank_marking": True, "kanji_full": "cells"},
     {"slug": "japan-dokusho-keiko-1934", "dir": "Dokusho_Keiko_1934",
      "title": "圖書館における讀書傾向調査 1934", "subtitle": "圖書館における讀書傾向調査 (Survey of Reading Tendencies in Libraries), 1934",
      "publisher": "社團法人日本圖書館協會 (Japan Library Association; edited by its 調査部), 東京, 1934 (昭和9年3月30日發行); printed by 三秀舍",
@@ -2102,7 +2102,7 @@ BOOKS = [
      "scan": "https://dl.ndl.go.jp/pid/1145163/1/{leaf}",
      "item": "https://dl.ndl.go.jp/pid/1145163",
      "model": "Opus 5.5",
-     "blank_marking": True},
+     "blank_marking": True, "kanji_full": "digits"},
     {"slug": "japan-dokusho-shokugyo-fujin-1935", "dir": "Shokugyo_Fujin_Dokusho_1935",
      "title": "職業婦人讀書傾向調査 1935", "subtitle": "職業婦人讀書傾向調査 (Survey of the Reading of Working Women), 1935",
      "publisher": "社團法人日本圖書館協會 (Japan Library Association; edited by its 調査部), 東京, 1935 (昭和10年3月31日發行)",
@@ -2112,7 +2112,7 @@ BOOKS = [
      "scan": "https://dl.ndl.go.jp/pid/1233970/1/{leaf}",
      "item": "https://dl.ndl.go.jp/pid/1233970",
      "model": "Opus 5.5",
-     "blank_marking": True},
+     "blank_marking": True, "kanji_full": "digits"},
     {"slug": "japan-tokyo-jokyaku-1928", "dir": "Tokyo_Jokyaku_Chosa_1928",
      "title": "乘客調査實績概要 1928", "subtitle": "昭和三年度 乘客調査實績概要 (Summary of the Tram Passenger Survey, Fiscal 1928), Tokyo Municipal Electric Bureau",
      "publisher": "東京市電氣局運輸課 (Traffic Section, Tokyo Municipal Electric Bureau), 東京, [1929]",
@@ -2264,7 +2264,7 @@ BOOKS = [
      "item": "https://dl.ndl.go.jp/pid/1449710",
      "model": "Sonnet 5.5",
      "blank_marking": True},
-    {"slug": "taiwan-annai-1935", "dir": "Taiwan_Annai_1935",
+    {"slug": "taiwan-annai-1935", "kanji_full": "digits", "dir": "Taiwan_Annai_1935",
      "title": "台湾案内 1935", "subtitle": "Taiwan annai (A Guide to Taiwan), by 井東憲 (Itō Ken), 昭和十年 (1935)",
      "publisher": "植民事情研究所, 東京, 1935",
      "blurb": "A popular Japanese guide to Taiwan by the writer Itō Ken, published by the Colonial Affairs Research Institute in 1935: seventeen chapters on the island's history, geography and peoples, its industries (agriculture, forestry, fisheries, mining, manufacturing and trade), administration and finance, law, police, courts and prisons, education, social work and public health, transport, the sugar industry, gold mining, the government monopolies, the aborigines, sights and hot springs, and its plants and fruit. The book is almost all prose; its tables and lists give production and trade figures for 1932–33, the Government-General's bureaus, the five prefectures and three districts, the 1934 budget, courts and prisons, youth and social-education bodies, relief institutions and hospitals, hot springs, roads, sugar-cane planting and sugar output over three decades, the sugar companies and their mills, capacity and 1933–34 results, the sugar companies' directors, the monopoly revenues and the brands of the Taihoku tobacco factory.",
@@ -2344,7 +2344,7 @@ BOOKS = [
      "item": "https://dl.ndl.go.jp/pid/929898",
      "model": "Opus 5.5",
      "blank_marking": True},
-    {"slug": "taiwan-shakai-kyoiku-1935", "dir": "Taiwan_Shakai_Kyoiku_1935",
+    {"slug": "taiwan-shakai-kyoiku-1935", "kanji_full": "digits", "dir": "Taiwan_Shakai_Kyoiku_1935",
      "title": "臺灣社會敎育概要 1935", "subtitle": "Taiwan shakai kyōiku gaiyō (Outline of Social Education in Taiwan), 昭和十年十月 (October 1935)",
      "publisher": "臺灣總督府 (Government-General of Taiwan), 臺北, 1935 (昭和10年10月)",
      "blurb": "The Government-General of Taiwan's overview of social education — the colonial programme of adult and youth education outside the schools — mostly as it stood in April 1935. After the imperial rescripts and the governor-general's addresses, it surveys the island's population and schooling and lists all social education facilities, then describes civic education (shrines and the Ise talisman, village moral-education associations, moral-education commissioners and village meeting halls, the federations of moral-education bodies, and the spread of Japanese through national-language institutes), youth education (young men's and young women's associations and their federations, institutes for core youth leaders, supplementary education, youth training centres and boys' corps) and adult education (heads-of-household, housewives' and women's associations, self-improvement bodies, public halls, learned societies, lectures, periodicals, religious bodies, athletic meets and grounds, radio exercises, film, radio, the Taiwan Art Exhibition and music, campaign weeks, libraries, museums and exhibition halls), with an appendix of the 臺灣社會敎化要綱 and three years of social education expenditure, central and local. Most of the book is prose; its tables give the figures by province and district (州廳別).",
@@ -2712,7 +2712,7 @@ BOOKS = [
      "gaps": "All 80 tables are transcribed, with their Chinese and English titles, headings and row labels as printed. Every page was surveyed on contact sheets by Claude Sonnet; the 98 pages printed sideways were turned upright before reading. Each table was read once, by Claude Haiku (simple one-page tables) or Claude Sonnet (multi-page tables and tables printed across two facing pages, which were read as one). The scan is a rough 300 dpi black-and-white image with broken and doubled type in places: the 266 cells the first readers could not read were re-read blind (without seeing the rest of the table) by Claude Opus, which settled 122 of them; the remaining 144 (0.8% of 18,319 figure cells) are marked [?]. Printed totals were re-added and a total that does not reconcile is kept as printed with a note. A few figures are printed half a line below their row labels; these were matched to their rows by order, as noted in the tables.",
      "scan": "https://commons.wikimedia.org/w/index.php?title=File:SSID-11330959_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%B5%B1%E8%A8%88%E6%8F%90%E8%A6%81.pdf&page={leaf}",
      "item": "https://commons.wikimedia.org/wiki/File:SSID-11330959_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%B5%B1%E8%A8%88%E6%8F%90%E8%A6%81.pdf", "blank_marking": True},
-    {"slug": "china-education-1934", "dir": "China_Education_Yearbook_1934", "model": "Opus 5.5 and Sonnet 5.5",
+    {"slug": "china-education-1934", "kanji_full": "digits", "dir": "China_Education_Yearbook_1934", "model": "Opus 5.5 and Sonnet 5.5",
      "title": "第一次中國教育年鑑 1934", "note": "(partial extraction)",
      "subtitle": "The First China Education Yearbook (Diyici Zhongguo jiaoyu nianjian), 1934 — reprint volume 2: 丙編 (part), 丁編, 戊編",
      "publisher": "教育部 (Ministry of Education) 編; 開明書店 (Kaiming Bookstore), Shanghai, May 1934; 民國叢書 photo-reprint",
@@ -4699,6 +4699,9 @@ function showChapter(ch){const q=$("#q").value.trim();const ts=filtered();mode="
  enterAt=null;mark();anSync()}
 let enterAt=null;
 // #<table id>~<part>.<row>.<col> (links from the Population page): open the table and mark that cell
+// A table box (.tw) is as wide as its table (width:fit-content) but scrolls past 70vh; where scrollbars take space (Safari, Windows, macOS "always show"), the vertical scrollbar is taken out of that width and clips the last column (user, 2026-12-05). Widen such a box by its scrollbar.
+function fixTW(){document.querySelectorAll("#main .tw").forEach(tw=>{tw.style.width="";const sb=tw.offsetWidth-tw.clientWidth;if(sb>2&&tw.scrollHeight>tw.clientHeight&&tw.scrollWidth>tw.clientWidth)tw.style.width=(tw.scrollWidth+sb)+"px"})}
+{let q=0;const go=()=>{if(!q){q=1;requestAnimationFrame(()=>{q=0;fixTW()})}};const m=document.getElementById("main");if(m)new MutationObserver(go).observe(m,{childList:true,subtree:true});addEventListener("resize",go);addEventListener("load",go)}
 function hlCell(p,r,c){const tw=document.querySelector(`#main .tw[data-p="${p}"]`);const tr=tw&&tw.querySelector(`tr[data-i="${r}"]`);if(!tr)return;
  tr.classList.add("hlrow");const td=tr.children[c];if(td)td.classList.add("hlcell");setTimeout(()=>(td||tr).scrollIntoView({block:"center",inline:"center"}),30)}
 function route(){const h=decodeURIComponent(location.hash.slice(1));
