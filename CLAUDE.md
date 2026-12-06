@@ -88,7 +88,11 @@ Other files to read when the task needs them:
 3. **Printed contents first.** An agent reads the contents pages by eye into `_work/toc.json`
    (`{"entries": [{"level", "title", "page", "src"}]}`, every chapter and listed section); re-read uncertain page
    numbers from tight crops. Unpaged entries get a `found_leaf` from survey/mission headings — never from a dedicated
-   re-read of the book. `python3 ../_pipeline/toc_leaves.py <book>/_work` maps pages to leaves via `plan/survey.json`.
+   re-read of the book. `python3 ../_pipeline/toc_leaves.py <book>/_work` maps pages to leaves via `plan/survey.json`
+   (no survey.json, e.g. books run with other tooling: `python3 ../_pipeline/toc_leaf_from_tables.py <book>` after
+   assembly). **This step is required whatever tool reads the tables** (Gemini/agy, Codex and other ad-hoc pipelines
+   too — user, 2026-12-06: four Neon books were published without contents). A book with no printed contents gets a
+   toc.json built from its printed section headings, with a "note" saying so.
 4. **Brief and missions.** Copy `build/example/BRIEF_arabic.md` (Arabic figures / English text: 3-vs-8 rule) or `BRIEF_kanji.md` (kanji numerals: 一/二/三 rule) as `BRIEF.md` (rules, JSON format, a "This book" section: language,
    numerals, chapter naming, page numbering, layout quirks, units) and `MISSION.md`. `plan/make_plan.py` builds
    `missions.json` from the survey: frames grouped into table runs, a multi-frame table kept in one mission, very long
@@ -103,7 +107,10 @@ Other files to read when the task needs them:
    (with counts per model), then wait for the go-ahead.
 5. **Assembly** (mechanical): `join_frags.py`; merge sub-table files of the same `table_no`; duplicates to
    `tables_dup/`; check `table_no` coverage against the contents and send a small fix mission for orphans; normalise
-   chapters from the divider frames (by a table's first printed page), titles and odd cells; `validate.py`. Log
+   chapters from the divider frames (by a table's first printed page), titles and odd cells; `validate.py`.
+   **`chapter` is the top-level chapter of the printed contents** (e.g. `第二章 家屋狀況`, `二 卸賣物價の傾向`), not
+   every 節 or sub-heading: the book page groups tables by it (user, 2026-12-06: "too many sections … divide it by
+   chapters"). Log
    follow-ups in `FIXES.md`. Huge single-part books get bracketed virtual chapters in printed order.
 6. **Errata slips** (正誤表) on front frames: transcribe into `_work/errata.json` and attach each correction as a note.
 7. **English layer** (title translations) — required for every Japanese, Chinese and Korean book, before the first
@@ -116,7 +123,11 @@ Other files to read when the task needs them:
 9. **Finder pages** (Population etc.): for every book with tables that belong on a finder page, as part of publishing
    (user, 2026-11-10: not batched) — `python3 build/finders/status.py --batches` after the first build, specs, rebuild:
    `docs/stages/finder-pages.md`.
-10. **Publish** (below), record the state in `_work/STATUS.md` and `../queue.md`, push each volume as soon as it is
+10. **Gate: `python3 build/check_book.py <slug>`** after the build — it must print OK (no contents list, contents
+    without scan links, or chapters missing on some tables fail it; read any WARNING about over-fine chapter groups).
+    `cleanup_book.sh` refuses to delete the page images while `_work/toc.json` is missing, since the contents are read
+    from them.
+    **Publish** (below), record the state in `_work/STATUS.md` and `../queue.md`, push each volume as soon as it is
     complete.
 11. **Clean up — always, right after the book is pushed and the deploy has succeeded** (user, 2026-11-10; part of
     publishing, not optional, not left to the user): `bash ../_pipeline/cleanup_book.sh <Name_Year> "<title> <edition>
