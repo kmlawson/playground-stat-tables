@@ -1199,6 +1199,16 @@ BOOKS = [
      "item": "https://dl.ndl.go.jp/pid/1276688",
      "model": "Sonnet 5.5 and Opus 5.5",
      "blank_marking": True},
+    {"slug": "japan-jutaku-osaka-chosenjin-1930", "dir": "Osaka_Chosenjin_Jutaku_1930",
+     "title": "本市に於ける朝鮮人住宅問題 1930", "subtitle": "社會部報告 第一二〇號 本市に於ける朝鮮人住宅問題 (The Housing Problem of Koreans in Osaka), 1930",
+     "publisher": "大阪市社會部調査課 (Research Section, Social Affairs Bureau, Osaka City), 大阪, 1930 (昭和5年7月19日發行); printed by 高橋印刷所",
+     "blurb": "A report by the Osaka city social affairs bureau on the housing of the city's Korean residents in 1930, when nearly 68,000 Koreans lived in Osaka. Tables set into the text give households and people in the districts where Koreans lived most densely, mat-space (疊數) per person and its relation to illness, how Koreans were housed (households of their own, lodgers, dormitories), the growth of households against new building, demolition and empty houses in the city, unemployment among Korean and Japanese households and the estimated monthly income of unemployed Korean families, housing disputes by cause and outcome, and rent arrears by province of origin and length. Four appendix tables give the growth of the Korean population in Osaka from 1912, Koreans arriving in and leaving Japan year by year from 1918, their distribution by ward, and their occupations by sex.",
+     "source": "LLM-transcribed from the National Diet Library scan (NDL pid 1118970).",
+     "gaps": "Every table in the text and the four appendix tables are transcribed; the running text, the contents and the line chart beside appendix table 2 are not. Most tables in the text have no title: they are given a descriptive title in brackets. Each spread was read once by Gemini 4 Neon (agy; medium effort for the dense tables, low effort for the rest) from page tiles, with no second reading; tables that run over two spreads were read in two parts and joined. Neon marks few cells as unreadable, so doubtful readings are more likely to be printed as read than marked. Printed totals that do not add up are kept as printed and noted in each table. 3 cells are marked [?].",
+     "scan": "https://dl.ndl.go.jp/pid/1118970/1/{leaf}",
+     "item": "https://dl.ndl.go.jp/pid/1118970",
+     "model": "Gemini 4 Neon (agy, medium and low effort)",
+     "blank_marking": True, "kanji_full": "digits"},
     {"slug": "daitoa-koeki-1943", "dir": "Daitoa_Koeki_1943", "group": "other",
      "title": "大東亞交易基本統計表 1943", "subtitle": "Daitōa kōeki kihon tōkeihyō (Basic Trade Statistics of Greater East Asia)",
      "publisher": "日本貿易振興協會 日本貿易研究所東京調査部 編 (Japan Trade Research Institute, Tokyo Research Department), 栗田書店, Tokyo, 昭和18年5月 (May 1943)",
@@ -4237,14 +4247,14 @@ const CMP={date:(x,y)=>x.dataset.i-y.dataset.i,az:(x,y)=>key(x.dataset.t).locale
 // leaving the view puts every card back in its own region section. A card shown in two regions appears once.
 const TV=__TYPEVIEW__;CMP.type=(x,y)=>(+x.dataset.y0||0)-(+y.dataset.y0||0)||key(x.dataset.t).localeCompare(key(y.dataset.t),"en",{numeric:true});
 function mk(t,c,x){const e=document.createElement(t);e.className=c;e.textContent=x||"";return e}
-function typeGrids(P,grids,lvl){TV.types.forEach(([t,name])=>{const box=mk("div","tbox");box.dataset.ty=t;if(lvl)box.appendChild(mk(lvl,"ttype",name));
+function typeGrids(P,grids,lvl,only){TV.types.forEach(([t,name])=>{if(only&&t!==only)return;const box=mk("div","tbox");box.dataset.ty=t;if(lvl)box.appendChild(mk(lvl,"ttype",name));
   (TV.sections[t]||[""]).forEach(sec=>{if(sec)box.appendChild(mk(lvl?"h4":"h3","tsub",sec));const g=mk("div","grid");box.appendChild(g);grids[t+"|"+sec]=g});P.appendChild(box)})}
 function tidy(P){P.querySelectorAll(".grid").forEach(g=>{if(!g.children.length){g.hidden=true;const h=g.previousElementSibling;if(h&&h.classList.contains("tsub"))h.hidden=true}});
  P.querySelectorAll(".tbox").forEach(b=>{if(!b.querySelector("article"))b.hidden=true})}
 function typeOn(){typeOff();const G=document.getElementById("groups");let glob=false;try{glob=localStorage.getItem("typeregions")==="0"}catch(e){}
  document.querySelectorAll(".tregbtn").forEach(x=>x.setAttribute("aria-pressed",!glob));document.body.classList.add("tmode");document.body.classList.toggle("tglobal",glob);
  if(glob){const W=document.createElement("div");W.id="tview";const grids={},seen=new Set();
-  TV.types.forEach(([t,name])=>{const S=mk("section","grp tgrp");S.id="t-"+t;S.appendChild(mk("h2","grph",name));S.appendChild(mk("p","gstat"));const P=mk("div","");typeGrids(P,grids,"");S.appendChild(P);W.appendChild(S)});
+  TV.types.forEach(([t,name])=>{const S=mk("section","grp tgrp");S.id="t-"+t;S.appendChild(mk("h2","grph",name));S.appendChild(mk("p","gstat"));const P=mk("div","");typeGrids(P,grids,"",t);S.appendChild(P);W.appendChild(S)});
   G.querySelectorAll("section.grp article").forEach(a=>{if(seen.has(a.dataset.sl))return;seen.add(a.dataset.sl);a._home=a.parentNode;(grids[(a.dataset.ty||"themed")+"|"+(a.dataset.ts||"")]||grids["themed|Other"]).appendChild(a)});
   G.querySelectorAll("section.grp:not(.tgrp)").forEach(S=>S.hidden=true);G.appendChild(W);
   W.querySelectorAll(".tgrp").forEach(S=>{S.querySelector(".gstat").textContent=S.querySelectorAll("article").length+" volumes";tidy(S)})}
@@ -4252,15 +4262,15 @@ function typeOn(){typeOff();const G=document.getElementById("groups");let glob=f
   [...g0.children].forEach(a=>{if(a.tagName!=="ARTICLE")return;a._home=g0;(grids[(a.dataset.ty||"themed")+"|"+(a.dataset.ts||"")]||grids["themed|Other"]).appendChild(a)});g0.after(P);g0.hidden=true;tidy(P)})}}
 function typeOff(){const W=document.getElementById("tview");document.querySelectorAll("#tview article, .treg article").forEach(a=>{if(a._home)a._home.appendChild(a)});if(W)W.remove();
  document.querySelectorAll(".treg").forEach(P=>P.remove());document.querySelectorAll("#groups section.grp").forEach(S=>{S.hidden=false;const g=S.querySelector(".grid");if(g)g.hidden=false});document.body.classList.remove("tmode","tglobal")}
-document.querySelectorAll(".tregbtn").forEach(x=>x.onclick=()=>{let on=x.getAttribute("aria-pressed")!=="true";try{localStorage.setItem("typeregions",on?"1":"0")}catch(e){}set("type")});
+document.querySelectorAll(".tregbtn").forEach(x=>x.onclick=()=>{let on=x.getAttribute("aria-pressed")!=="true";try{localStorage.setItem("typeregions",on?"1":"0");localStorage.setItem("homesort1","type")}catch(e){}set("type")});
 function set(m){if(!CMP[m])m="date";if(window.HG)HG.off();if(m==="type")typeOn();else typeOff();document.querySelectorAll("#groups .grid").forEach(g=>{const a=[...g.children];a.sort(CMP[m]);a.forEach(e=>g.appendChild(e))});if(window.HG)HG.sync();
-bs.forEach(b=>b.setAttribute("aria-pressed",b.dataset.m===m?"true":"false"));try{localStorage.setItem("homesort",m)}catch(e){}}
-let m="date";try{m=localStorage.getItem("homesort")||"date"}catch(e){}set(m);bs.forEach(b=>b.onclick=()=>set(b.dataset.m))})();</script>
-<script>(function(){const bs=[document.getElementById("viewbtn"),...document.querySelectorAll(".gview")].filter(Boolean);function set(l){document.body.classList.toggle("list",l);bs.forEach(b=>{b.textContent=l?"▦ Cards":"☰ List";b.setAttribute("aria-pressed",l)});if(window.HG)HG.sync();try{localStorage.setItem("homeview",l?"list":"cards")}catch(e){}}
-let l=false;try{l=localStorage.getItem("homeview")==="list"}catch(e){}set(l);bs.forEach(b=>b.onclick=()=>{const y=b.getBoundingClientRect().top;set(!document.body.classList.contains("list"));if(b.id!=="viewbtn")window.scrollBy(0,b.getBoundingClientRect().top-y)})})();</script>
+bs.forEach(b=>b.setAttribute("aria-pressed",b.dataset.m===m?"true":"false"))}
+let m="type";try{m=localStorage.getItem("homesort1")||"type"}catch(e){}set(m);bs.forEach(b=>b.onclick=()=>{try{localStorage.setItem("homesort1",b.dataset.m)}catch(e){}set(b.dataset.m)})})();</script>
+<script>(function(){const bs=[document.getElementById("viewbtn"),...document.querySelectorAll(".gview")].filter(Boolean);function set(l){document.body.classList.toggle("list",l);bs.forEach(b=>{b.textContent=l?"▦ Cards":"☰ List";b.setAttribute("aria-pressed",l)});if(window.HG)HG.sync()}
+let l=true;try{l=(localStorage.getItem("homeview1")||"list")==="list"}catch(e){}set(l);bs.forEach(b=>b.onclick=()=>{const y=b.getBoundingClientRect().top;const nl=!document.body.classList.contains("list");try{localStorage.setItem("homeview1",nl?"list":"cards")}catch(e){}set(nl);if(b.id!=="viewbtn")window.scrollBy(0,b.getBoundingClientRect().top-y)})})();</script>
 <script>(function(){// Group (list view only): the volumes of one series (data-ser, from build/crosslinks/chapters.py) are gathered under a bold
 // heading at the place of the series' first volume; the heading folds the members open and shut (remembered while on the page).
-const btns=[...document.querySelectorAll(".ggrp")];let on=false;try{on=localStorage.getItem("homegroup")==="1"}catch(e){}const open=new Set();
+const btns=[...document.querySelectorAll(".ggrp")];let on=true;try{on=localStorage.getItem("homegroup")!=="0"}catch(e){}const open=new Set();
 function off(){document.querySelectorAll("#groups .sgrp").forEach(G=>{[...G.querySelector(".sgm").children].forEach(a=>G.parentNode.insertBefore(a,G));G.remove()})}
 function vis(){document.querySelectorAll("#groups .sgrp").forEach(G=>{const a=[...G.querySelectorAll("article")],v=a.filter(x=>!x.hidden).length,n=G.querySelector(".sgn");G.hidden=!v;n.textContent=(v<a.length?v+" of "+a.length:a.length)+" volumes"+n.dataset.yr})}
 function build(){document.querySelectorAll("#groups .grid").forEach(g=>{const by={};[...g.children].forEach(a=>{if(a.dataset.ser)(by[a.dataset.ser]=by[a.dataset.ser]||[]).push(a)});

@@ -268,7 +268,7 @@ const CJK=/[\u3040-\u30ff\u3400-\u9fff\uf900-\ufaff]/;  // never italicise Asian
 const QSTAT="<div class=\"qstat\" title=\"Cells marked unreadable (red hatch) or containing a printed or doubtful ?\">Unreadable or “?” cells: <b>70</b> of 8,404 (0.83%) · Tables with more than 20% such cells: <b>0</b> of 40</div>";const PAGENOTE="";
 const XL={"ch": {}, "tb": {}};
 const FL={};   // tables whose figures are on a finder page (build/finders/): [[label, href, title]]
-const CHEN={"「借りる處」調": "Where they borrowed", "「讀みたいと思ふ本」調（一）": "Books wanted (1): by class", "「讀みたいと思ふ本」調（二）": "Books wanted (2): by subject", "「讀む時」調": "When they read", "「讀む處」調": "Where they read", "「面白く讀んだ本」調": "Books enjoyed", "學歷調": "Schooling", "從業年數調": "Years in work", "性別調・年齡別調": "Sex and age", "愛讀新聞調": "Favourite newspapers", "愛讀雜誌調": "Favourite magazines", "新聞記事調": "Newspaper sections read", "買・借調": "Bought or borrowed", "雜誌記事調": "Magazine articles read"};
+const CHEN={"性別調・年齡別調": "Sex and age", "學歷調": "Schooling", "從業年數調": "Years in work", "愛讀新聞調": "Favourite newspapers", "新聞記事調": "Newspaper sections read", "愛讀雜誌調": "Favourite magazines", "雜誌記事調": "Magazine articles read", "「面白く讀んだ本」調": "Books enjoyed", "「讀みたいと思ふ本」調（一）": "Books wanted (1): by class", "「讀みたいと思ふ本」調（二）": "Books wanted (2): by subject", "「讀む時」調": "When they read", "「讀む處」調": "Where they read", "買・借調": "Bought or borrowed", "「借りる處」調": "Where they borrowed"};
 const chE=(c,cls)=>CHEN[c]?`<span class="${cls||"che"}">${esc(CHEN[c])}</span>`:"";
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
