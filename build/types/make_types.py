@@ -20,7 +20,7 @@ THEMED = [
  ('Education and students', r'^japan-education-|^korea-education-|^taiwan-education-|^japan-gakusei-|^japan-jogakko-|^japan-shintai-|^japan-sotei-|^taiwan-kyoiku-|^taiwan-gakko-kyoiku-|^taiwan-shakai-kyoiku-|^china-education-'),
  ('Health and sanitation', r'^japan-sanitary|^korea-boeki-'),
  ('Police, crime and censorship', r'^japan-keishicho-|^korea-hanzai-|^japan-film-kenetsu-'),
- ('Household budgets and time use', r'^japan-kakei-|^taiwan-kakei-|^japan-seikatsu-jikan-|^japan-nichiyohin-|^japan-kaji-'),
+ ('Household budgets and time use', r'^japan-kakei-|^taiwan-kakei-|^japan-seikatsu-jikan-|^japan-nichiyohin-|^japan-kaji-|^taiwan-noka-shokuryo-'),
  ('Labour and women\'s work', r'^japan-labor-conditions-|^japan-industrial-labour-|^japan-rodo-nenkan-|^japan-shiyonin-|^japan-daishoten-|^japan-naishoku-|^japan-shokugyo-fujin|^japan-fujin-sensen-'),
  ('Social surveys and welfare', r'^korea-keishu-|^korea-domakumin-|^china-peking-|^manchukuo-minsei-|^china-farm-economy-|^china-flood-|^japan-jutaku-'),
  ('Economy, trade and industry', r'^japan-commercial-|^japan-military-industries-|^japan-ussbs-|^china-handbook-|^pacific-survey-|^daitoa-koeki-|^korea-fuzan-|^japan-hyakkaten-|^korea-economic-history-|^taiwan-kaiun-|^japan-railways-|^japan-kenchiku-|^japan-shinsai-'),
