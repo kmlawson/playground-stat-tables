@@ -1220,7 +1220,7 @@ BOOKS = [
      "model": "Gemini 4 Neon (agy, medium and low effort)",
      "blank_marking": True, "kanji_full": "digits"},
     {"slug": "japan-goraku-1931", "dir": "Minshu_Goraku_1931",
-     "title": "全國農村娛樂狀況 1931", "subtitle": "民衆娛樂調査資料 第一輯 全國農村娛樂狀況 (Popular Entertainment Survey Materials, No. 1: Rural Entertainments throughout Japan), 1931",
+     "title": "民衆娯楽調査資料 第1輯 全國農村娛樂狀況 1931", "subtitle": "民衆娛樂調査資料 第一輯 全國農村娛樂狀況 (Popular Entertainment Survey Materials, No. 1: Rural Entertainments throughout Japan), 1931",
      "publisher": "文部省社會教育局 (Social Education Bureau, Ministry of Education), 東京, 昭和6年2月 (February 1931)",
      "blurb": "The first of the Ministry of Education's materials on popular entertainment, drawn from reports by every prefecture of the state of rural entertainment at the end of June 1930. After a short national summary, each prefecture (Hokkaido to Okinawa) has a few pages on entertainment in its villages in general, followed by a list of its local entertainments (鄕土娛樂): folk songs (民謠), dances (踊, 盆踊), kagura (神樂), lion dances, festival performances, outings and the like, each with its kind, the district where it is performed and often a short remark on its origin or how it is done.",
      "source": "LLM-transcribed from the National Diet Library scan (NDL pid 1215241).",
