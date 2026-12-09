@@ -165,3 +165,8 @@ TKF5 | done | japan-tokei 1915 added: foreign-trade, mining-and-industry, transp
 - KB1 (2026-12-05, Sonnet): korea-binran (new series, 1921 + 1922; books without chapters → one topic "All tables" with chapter None) — done, 52 families, 104 tables.
 - KB2 (2026-12-05, Sonnet): korea-binran update with 1923 — done, 59 families, 171 tables (60 new).
 - KB3 (2026-12-05, Sonnet): korea-binran update with 1925 — done, 59 families, 221 tables (50 new; 1925 table 31 railways left out: by year, not by line).
+TKP1 | done | japan-tokei 1937 + 1939 added (update mode, 2026-12-09; left out at publish, user asked): agriculture-forestry-and-fisheries, police-public-health-and-disasters, weights-measures-and-currency
+TKP2 | done | japan-tokei 1937 + 1939 added: commerce-and-banking, justice, population
+TKP3 | done | japan-tokei 1937 + 1939 added: education-shrines-and-religion, public-finance, social-work-and-welfare
+TKP4 | done | japan-tokei 1937 + 1939 added: elections-officials-military-honours-and-pensions, land-and-climate, labour
+TKP5 | done | japan-tokei 1937 + 1939 added: foreign-trade, mining-and-industry, transport-and-communications, international-tables (1939/p0051_1 typo → p0053_1 fixed by hand). 434/448 (1937) and 446/457 (1939) tables linked.

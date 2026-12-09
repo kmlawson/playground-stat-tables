@@ -1870,6 +1870,30 @@ for _k, _v in _JT21.items():
 SERIES["japan-tokei"]["books"] = ["japan-tokei-1915"] + SERIES["japan-tokei"]["books"]
 for _k, _v in _JT21.items():
     SERIES["japan-tokei"]["topics"][_k] = {"japan-tokei-1915": _v, **SERIES["japan-tokei"]["topics"][_k]}
+# 1937 (第五十六回) and 1939 (第五十八回), added 2026-12-09; same chapters as 1935/1938 (1937's 摘要表 summary tables have
+# no topic of their own; 1939's 15 産業團體 goes with commerce and banking, as in 1938)
+_JTWM = ["度量衡比較及合數", "貨幣純分比價及爲替相場"]
+_JT37 = {"Weights, measures and currency": _JTWM, "Land and climate": ["1 土地"], "Population": ["2 人口"],
+         "Agriculture, forestry and fisheries": ["3 農林及水産"], "Mining and industry": ["4 鑛業及工業"],
+         "Commerce and banking": ["5 商業及金融"], "Foreign trade": ["6 貿易"], "Transport and communications": ["7 交通"],
+         "Social work and welfare": ["8 社會事業"], "Labour": ["9 勞働"], "Education, shrines and religion": ["10 教育及宗教"],
+         "Police, public health and disasters": ["11 警察、衛生及災害"], "Justice": ["12 司法"], "Public finance": ["13 財政"],
+         "Elections, officials, military, honours and pensions": ["14 選擧、官公吏、軍事及恩賞"], "International tables": ["國際統計表"]}
+_JT39 = {"Weights, measures and currency": _JTWM, "Land and climate": ["1 土地"], "Population": ["2 人口"],
+         "Agriculture, forestry and fisheries": ["3 農林及水産"], "Mining and industry": ["4 鑛業及工業"],
+         "Commerce and banking": ["5 商業及金融", "15 産業團體"], "Foreign trade": ["6 貿易"],
+         "Transport and communications": ["7 交通"], "Social work and welfare": ["8 社會事業"], "Labour": ["9 勞働及職業紹介"],
+         "Education, shrines and religion": ["10 教育、神社及宗教"], "Police, public health and disasters": ["11 警察、衞生及災害"],
+         "Justice": ["12 司法"], "Public finance": ["13 財政"], "Elections, officials, military, honours and pensions": ["14 選擧、官公吏及恩賞"],
+         "International tables": ["國際統計表"]}
+_b = SERIES["japan-tokei"]["books"]
+_b.insert(_b.index("japan-tokei-1938"), "japan-tokei-1937")
+_b.insert(_b.index("japan-tokei-1940"), "japan-tokei-1939")
+for _new, _map in (("japan-tokei-1937", _JT37), ("japan-tokei-1939", _JT39)):
+    for _k, _v in _map.items():
+        _t = SERIES["japan-tokei"]["topics"][_k]
+        _o = [x for x in _b if x in _t or x == _new]
+        SERIES["japan-tokei"]["topics"][_k] = {x: (_v if x == _new else _t[x]) for x in _o}
 
 
 _NY = ["nanyo-tokei-1932", "nanyo-tokei-1933", "nanyo-tokei-1934", "nanyo-tokei-1935", "nanyo-tokei-1936", "nanyo-tokei-1937",
