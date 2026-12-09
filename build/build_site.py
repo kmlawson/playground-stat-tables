@@ -1229,7 +1229,7 @@ BOOKS = [
      "item": "https://dl.ndl.go.jp/pid/1448174",
      "model": "Gemini 4 Neon (agy, medium and low effort)",
      "blank_marking": True, "kanji_full": "digits"},
-    {"slug": "japan-goraku-mondai-1921", "dir": "Minshu_Goraku_Mondai_1921",
+    {"slug": "japan-goraku-mondai-1921", "author": "權田保之助", "dir": "Minshu_Goraku_Mondai_1921",
      "title": "民衆娛樂問題 1921", "subtitle": "權田保之助 民衆娛樂問題 (Gonda Yasunosuke, The Problem of Popular Entertainment), 1921",
      "publisher": "同人社書店 (Dōjinsha shoten), 東京, 大正10年 (1921)",
      "blurb": "Gonda Yasunosuke's study of popular entertainment in Tokyo, built on the surveys he made for the Ministry of Education in 1917–1918. Its statistical second part covers moving pictures and yose variety halls. For moving pictures: the theatres of Tokyo by ward and by kind, the children found in Asakusa, central and suburban theatres on different days, and a questionnaire of Tokyo schoolchildren — when they first saw a film and with whom, how often they go, which theatres, what harm to their health, which films, actors and narrators (辯士) they remember, which scenes they liked or wished to imitate, and the magazines they read — followed by Gonda's own statistical summary of the same survey. For yose halls: audiences over five years and against population, entertainers living in Tokyo by art, halls, capacity, days, audiences and admission charges by ward, and counts of rakugo and kōdan audiences by sex, children, students and workers, by month, day of the week and the cultural character of the district.",
@@ -1534,6 +1534,16 @@ BOOKS = [
      "gaps": "All 442 numbered tables are transcribed, with the summary tables, two unnumbered sub-tables printed beside numbered ones, and the front-matter tables of weights and measures and of currency parities and exchange rates (from the volume's front-matter scan); the contents, the index, the page of charts, the explanatory notes (略說) and the bureau's list of publications are not. The page images are two-page spreads about 2,000 px wide, so the small type was read from enlarged crops. Tables printed across both pages of a spread are joined into one, and long tables read in sections by different readers are joined; table 402 (conscription examinations), printed in three sections, is given as parts. Printed totals were re-added by the readers: totals that do not add up are kept as printed and noted (many differ by one or two units of rounding in thousand-yen figures). Where a digit was ambiguous only between 3 and 8 and exactly one reading made a printed total reconcile, that reading is used and noted. Misprints are kept as printed and noted; table 201 is printed with the number 200 and is filed as 201. The volume's errata slip (正誤表, 33 corrections) is attached as a note to each table it concerns; the figures stay as printed. About 210 of some 224,000 figure cells could not be read and are marked [?]; a literal ? printed in the book is kept as ?. Scan links open the page image in the Hitotsubashi database; please credit that database when using these transcriptions.",
      "scan": "https://d-infra.ier.hit-u.ac.jp/Japanese/govstat-database/statistical-yb/1935/tab_jpeg/1935_{leaf:03d}.jpg",
      "item": "https://d-infra.ier.hit-u.ac.jp/Japanese/govstat-database/statistical-yb/1935/",
+     "model": "Sonnet 5.5",
+     "blank_marking": True},
+    {"slug": "japan-tokei-1937", "dir": "Japan_Tokei_1937",
+     "title": "大日本帝國統計年鑑 1937", "subtitle": "Dai Nippon Teikoku tōkei nenkan (Statistical Yearbook of the Empire of Japan), 第五十六回 (No. 56), 昭和十二年 (Shōwa 12)",
+     "publisher": "內閣統計局 (東京統計協會 發賣), 東京, 1937",
+     "blurb": "The Cabinet Statistics Bureau's statistical yearbook of the Japanese Empire, 56th of the series: 415 numbered tables in 14 chapters — land, population, agriculture, forestry and fisheries, mining and industry, commerce and banking, trade, transport and communications, social work, labour, education and religion, police, public health and disasters, justice, public finance, and elections, officials, the military and honours — preceded by six summary tables (摘要表) of the main series and followed by 23 international tables (國際統計表) comparing Japan with other countries, with tables of weights and measures and of currency parities and exchange rates. Most tables give a run of years to 1935 or 1936 for Japan proper (內地), often by prefecture, with the overseas territories (Korea, Taiwan, Karafuto, the Kwantung Leased Territory and the South Seas) shown separately. Tables are given in Japanese with the old character forms as printed and Arabic numerals.",
+     "source": "LLM-transcribed from the National Diet Library scan (NDL pid 1452332), checked where the print is blurred against a second scan of the same edition published by the Hitotsubashi University Institute of Economic Research (一橋大學經濟研究所 帝國統計年鑑データベース).",
+     "gaps": "All 415 numbered tables and the 23 international tables are transcribed, with the summary tables (摘要表), the unnumbered sub-tables printed beside the numbered ones, and the tables of weights and measures and of currency parities; the contents, the index, the page of charts, the prose survey (略說), the list of sources and the bureau's list of publications are not. Tables printed across both pages of a spread are joined into one, and long tables read in sections by different readers are joined; table 356 is printed twice, for companies (法人) and for individuals (個人), and both are kept. The NDL scan is soft, and the digits 3, 8 and 9 are often hard to tell apart: where a cell was unclear the reader looked it up in the Hitotsubashi scan and noted each cell so read. Printed totals were re-added by the readers: totals that do not add up are kept as printed and noted (many differ by one or two units of rounding in thousand-yen figures; some tables, such as 135 and 137, have prefecture columns that do not add up in either scan). Where a digit was ambiguous only between 3 and 8 and exactly one reading made a printed total reconcile, that reading is used and noted. Where the print uses a full stop or a space for a thousands comma, or a figure is plainly misprinted, it is kept as printed and noted; printed oddities such as the region labels 中州 and 九國 (for 中國 and 九州) in table 8 are kept. About 290 of some 262,000 figure cells could not be read in either scan and are marked [?]; a literal ? printed in the book is kept as ?.",
+     "scan": "https://dl.ndl.go.jp/pid/1452332/1/{leaf}",
+     "item": "https://dl.ndl.go.jp/pid/1452332",
      "model": "Sonnet 5.5",
      "blank_marking": True},
     {"slug": "japan-tokei-1938", "dir": "Japan_Tokei_1938",
@@ -2334,7 +2344,7 @@ BOOKS = [
      "item": "https://dl.ndl.go.jp/pid/1449710",
      "model": "Sonnet 5.5",
      "blank_marking": True},
-    {"slug": "taiwan-annai-1935", "kanji_full": "digits", "dir": "Taiwan_Annai_1935",
+    {"slug": "taiwan-annai-1935", "author": "井東憲", "kanji_full": "digits", "dir": "Taiwan_Annai_1935",
      "title": "台湾案内 1935", "subtitle": "Taiwan annai (A Guide to Taiwan), by 井東憲 (Itō Ken), 昭和十年 (1935)",
      "publisher": "植民事情研究所, 東京, 1935",
      "blurb": "A popular Japanese guide to Taiwan by the writer Itō Ken, published by the Colonial Affairs Research Institute in 1935: seventeen chapters on the island's history, geography and peoples, its industries (agriculture, forestry, fisheries, mining, manufacturing and trade), administration and finance, law, police, courts and prisons, education, social work and public health, transport, the sugar industry, gold mining, the government monopolies, the aborigines, sights and hot springs, and its plants and fruit. The book is almost all prose; its tables and lists give production and trade figures for 1932–33, the Government-General's bureaus, the five prefectures and three districts, the 1934 budget, courts and prisons, youth and social-education bodies, relief institutions and hospitals, hot springs, roads, sugar-cane planting and sugar output over three decades, the sugar companies and their mills, capacity and 1933–34 results, the sugar companies' directors, the monopoly revenues and the brands of the Taihoku tobacco factory.",
@@ -2464,7 +2474,7 @@ BOOKS = [
      "item": "https://dl.ndl.go.jp/pid/1277171",
      "model": "Gemini 4 Neon (agy, medium effort), Opus 5.5, Sonnet 5.5",
      "blank_marking": True},
-    {"slug": "taiwan-teikokushugi-1929", "dir": "Teikokushugi_Taiwan_1929",
+    {"slug": "taiwan-teikokushugi-1929", "author": "矢内原忠雄", "dir": "Teikokushugi_Taiwan_1929",
      "title": "帝國主義下の臺灣 1929", "subtitle": "Teikokushugi-ka no Taiwan (Taiwan under Imperialism), by 矢内原忠雄 (Yanaihara Tadao)",
      "publisher": "岩波書店 (Iwanami Shoten), 東京, 1929 (昭和4年)",
      "blurb": "Yanaihara Tadao's classic study of Taiwan under Japanese imperialism, written as professor of colonial policy at Tokyo Imperial University. The first part traces the acquisition of Taiwan and its transformation into a capitalist colony — the land survey and the creation of private property in land, the entry of Japanese capital and the eviction of foreign capital, the rise of monopoly enterprises, public finance, the class structure of Japanese and Taiwanese society, education, politics and the Taiwanese national movement. The second part analyses the sugar industry as the heart of 'sugar imperialism': cane sugar and the colonies, the Government-General's encouragement of the industry, its capitalist development and concentration into the Mitsui, Mitsubishi and other groups, and its prospects against rice. The tables set into the argument, mostly from official statistics, give land holdings, company capital by nationality, revenue and expenditure, banking and interest rates, schooling, sugar mills, output and exports.",
@@ -2532,28 +2542,28 @@ BOOKS = [
      "scan": "https://archive.org/details/cu31924023931680/page/n{leaf}/mode/1up",
      "item": "https://archive.org/details/cu31924023931680",
      "blank_marking": True},
-    {"slug": "china-peking-1921", "dir": "Peking_Social_Survey_1921", "model": "Sonnet 5.5",
+    {"slug": "china-peking-1921", "author": "Sidney D. Gamble and John Stewart Burgess", "dir": "Peking_Social_Survey_1921", "model": "Sonnet 5.5",
      "title": "Peking: A Social Survey 1921",
-     "publisher": "Sidney D. Gamble and John Stewart Burgess",
+     "publisher": "George H. Doran Company, New York, 1921",
      "blurb": "A pioneering American social survey of Peking around 1917–1919: geography, government and police, population (the 1917 police census, age and sex, foreigners), health, education, commercial life and the gilds, recreation, prostitution, poverty and philanthropy, prisons, a block-by-block study of the Teng Shih K'ou district, a survey of Christian church families, and religious work. Most figures are in the appendices; each table here carries a one-sentence note on its context in the book.",
      "source": "LLM-transcribed from the Internet Archive scan (JP2 page images).",
      "gaps": "Only tables, columnar lists and charts that print their figures are transcribed; the running text, photographs, maps, numbered regulations and the index are not. Charts that print only axes (e.g. Figs. 7, 8, 29, 33, 34) are skipped. The pages with tables were found from contact sheets; every appendix page was read. Printed pp. 168–169 are missing from the scan. Many printed totals in this book do not add up; every such table was transcribed a second time independently, both readings agreed cell for cell, and the totals are kept as printed and noted. The one-sentence context notes are written by the transcriber from the surrounding text.",
      "scan": "https://archive.org/details/pekingsocialsurv00gambrich/page/n{leaf}/mode/1up",
      "item": "https://archive.org/details/pekingsocialsurv00gambrich",
      "blank_marking": True},
-    {"slug": "china-handbook-1919-20", "dir": "China_Commercial_Handbook_1919", "model": "Haiku 5.5 and Sonnet 5.5",
+    {"slug": "china-handbook-1919-20", "author": "Julean Arnold and American consular officers", "dir": "China_Commercial_Handbook_1919", "model": "Haiku 5.5 and Sonnet 5.5",
      "title": "Commercial Handbook of China 1919-20",
      "subtitle": "Volumes 1 and 2",
-     "publisher": "Julean Arnold and American consular officers; U.S. Department of Commerce, Bureau of Foreign and Domestic Commerce, Miscellaneous Series No. 84, Washington, 1919-1920",
+     "publisher": "U.S. Department of Commerce, Bureau of Foreign and Domestic Commerce, Miscellaneous Series No. 84, Washington, 1919-1920",
      "blurb": "The U.S. Commerce Department's two-volume survey of China for American business. Volume 1: geography, commercial statistics for China as a whole (imports, exports, trade with the United States, shipping) and a report on each of nineteen consular districts (population, agriculture, mining, communications, finance, industries, the trade of each port). Volume 2: government, history, the treaty, courts and consulates, trade-marks, customs, tariffs, posts, railways, ports and shipping, currency and banking, government finance, concessions, guilds, Chinese products, cotton goods, business practice, education, labour and living conditions, weights and measures, and lists of officials and institutions.",
      "source": "LLM-transcribed (Claude Haiku 5.5, and Claude Sonnet 5.5 for very large dense tables, via the API) from the Internet Archive scan (Google, from a Harvard copy), in which both volumes are bound together.",
      "gaps": "Only tables, columnar lists and directory entries are transcribed; prose, photographs, maps, the glossary and the reading lists are not. Pages with tables were found from contact sheets by Claude Sonnet 5.5, which also flagged pages printed sideways (turned upright before reading), very dense tables and tables continued over pages; a table running over several pages was read in one call with all its pages. Each page was read once and not checked by eye; unreadable figures are marked [?], and printed totals that do not add up are noted and kept as read. In this Google scan the figures in some large trade tables are partly blanked out (for example China's trade in Haikwan taels, Vol. 1 p. 47, and cotton imports, Vol. 2 p. 329); those cells are marked unreadable. Volume 2 numbers its pages from 1 again; chapters are labelled Vol. 1 or Vol. 2.",
      "scan": "https://archive.org/details/commercialhandb00arnogoog/page/n{leaf}/mode/1up",
      "item": "https://archive.org/details/commercialhandb00arnogoog",
      "blank_marking": True},
-    {"slug": "china-handbook-1926", "dir": "China_Commercial_Handbook_1926",
+    {"slug": "china-handbook-1926", "author": "Julean Arnold", "dir": "China_Commercial_Handbook_1926",
      "title": "China, a Commercial and Industrial Handbook 1926", "subtitle": "China: A Commercial and Industrial Handbook",
-     "publisher": "Julean Arnold, U.S. Department of Commerce, Bureau of Foreign and Domestic Commerce (Trade Promotion Series No. 38), Washington, 1926",
+     "publisher": "U.S. Department of Commerce, Bureau of Foreign and Domestic Commerce (Trade Promotion Series No. 38), Washington, 1926",
      "blurb": "A U.S. government handbook on China's commerce and industries in the early 1920s: geography, the trade of China and its import trade by commodity, currency, exchange and banking, export products, modern industries, the economic structure, government finance, railways and Americans in China, followed by surveys of each American consular district (Canton, Hankow, Hongkong, Mukden, Shanghai, Tientsin, Amoy, Antung, Changsha, Chefoo, Chungking, Dairen, Foochow, Harbin, Kalgan, Nanking, Swatow, Tsinan, Tsingtao and Yunnan) with their trade, industries, banks, transport and living costs. Lists of banks, chambers of commerce, trade organizations, mines, electric plants and newspapers are on the directory page.",
      "source": "LLM-transcribed from the Internet Archive scan.",
      "gaps": "Only tables and directory-like lists are transcribed; the running text, photographs, maps, bibliographies and index are not. The pages with tables were found from contact sheets and only those pages were read. Most tables have no printed title, so their titles are given in [brackets]. Where a digit could only be 3 or 8 and a printed total reconciles with exactly one reading, that reading is used and noted. Printed totals that do not add up are kept as printed and noted.",
@@ -2715,7 +2725,7 @@ BOOKS = [
      "scan": "https://archive.org/details/chinamissionhand00unse_1/page/n{leaf}/mode/1up",
      "item": "https://archive.org/details/chinamissionhand00unse_1",
      "blank_marking": True},
-    {"slug": "china-christian-occupation-1922", "dir": "China_Christian_Occupation_1922", "model": "Haiku 5.5 and Sonnet 5.5",
+    {"slug": "china-christian-occupation-1922", "author": "Milton T. Stauffer (ed.)", "dir": "China_Christian_Occupation_1922", "model": "Haiku 5.5 and Sonnet 5.5",
      "title": "The Christian Occupation of China 1922",
      "subtitle": "A general survey of the numerical strength and geographical distribution of the Christian forces in China, made by the Special Committee on Survey and Occupation, China Continuation Committee, 1918-1921",
      "publisher": "China Continuation Committee, Shanghai, 1922",
@@ -3892,11 +3902,14 @@ def years_of(b):
 
 
 def citation(b):
-    """The volume's citation for the top of its page: author (books with a personal author, whose site title then
-    loses the year the site adds), title, publication line as listed, and the original's address."""
+    """The volume's citation for the top of its page: author (books with a personal author), title, publication line
+    as listed, and the original's address. The year the site adds to a title is dropped when the volume has an
+    author or when the publication line already gives that year (user, 2026-12-09); serials whose publication
+    line gives a different year (a 1907 report published in 1908) keep it."""
     title = b["title"]
-    if b.get("author"):
-        title = re.sub(r"\s+(1[89]\d\d)(-\d+)?$", "", title)
+    m = re.search(r"\s+(1[89]\d\d)([-–]\d+)?$", title)
+    if m and (b.get("author") or re.search(rf"(?<!\d){m.group(1)}(?!\d)", b["publisher"])):
+        title = title[: m.start()]
     return {"a": b.get("author") or "", "t": title, "p": b["publisher"], "u": b.get("item") or ""}
 
 
