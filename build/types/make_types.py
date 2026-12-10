@@ -11,10 +11,10 @@ body = src[src.index('\nBOOKS = [\n'):src.index('\n]\n', src.index('\nBOOKS = [\
 slugs = re.findall(r'\{"slug": "([^"]+)"', body)
 
 OFFICIAL = [  # (section, regex)
- ('Statistical yearbooks and abstracts', r'^(japan-tokei|korea-tokanfu|korea-binran|taiwan-tokei|nanyo-tokei|china-tongji|japan-takumu|manchukuo-tekiyo|manchukuo-kokusei-graph|korea-hikaku|japan-fea)-|^taiwan-1912$|^taiwan-koko-'),
+ ('Statistical yearbooks and abstracts', r'^(japan-tokei|korea-tokanfu|korea-binran|taiwan-tokei|nanyo-tokei|china-tongji|japan-takumu|manchukuo-tekiyo|manchukuo-kokusei-graph|korea-hikaku|japan-fea|japan-toshi)-|^taiwan-1912$|^taiwan-koko-'),
  ('Annual reports of governments and administrations', r'^korea-1907$|^korea-19\d\d-\d\d$|^korea-1918-21$|^mandate-report-|^gyosei-nenpo-|^china-smc-|^korea-19(35|40|42|43|44)$|^taiwan-1905$|^taiwan-tochi-gaiyo-|^korea-shisei-'),
 ]
-YEARBOOK = r'^japan-1[89]\d\d|^japan-19\d\d|^china-1[89]\d\d|^china-19\d\d|^china-cyb-|^manchuria-year-book-|^manchoukuo-19|^japan-manchoukuo-|^far-east-|^korea-nenkan-|^manchuria-19\d\d$|^japan-handbook-clement-|^japan-20th-century-|^taiwan-annai-|^china-provinces-|^japan-toshi-'
+YEARBOOK = r'^japan-1[89]\d\d|^japan-19\d\d|^china-1[89]\d\d|^china-19\d\d|^china-cyb-|^manchuria-year-book-|^manchoukuo-19|^japan-manchoukuo-|^far-east-|^korea-nenkan-|^manchuria-19\d\d$|^japan-handbook-clement-|^japan-20th-century-|^taiwan-annai-|^china-provinces-'
 THEMED = [
  ('Population and censuses', r'^korea-kokusei-|^korea-kani-kokusei-|^japan-population-pressure-|^japan-kakyo-gensei-|^japan-kyoto-chosen-'),
  ('Education and students', r'^japan-education-|^korea-education-|^taiwan-education-|^japan-gakusei-|^japan-jogakko-|^japan-shintai-|^japan-sotei-|^taiwan-kyoiku-|^taiwan-gakko-kyoiku-|^taiwan-shakai-kyoiku-|^china-education-'),
