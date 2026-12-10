@@ -2226,3 +2226,11 @@ SERIES["korea-shokumin"] = {"name": "殖民統計 (Colonisation Statistics of th
                             "korea-shokumin-1917": ["2 移住申込", "3 移住承認", "4 移住地", "5 移住民", "6 割當地面積", "7 割當地價格", "9 公課", "10 移住費貸付金", "11 移住民保護", "12 統計表", "附錄"],
                             "korea-shokumin-1919": ["圖表", "殖民統計第七報", "殖民統計第八報"],
                             "korea-shokumin-1920": ["一 移住申込及處理", "二 移住民", "三 移住民讓渡地", "四 移住費貸付金"]}}}
+
+# 日本社會衛生年鑑 (Japan Social Hygiene Yearbook, Institute for Science of Labour), 2026-12-10. One edition so far
+# (昭和2年版 1927); later editions (1935, 1938, 1939, 1940 → japan-shakai-eisei-YYYY) join this series. Nearly all its
+# tables are small unnumbered tables inside the abstracts of the literature review (第四章), so the series has one topic
+# that takes every chapter; no families file until a second edition is added (then match in new-series mode).
+SERIES["japan-shakai-eisei"] = {"name": "日本社會衛生年鑑 (Japan Social Hygiene Yearbook)",
+  "books": ["japan-shakai-eisei-1927"],
+  "topics": {"All tables": {"japan-shakai-eisei-1927": ["第二章 公布されたる重なる法令", "第三章 社會衛生に關する諸種の會議及會合", "第四章 社會衛生學に關する諸文獻の抄錄"]}}}

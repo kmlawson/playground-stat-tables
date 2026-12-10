@@ -18,7 +18,7 @@ YEARBOOK = r'^japan-1[89]\d\d|^japan-19\d\d|^china-1[89]\d\d|^china-19\d\d|^chin
 THEMED = [
  ('Population and censuses', r'^korea-kokusei-|^korea-kani-kokusei-|^japan-population-pressure-|^japan-kakyo-gensei-|^japan-kyoto-chosen-'),
  ('Education and students', r'^japan-education-|^korea-education-|^taiwan-education-|^japan-gakusei-|^japan-jogakko-|^japan-shintai-|^japan-sotei-|^taiwan-kyoiku-|^taiwan-gakko-kyoiku-|^taiwan-shakai-kyoiku-|^china-education-'),
- ('Health and sanitation', r'^japan-sanitary|^korea-boeki-'),
+ ('Health and sanitation', r'^japan-sanitary|^korea-boeki-|^japan-shakai-eisei-'),
  ('Police, crime and censorship', r'^japan-keishicho-|^korea-hanzai-|^japan-film-kenetsu-'),
  ('Household budgets and time use', r'^japan-kakei-|^taiwan-kakei-|^japan-seikatsu-jikan-|^japan-nichiyohin-|^japan-kaji-|^taiwan-noka-shokuryo-'),
  ('Labour and women\'s work', r'^japan-labor-conditions-|^japan-industrial-labour-|^japan-rodo-nenkan-|^japan-shiyonin-|^japan-daishoten-|^japan-naishoku-|^japan-shokugyo-fujin|^japan-fujin-sensen-'),

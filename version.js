@@ -1,1 +1,1 @@
-document.addEventListener("DOMContentLoaded",function(){var v="Version 1 update 312 · last updated 10 December 2026, 10:47";document.querySelectorAll("[data-ver]").forEach(function(e){e.textContent=v})});
+document.addEventListener("DOMContentLoaded",function(){var v="Version 1 update 313 · last updated 10 December 2026, 11:09";document.querySelectorAll("[data-ver]").forEach(function(e){e.textContent=v})});

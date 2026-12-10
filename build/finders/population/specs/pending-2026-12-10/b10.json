@@ -1,0 +1,213 @@
+[
+ {
+  "t": "japan-shakai-eisei-1927:p0072_2",
+  "skip": "marriages only"
+ },
+ {
+  "t": "japan-shakai-eisei-1927:p0072_3",
+  "skip": "marriages by age"
+ },
+ {
+  "t": "japan-shakai-eisei-1927:p0072_5",
+  "skip": "births only"
+ },
+ {
+  "t": "japan-shakai-eisei-1927:p0072_7",
+  "skip": "stillbirths only"
+ },
+ {
+  "t": "japan-shakai-eisei-1927:p0073_4",
+  "skip": "natural increase only"
+ },
+ {
+  "t": "japan-shakai-eisei-1927:p0074_2",
+  "skip": "age at marriage"
+ },
+ {
+  "t": "japan-shakai-eisei-1927:p0075_1",
+  "x": [
+   {
+    "pt": "region",
+    "in": "Japan",
+    "d": "1925-10-01",
+    "b": "census",
+    "rp": {
+     "0": "Japan proper"
+    },
+    "cols": [
+     {
+      "c": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-shakai-eisei-1927:p0075_2",
+  "skip": "increases and rates"
+ },
+ {
+  "t": "japan-shakai-eisei-1927:p0075_3",
+  "x": [
+   {
+    "pt": "region",
+    "in": "Japan",
+    "d": "1925-10-01",
+    "b": "census",
+    "rp": {
+     "0": "Japan proper"
+    },
+    "cols": [
+     {
+      "c": 1,
+      "m": "male"
+     },
+     {
+      "c": 2,
+      "m": "female"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-shakai-eisei-1927:p0075_4",
+  "x": [
+   {
+    "pt": "prefecture",
+    "in": "Japan",
+    "b": "census",
+    "rp": {
+     "0": "Japan proper"
+    },
+    "cols": [
+     {
+      "c": 1,
+      "d": "1925-10-01"
+     },
+     {
+      "c": 2,
+      "d": "1920-10-01"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-shakai-eisei-1927:p0076_1",
+  "x": [
+   {
+    "pt": "prefecture",
+    "in": "Japan",
+    "d": "1925-10-01",
+    "b": "census",
+    "rp": {
+     "0": "Japan proper"
+    },
+    "cols": [
+     {
+      "c": 1,
+      "m": "male"
+     },
+     {
+      "c": 2,
+      "m": "female"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-shakai-eisei-1927:p0077_1",
+  "skip": "densities only"
+ },
+ {
+  "t": "japan-shakai-eisei-1927:p0077_2",
+  "skip": "densities only"
+ },
+ {
+  "t": "japan-shakai-eisei-1927:p0078_1",
+  "x": [
+   {
+    "pt": "city",
+    "in": "Japan",
+    "b": "census",
+    "cols": [
+     {
+      "c": 1,
+      "d": "1925-10-01"
+     },
+     {
+      "c": 2,
+      "d": "1920-10-01"
+     },
+     {
+      "c": 3,
+      "d": "1920-10-01",
+      "n": "within the city limits of 1 Oct. 1925"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-shakai-eisei-1927:p0079_1",
+  "skip": "aggregate of large cities"
+ },
+ {
+  "t": "japan-shakai-eisei-1927:p0079_2",
+  "x": [
+   {
+    "pt": "city",
+    "in": "Japan",
+    "d": "1925-10-01",
+    "b": "census",
+    "rp": {
+     "0": "Japan proper",
+     "1": "-"
+    },
+    "cols": [
+     {
+      "c": 1,
+      "m": "male"
+     },
+     {
+      "c": 2,
+      "m": "female"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-shakai-eisei-1927:p0079_3",
+  "x": [
+   {
+    "rows": "cells",
+    "b": "census",
+    "cells": [
+     {
+      "r": 0,
+      "c": 1,
+      "p": "Japan proper",
+      "d": "1925-10-01"
+     },
+     {
+      "r": 0,
+      "c": 2,
+      "p": "Japan proper",
+      "d": "1920-10-01"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-shakai-eisei-1927:p0126_1",
+  "skip": "occupations sample"
+ },
+ {
+  "t": "japan-shakai-eisei-1927:p0159_2",
+  "skip": "relief households only"
+ }
+]
