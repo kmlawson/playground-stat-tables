@@ -1815,7 +1815,7 @@ SERIES["korea-annual"] = {"name": "Annual Report on Reforms and Progress / Admin
 
 _JT = ["japan-tokei-1930", "japan-tokei-1935", "japan-tokei-1938", "japan-tokei-1940"]
 _jt = lambda z, a, b, c: {k: v for k, v in zip(_JT, (z, a, b, c)) if v}
-SERIES["japan-tokei"] = {"name": "大日本帝國統計年鑑 (Statistical Yearbook of the Empire of Japan)", "books": _JT, "topics": {
+SERIES["japan-tokei"] = {"name": "日本帝國統計年鑑 (Statistical Yearbook of the Empire of Japan)", "books": _JT, "topics": {
     "Weights, measures and currency": _jt(None, ["度量衡比較及合數", "貨幣純分比價及爲替相場"], ["度量衡比較及合數", "貨幣純分比價及爲替相場"], ["度量衡比較、合數及略算法"]),
     "Land and climate": _jt(["1 土地及氣象"], ["1 土地及氣象"], ["1 土地"], ["1 土地"]),
     "Population": _jt(["2 人口"], ["2 人口"], ["2 人口"], ["2 人口"]),
