@@ -29,7 +29,7 @@ THEMED = [
  ('Religion, missions and folk belief', r'^korea-ruiji-|^korea-fugeki-|^china-mission-|^china-christian-'),
  ('Reading and libraries', r'^japan-dokusho-|^japan-yomimono-'),
  ('Directories and who\'s who', r'^japan-directory-|^manchukuo-directory-|^manchuria-jinmeiroku-|^japan-tokyo-trade-'),
- ('Colonial rule and politics', r'^taiwan-teikokushugi-|^korea-case-of-korea-|^taiwan-aborigines-|^japan-press-politics-|^korea-modern-korea-'),
+ ('Colonial rule and politics', r'^korea-shokumin-|^taiwan-teikokushugi-|^korea-case-of-korea-|^taiwan-aborigines-|^japan-press-politics-|^korea-modern-korea-'),
 ]
 TYPES = [('official', 'Government statistical handbooks and reports'), ('yearbook', 'Year books and other multi-theme collections'),
          ('themed', 'Books on particular subjects')]
