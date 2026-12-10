@@ -3890,6 +3890,16 @@ SERIES_NAMES = {"korea-tokei": "統監府・朝鮮總督府統計年報 (Statist
 
 
 BOOK_TYPES = json.load(open(os.path.join(SCRIPTS, "book_types.json"))) if os.path.exists(os.path.join(SCRIPTS, "book_types.json")) else {"types": [], "sections": {}, "books": {}}   # home page Type view (build/types/make_types.py)
+# a book added to BOOKS without rerunning make_types.py would be missing from its Type group (japan-tokei-1936, user
+# 2026-12-10): regenerate book_types.json here whenever a book has no entry, so the Type view never lags BOOKS
+if any(b["slug"] not in BOOK_TYPES["books"] for b in BOOKS):
+    import subprocess
+    _miss = [b["slug"] for b in BOOKS if b["slug"] not in BOOK_TYPES["books"]]
+    print("book types: regenerating for", ", ".join(_miss))
+    subprocess.run([sys.executable, os.path.join(SCRIPTS, "types", "make_types.py")], check=True, stdout=subprocess.DEVNULL)
+    BOOK_TYPES = json.load(open(os.path.join(SCRIPTS, "book_types.json")))
+    _still = [b["slug"] for b in BOOKS if b["slug"] not in BOOK_TYPES["books"]]
+    if _still: sys.exit(f"book types: no Type-view entry for {', '.join(_still)} — add a rule in build/types/make_types.py")
 
 
 def series_map():

@@ -11,6 +11,7 @@ Run after build_site.py and before committing a new book. Exits 1 if any book fa
   3. Grouping (a WARNING, not a failure): tables are grouped by chapter, not by every sub-section. Warns when there are more than 8
      groups and more than one group for every 3 tables, or when more than half the groups hold a single
      table: use the top-level chapters of the printed contents as `chapter` instead.
+  4. Type view: the book has an entry in build/book_types.json (else it is missing from its group on the home page).
 """
 
 import glob
@@ -50,6 +51,9 @@ def check(slug, B):
     b = B.get(slug)
     if not b:
         return [f"{slug}: not in BOOKS"], []
+    bt_f = os.path.join(HERE, "build", "book_types.json")
+    if slug not in (json.load(open(bt_f)).get("books", {}) if os.path.exists(bt_f) else {}):
+        bad.append("no Type-view entry in build/book_types.json (run build/types/make_types.py, then rebuild)")
     toc_f = os.path.join(HERE, "data", f"{slug}-toc.json")
     toc = json.load(open(toc_f, encoding="utf-8")) if os.path.exists(toc_f) else []
     if not toc:
