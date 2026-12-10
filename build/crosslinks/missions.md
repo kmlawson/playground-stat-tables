@@ -175,3 +175,4 @@ TKQ2 | done | japan-tokei 1936 added: commerce-and-banking, justice, population
 TKQ3 | done | japan-tokei 1936 added: education-shrines-and-religion, public-finance, social-work-and-welfare
 TKQ4 | done | japan-tokei 1936 added: elections-officials-military-honours-and-pensions, land-and-climate, labour
 TKQ5 | done | japan-tokei 1936 added: foreign-trade, mining-and-industry, transport-and-communications, international-tables
+TS5 | done | japan-toshi 1938 added (update mode, 2026-12-09, by the book agent from the listings): all 21 japan-toshi listings; new topic Foreign cities (1938, 1941) in topicmaps/japan-toshi.json
