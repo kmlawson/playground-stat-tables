@@ -170,3 +170,8 @@ TKP2 | done | japan-tokei 1937 + 1939 added: commerce-and-banking, justice, popu
 TKP3 | done | japan-tokei 1937 + 1939 added: education-shrines-and-religion, public-finance, social-work-and-welfare
 TKP4 | done | japan-tokei 1937 + 1939 added: elections-officials-military-honours-and-pensions, land-and-climate, labour
 TKP5 | done | japan-tokei 1937 + 1939 added: foreign-trade, mining-and-industry, transport-and-communications, international-tables (1939/p0051_1 typo → p0053_1 fixed by hand). 434/448 (1937) and 446/457 (1939) tables linked.
+TKQ1 | done | japan-tokei 1936 added (update mode, 2026-12-10): agriculture-forestry-and-fisheries, police-public-health-and-disasters, weights-measures-and-currency
+TKQ2 | done | japan-tokei 1936 added: commerce-and-banking, justice, population
+TKQ3 | done | japan-tokei 1936 added: education-shrines-and-religion, public-finance, social-work-and-welfare
+TKQ4 | done | japan-tokei 1936 added: elections-officials-military-honours-and-pensions, land-and-climate, labour
+TKQ5 | done | japan-tokei 1936 added: foreign-trade, mining-and-industry, transport-and-communications, international-tables

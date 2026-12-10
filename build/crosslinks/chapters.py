@@ -1894,6 +1894,14 @@ for _new, _map in (("japan-tokei-1937", _JT37), ("japan-tokei-1939", _JT39)):
         _t = SERIES["japan-tokei"]["topics"][_k]
         _o = [x for x in _b if x in _t or x == _new]
         SERIES["japan-tokei"]["topics"][_k] = {x: (_v if x == _new else _t[x]) for x in _o}
+# 1936 (第五十五回), added 2026-12-10; chapters as 1937, but 1 is named 土地及氣象 (its 摘要表 has no topic of its own)
+_JT36 = dict(_JT37, **{"Weights, measures and currency": ["貨幣純分比價及爲替相場"], "Land and climate": ["1 土地及氣象"],
+                       "Police, public health and disasters": ["11 警察、衞生及災害"]})
+_b.insert(_b.index("japan-tokei-1937"), "japan-tokei-1936")
+for _k, _v in _JT36.items():
+    _t = SERIES["japan-tokei"]["topics"][_k]
+    _o = [x for x in _b if x in _t or x == "japan-tokei-1936"]
+    SERIES["japan-tokei"]["topics"][_k] = {x: (_v if x == "japan-tokei-1936" else _t[x]) for x in _o}
 
 
 _NY = ["nanyo-tokei-1932", "nanyo-tokei-1933", "nanyo-tokei-1934", "nanyo-tokei-1935", "nanyo-tokei-1936", "nanyo-tokei-1937",
