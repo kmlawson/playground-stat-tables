@@ -2210,7 +2210,9 @@ SERIES["korea-binran"] = {"name": "統計便覽 (Pocket Statistical Handbook of 
 
 # 殖民統計 (Oriental Development Company, reports on its Japanese settlers in Korea, 第2報 1912 …), 2026-12-10. One topic
 # that takes every chapter; with one edition so far, its families link the same table given for one year, cumulated
-# and compared between rounds of emigrants (第四表/第十六表 etc.).
+# and compared between rounds of emigrants (第四表/第十六表 etc.). 第3報 1914 added 2026-12-10 (families link the same
+# table across the two editions).
 SERIES["korea-shokumin"] = {"name": "殖民統計 (Colonisation Statistics of the Oriental Development Company)",
-  "books": ["korea-shokumin-1912"],
-  "topics": {"All tables": {"korea-shokumin-1912": ["1 移住申込", "2 移住承認", "4 移住地", "5 貸附地面積", "6 貸附地價格", "9 移住費", "10 統計表", "附錄"]}}}
+  "books": ["korea-shokumin-1912", "korea-shokumin-1914"],
+  "topics": {"All tables": {"korea-shokumin-1912": ["1 移住申込", "2 移住承認", "4 移住地", "5 貸附地面積", "6 貸附地價格", "9 移住費", "10 統計表", "附錄"],
+                            "korea-shokumin-1914": ["1 移住申込", "2 移住承認", "3 移住地", "4 移住民", "5 割當地面積", "6 割當地價格", "9 移住費貸付", "10 移民ニ關スル諸施設", "統計表", "附錄"]}}}
