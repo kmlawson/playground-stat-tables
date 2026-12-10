@@ -2228,15 +2228,16 @@ SERIES["korea-shokumin"] = {"name": "殖民統計 (Colonisation Statistics of th
                             "korea-shokumin-1920": ["一 移住申込及處理", "二 移住民", "三 移住民讓渡地", "四 移住費貸付金"]}}}
 
 # 日本社會衛生年鑑 (Japan Social Hygiene Yearbook, Institute for Science of Labour), 2026-12-10. Editions 昭和2年版 1927,
-# 昭和7年版 1932 (第11冊), 昭和13年版 1938 (第17冊), 昭和14年版 1939 (第18冊) and 昭和15年版 1940 (第19冊); later 1931,
-# 1933–1935 editions (japan-shakai-eisei-YYYY) join this series. The 1927 and 1932 tables are small unnumbered tables
-# inside the abstracts of the literature review (1927 第四章, 1932 第五章); 1938 and 1939 add a long appendix of official
-# statistics (附錄 參考資料), which 1940 prints as its 第6章 統計資料. One topic takes every chapter; families in
-# families/japan-shakai-eisei--all-tables.json (matched in new-series mode when 1938 was added, update mode for 1939,
-# 1940 and 1932).
+# 昭和6年版 1931 (第10冊), 昭和7年版 1932 (第11冊), 昭和13年版 1938 (第17冊), 昭和14年版 1939 (第18冊) and 昭和15年版 1940
+# (第19冊); later 1933–1935 editions (japan-shakai-eisei-YYYY) join this series. The 1927, 1931 and 1932 tables are small
+# unnumbered tables inside the abstracts of the literature review (1927 第四章, 1931 and 1932 第五章; 1931 also has one
+# vote table in 第三章); 1938 and 1939 add a long appendix of official statistics (附錄 參考資料), which 1940 prints as its
+# 第6章 統計資料. One topic takes every chapter; families in families/japan-shakai-eisei--all-tables.json (matched in
+# new-series mode when 1938 was added, update mode for 1939, 1940, 1932 and 1931).
 SERIES["japan-shakai-eisei"] = {"name": "日本社會衛生年鑑 (Japan Social Hygiene Yearbook)",
-  "books": ["japan-shakai-eisei-1927", "japan-shakai-eisei-1932", "japan-shakai-eisei-1938", "japan-shakai-eisei-1939", "japan-shakai-eisei-1940"],
+  "books": ["japan-shakai-eisei-1927", "japan-shakai-eisei-1931", "japan-shakai-eisei-1932", "japan-shakai-eisei-1938", "japan-shakai-eisei-1939", "japan-shakai-eisei-1940"],
   "topics": {"All tables": {"japan-shakai-eisei-1927": ["第二章 公布されたる重なる法令", "第三章 社會衛生に關する諸種の會議及會合", "第四章 社會衛生學に關する諸文獻の抄錄"],
+                            "japan-shakai-eisei-1931": ["第三章 社會衞生に關する諸種の會議及會合", "第五章 社會衞生に關する文獻の抄錄"],
                             "japan-shakai-eisei-1932": ["第五章 社會衞生に關する文獻の抄錄"],
                             "japan-shakai-eisei-1938": ["第二章 公布されたる重なる法令", "第四章 社會衞生に關する諸文獻", "附錄 參考資料"],
                             "japan-shakai-eisei-1939": ["第4章 社會衞生に關する諸文獻", "附錄 參考資料"],
