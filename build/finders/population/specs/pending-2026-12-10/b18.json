@@ -1,0 +1,474 @@
+[
+ {
+  "t": "japan-shakai-eisei-1935:p0087_1",
+  "x": [
+   {
+    "pt": "prefecture",
+    "in": "Japan",
+    "d": "1934-10-01",
+    "b": "estimate",
+    "n": "Cabinet Statistics Bureau estimate",
+    "rp": {
+     "47": "Japan proper",
+     "48": "-",
+     "49": "-"
+    },
+    "cols": [
+     {
+      "c": 1
+     },
+     {
+      "c": 2,
+      "m": "male"
+     },
+     {
+      "c": 3,
+      "m": "female"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-shakai-eisei-1935:p0087_2",
+  "x": [
+   {
+    "rows": "cells",
+    "d": "1933-12-31",
+    "b": "resident",
+    "cells": [
+     {
+      "r": 0,
+      "c": 1,
+      "p": "Taiwan"
+     },
+     {
+      "r": 0,
+      "c": 2,
+      "p": "Taiwan",
+      "m": "male"
+     },
+     {
+      "r": 0,
+      "c": 3,
+      "p": "Taiwan",
+      "m": "female"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "p": "Taiwan",
+      "g": "taiwanese"
+     },
+     {
+      "r": 1,
+      "c": 2,
+      "p": "Taiwan",
+      "g": "taiwanese",
+      "m": "male"
+     },
+     {
+      "r": 1,
+      "c": 3,
+      "p": "Taiwan",
+      "g": "taiwanese",
+      "m": "female"
+     },
+     {
+      "r": 7,
+      "c": 1,
+      "p": "Taiwan",
+      "g": "japanese"
+     },
+     {
+      "r": 7,
+      "c": 2,
+      "p": "Taiwan",
+      "g": "japanese",
+      "m": "male"
+     },
+     {
+      "r": 7,
+      "c": 3,
+      "p": "Taiwan",
+      "g": "japanese",
+      "m": "female"
+     },
+     {
+      "r": 8,
+      "c": 1,
+      "p": "Taiwan",
+      "g": "korean"
+     },
+     {
+      "r": 8,
+      "c": 2,
+      "p": "Taiwan",
+      "g": "korean",
+      "m": "male"
+     },
+     {
+      "r": 8,
+      "c": 3,
+      "p": "Taiwan",
+      "g": "korean",
+      "m": "female"
+     },
+     {
+      "r": 9,
+      "c": 1,
+      "p": "Taiwan",
+      "g": "foreign"
+     },
+     {
+      "r": 9,
+      "c": 2,
+      "p": "Taiwan",
+      "g": "foreign",
+      "m": "male"
+     },
+     {
+      "r": 9,
+      "c": 3,
+      "p": "Taiwan",
+      "g": "foreign",
+      "m": "female"
+     },
+     {
+      "r": 10,
+      "c": 1,
+      "p": "Taiwan",
+      "g": "chinese"
+     },
+     {
+      "r": 10,
+      "c": 2,
+      "p": "Taiwan",
+      "g": "chinese",
+      "m": "male"
+     },
+     {
+      "r": 10,
+      "c": 3,
+      "p": "Taiwan",
+      "g": "chinese",
+      "m": "female"
+     }
+    ],
+    "n": "Taiwanese include Han and aborigines"
+   }
+  ]
+ },
+ {
+  "t": "japan-shakai-eisei-1935:p0088_1",
+  "x": [
+   {
+    "rows": "dates",
+    "p": "Karafuto",
+    "b": "resident",
+    "only": [
+     0,
+     1,
+     8,
+     9,
+     10
+    ],
+    "rd": {
+     "0": "1910",
+     "1": "1915",
+     "8": "1931",
+     "9": "1932",
+     "10": "1933"
+    },
+    "cols": [
+     {
+      "c": 2
+     },
+     {
+      "c": 3,
+      "m": "male"
+     },
+     {
+      "c": 4,
+      "m": "female"
+     },
+     {
+      "c": 1,
+      "m": "households"
+     }
+    ]
+   },
+   {
+    "rows": "dates",
+    "p": "Karafuto",
+    "b": "census",
+    "only": [
+     2,
+     4,
+     6
+    ],
+    "rd": {
+     "2": "1920-10-01",
+     "4": "1925-10-01",
+     "6": "1930-10-01"
+    },
+    "cols": [
+     {
+      "c": 2
+     },
+     {
+      "c": 3,
+      "m": "male"
+     },
+     {
+      "c": 4,
+      "m": "female"
+     },
+     {
+      "c": 1,
+      "m": "households"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-shakai-eisei-1935:p0088_2",
+  "skip": "vital events only"
+ },
+ {
+  "t": "japan-shakai-eisei-1935:p0088_3",
+  "x": [
+   {
+    "part": 0,
+    "rows": "dates",
+    "b": "resident",
+    "rd": {
+     "0": "1933-12-31",
+     "1": "1932-12-31"
+    },
+    "n": "Kwantung Government jurisdiction",
+    "cols": [
+     {
+      "c": 3,
+      "p": "Kwantung Leased Territory and South Manchuria Railway Zone",
+      "g": "japanese"
+     },
+     {
+      "c": 1,
+      "p": "Kwantung Leased Territory and South Manchuria Railway Zone",
+      "g": "japanese",
+      "m": "male"
+     },
+     {
+      "c": 2,
+      "p": "Kwantung Leased Territory and South Manchuria Railway Zone",
+      "g": "japanese",
+      "m": "female"
+     },
+     {
+      "c": 6,
+      "p": "Kwantung Leased Territory and South Manchuria Railway Zone",
+      "g": "korean"
+     },
+     {
+      "c": 4,
+      "p": "Kwantung Leased Territory and South Manchuria Railway Zone",
+      "g": "korean",
+      "m": "male"
+     },
+     {
+      "c": 5,
+      "p": "Kwantung Leased Territory and South Manchuria Railway Zone",
+      "g": "korean",
+      "m": "female"
+     },
+     {
+      "c": 9,
+      "p": "Kwantung Leased Territory and South Manchuria Railway Zone",
+      "g": "chinese",
+      "n": "printed 滿洲人"
+     },
+     {
+      "c": 7,
+      "p": "Kwantung Leased Territory and South Manchuria Railway Zone",
+      "g": "chinese",
+      "m": "male",
+      "n": "printed 滿洲人"
+     },
+     {
+      "c": 8,
+      "p": "Kwantung Leased Territory and South Manchuria Railway Zone",
+      "g": "chinese",
+      "m": "female",
+      "n": "printed 滿洲人"
+     }
+    ]
+   },
+   {
+    "part": 1,
+    "rows": "dates",
+    "b": "resident",
+    "rd": {
+     "0": "1933-12-31",
+     "1": "1932-12-31"
+    },
+    "n": "Kwantung Government jurisdiction",
+    "cols": [
+     {
+      "c": 3,
+      "p": "Kwantung Leased Territory and South Manchuria Railway Zone",
+      "g": "foreign"
+     },
+     {
+      "c": 1,
+      "p": "Kwantung Leased Territory and South Manchuria Railway Zone",
+      "g": "foreign",
+      "m": "male"
+     },
+     {
+      "c": 2,
+      "p": "Kwantung Leased Territory and South Manchuria Railway Zone",
+      "g": "foreign",
+      "m": "female"
+     },
+     {
+      "c": 6,
+      "p": "Kwantung Leased Territory"
+     },
+     {
+      "c": 4,
+      "p": "Kwantung Leased Territory",
+      "m": "male"
+     },
+     {
+      "c": 5,
+      "p": "Kwantung Leased Territory",
+      "m": "female"
+     },
+     {
+      "c": 9,
+      "p": "South Manchuria Railway Zone"
+     },
+     {
+      "c": 7,
+      "p": "South Manchuria Railway Zone",
+      "m": "male"
+     },
+     {
+      "c": 8,
+      "p": "South Manchuria Railway Zone",
+      "m": "female"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-shakai-eisei-1935:p0096_1",
+  "skip": "Japanese abroad, no place"
+ },
+ {
+  "t": "japan-shakai-eisei-1935:p0096_2",
+  "x": [
+   {
+    "pt": "country",
+    "in": "World",
+    "g": "japanese",
+    "b": "survey",
+    "n": "Japanese residents abroad, Foreign Ministry consular survey",
+    "rp": {
+     "0": "-",
+     "1": "United States",
+     "2": "Hawaii",
+     "3": "Canada",
+     "4": "Brazil",
+     "5": "Peru",
+     "6": "-",
+     "7": "-",
+     "8": "-",
+     "9": "-",
+     "10": "-",
+     "11": "Europe",
+     "12": "Australia",
+     "13": "Africa"
+    },
+    "cols": [
+     {
+      "c": 1,
+      "d": "1933-10-01"
+     },
+     {
+      "c": 2,
+      "d": "1932-10-01"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-shakai-eisei-1935:p0096_3",
+  "x": [
+   {
+    "rows": "cells",
+    "d": "1933-12-31",
+    "b": "survey",
+    "n": "Foreign Ministry count of Japanese subjects",
+    "cells": [
+     {
+      "r": 0,
+      "c": 1,
+      "p": "Manchukuo",
+      "g": "japanese"
+     },
+     {
+      "r": 0,
+      "c": 2,
+      "p": "Manchukuo",
+      "g": "korean"
+     },
+     {
+      "r": 0,
+      "c": 3,
+      "p": "Manchukuo",
+      "g": "taiwanese"
+     }
+    ]
+   },
+   {
+    "rows": "cells",
+    "d": "1933-12-31",
+    "b": "survey",
+    "n": "Foreign Ministry count of Japanese subjects; including Hong Kong and Macao",
+    "cells": [
+     {
+      "r": 1,
+      "c": 1,
+      "p": "China",
+      "g": "japanese"
+     },
+     {
+      "r": 1,
+      "c": 2,
+      "p": "China",
+      "g": "korean"
+     },
+     {
+      "r": 1,
+      "c": 3,
+      "p": "China",
+      "g": "taiwanese"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-shakai-eisei-1935:p0097_2",
+  "skip": "migrants to Hokkaido"
+ },
+ {
+  "t": "japan-shakai-eisei-1935:p0097_3",
+  "skip": "migrants to Hokkaido"
+ }
+]
