@@ -2214,10 +2214,13 @@ SERIES["korea-binran"] = {"name": "統計便覽 (Pocket Statistical Handbook of 
 # table across the two editions). 第4報 1915 added 2026-12-10 (families link the same table across the three editions).
 # 第5報 1916 added 2026-12-10 (families link the same table across the four editions).
 # 第6報 1917 added 2026-12-10 (families link the same table across the five editions).
+# 第7報 and 第8報, bound together in one volume (1919), added 2026-12-10 as one book korea-shokumin-1919: its chapters
+# 殖民統計第七報 / 殖民統計第八報 hold the two reports; each report's tables join the families of their counterparts.
 SERIES["korea-shokumin"] = {"name": "殖民統計 (Colonisation Statistics of the Oriental Development Company)",
-  "books": ["korea-shokumin-1912", "korea-shokumin-1914", "korea-shokumin-1915", "korea-shokumin-1916", "korea-shokumin-1917"],
+  "books": ["korea-shokumin-1912", "korea-shokumin-1914", "korea-shokumin-1915", "korea-shokumin-1916", "korea-shokumin-1917", "korea-shokumin-1919"],
   "topics": {"All tables": {"korea-shokumin-1912": ["1 移住申込", "2 移住承認", "4 移住地", "5 貸附地面積", "6 貸附地價格", "9 移住費", "10 統計表", "附錄"],
                             "korea-shokumin-1914": ["1 移住申込", "2 移住承認", "3 移住地", "4 移住民", "5 割當地面積", "6 割當地價格", "9 移住費貸付", "10 移民ニ關スル諸施設", "統計表", "附錄"],
                             "korea-shokumin-1915": ["2 移住申込", "3 移住承認", "4 移住地", "5 移住民", "6 割當地面積", "7 割當地價格", "10 移住費貸付", "11 移住民ノ保護", "統計表", "附錄"],
                             "korea-shokumin-1916": ["2 移住申込", "3 移住承認", "4 移住地", "5 移住民", "7 割當地價格", "10 移住費", "11 移住民保護", "統計表", "附錄"],
-                            "korea-shokumin-1917": ["2 移住申込", "3 移住承認", "4 移住地", "5 移住民", "6 割當地面積", "7 割當地價格", "9 公課", "10 移住費貸付金", "11 移住民保護", "12 統計表", "附錄"]}}}
+                            "korea-shokumin-1917": ["2 移住申込", "3 移住承認", "4 移住地", "5 移住民", "6 割當地面積", "7 割當地價格", "9 公課", "10 移住費貸付金", "11 移住民保護", "12 統計表", "附錄"],
+                            "korea-shokumin-1919": ["圖表", "殖民統計第七報", "殖民統計第八報"]}}}
