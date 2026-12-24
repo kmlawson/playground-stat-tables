@@ -12,3 +12,8 @@ format, report and the checklist before you stop) first; this file only narrows 
    the image and only add what is missing; say so in its notes.
 4. Your report is `reports/<your mission id>.md`; name crops `crops/<mission id>_*` and keep helper scripts in
    `crops/<mission id>/`.
+5. **Read the result of every command.** A hook on this machine blocks a WHOLE command that contains bare `sed`, `grep`, `cp`
+   or `mv` ("PreToolUse:Bash hook error"): nothing in it has run, not even the part that writes your table. Use `gsed`,
+   `ggrep`, `/bin/cp -f`, and send the blocked command again in full. A correction you mention in a note must be in the cell too.
+6. **Last step before you hand back:** `python3 validate.py; ls -l tables/pNNNN_*` for each of your pages. Every table in your
+   report must be in that list; `validate.py` also names files that a report mentions but that do not exist.

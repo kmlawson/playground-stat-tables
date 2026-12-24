@@ -28,10 +28,12 @@ ADDED = json.load(open(os.path.join(SITE, 'build', 'added_dates.json')))
 PRICE = {
     'claude-opus-5-5':   dict(i=4.0, o=20.0, cr=0.20, w5=5.0, w1=8.0),
     'claude-sonnet-5-5': dict(i=2.0, o=10.0, cr=0.20, w5=2.5, w1=4.0),
+    'claude-opus-5-6':   dict(i=4.0, o=20.0, cr=0.20, w5=5.0, w1=8.0),
+    'claude-sonnet-5-6': dict(i=2.0, o=10.0, cr=0.10, w5=2.5, w1=4.0),
     'claude-haiku-5-5':  dict(i=0.10, o=0.50, cr=0.01, w5=0.125, w1=0.20),   # requests with prompts <= 100K tokens
     'claude-haiku-5-5+': dict(i=0.50, o=2.50, cr=0.05, w5=0.625, w1=1.00),   # requests with longer prompts
 }
-LABEL = {'claude-opus-5-5': 'Opus', 'claude-sonnet-5-5': 'Sonnet', 'claude-haiku-5-5': 'Haiku'}
+LABEL = {'claude-opus-5-6': 'Opus 5.6', 'claude-sonnet-5-6': 'Sonnet 5.6', 'claude-opus-5-5': 'Opus', 'claude-sonnet-5-5': 'Sonnet', 'claude-haiku-5-5': 'Haiku'}
 
 def cost(model, t):          # t = [input, write5m, write1h, cache_read, output]
     if model == 'claude-haiku-5-5' and t[0] + t[1] + t[2] + t[3] > 100_000: model += '+'

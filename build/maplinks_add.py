@@ -48,6 +48,39 @@ def place(label):
     return pid
 
 
+DITTO = re.compile(r"^([\u4e00-\u9fff]{2,4})[〃″]$")
+
+
+def places(labels):
+    """place() for a whole column. "岩手〃" under 靑森縣 repeats the suffix above it: read as the prefecture when that suffix
+    is 縣 or 府, or when the row above is 北海道 (the list starts "北海道, 靑森〃"); under 市 (a table of cities) or 區 it
+    stays unmatched. The ids found this way end up in row_ids."""
+    out, last = [], ""
+    for lab in labels:
+        t = re.sub(r"\s+", "", str(lab if lab is not None else ""))
+        m = DITTO.match(t)
+        if m and last == "道":
+            out.append(place(m.group(1) + "縣"))
+            continue
+        if m:
+            out.append(place(m.group(1) + last) or place(m.group(1)) if last and last in "縣府" else None)
+            continue
+        if t and t[-1] in "縣県府市區区":
+            last = {"県": "縣", "区": "區"}.get(t[-1], t[-1])
+        elif t == "北海道":
+            last = "道"
+        out.append(place(lab) if lab is not None else None)
+    return out
+
+
+def pins(t, pi, lc):
+    """{"row_ids": …} for the ditto rows of a second piece ("also"), which the link's own matcher cannot read; or {}."""
+    labs = [r[lc] if len(r) > lc else None for r in t["parts"][pi]["rows"]]
+    ids = {str(ri): i for ri, (lab, i) in enumerate(zip(labs, places(labs)))
+           if i and i.isdigit() and DITTO.match(re.sub(r"\s+", "", str(lab)))}
+    return {"row_ids": ids} if ids else {}
+
+
 def load_families():
     fam = {}
     for f in glob.glob(os.path.join(HERE, "crosslinks", "families", "*.json")):
@@ -103,7 +136,7 @@ def entry(book, tid):
     best = None
     for pi, p in enumerate(t.get("parts") or []):
         for lc in (0, 1):
-            ids = [place(r[lc]) if len(r) > lc else None for r in p["rows"]]
+            ids = places([r[lc] if len(r) > lc else None for r in p["rows"]])
             n = len({i for i in ids if i and i.isdigit()})
             if n >= MIN_PREF and (best is None or n > best[2]):
                 best = (pi, lc, n, ids)
@@ -124,7 +157,7 @@ def entry_for(book, tid, t, pi, lc, n, only=None, pairs=False):
     p = t["parts"][pi]
     if re.search(r"\bcit(y|ies)\b|市", str(p["columns"][lc]), re.I):
         return None, "a table of cities (its names overlap the prefectures'); the map link sends prefectures only"
-    ids = [place(r[lc]) if len(r) > lc else None for r in p["rows"]]
+    ids = places([r[lc] if len(r) > lc else None for r in p["rows"]])
     from collections import Counter
     rep = Counter(i for i in ids if i)
     ids = [None if i and not i.isdigit() and rep[i] > 1 else i for i in ids]   # 朝鮮 — 小學校 / 普通學校: sub-rows, not the colony
@@ -372,7 +405,7 @@ def prefs(t):
     out = []
     for pi, p in enumerate(t.get("parts") or []):
         for lc in (0, 1):
-            ids = {place(r[lc]) for r in p["rows"] if len(r) > lc} - {None}
+            ids = set(places([r[lc] for r in p["rows"] if len(r) > lc])) - {None}
             ids = {i for i in ids if i.isdigit()}
             if ids:
                 out.append((pi, lc, ids, len(p["columns"])))
@@ -386,15 +419,15 @@ def joined(book, tid, t):
         return None, "a table of cities, districts or ports, not prefectures"   # their names overlap
     for pi, p in enumerate(t.get("parts") or []):   # two blocks printed side by side in one part
         nc = len(p["columns"])
-        L = [c for c in range(nc) if len({place(r[c]) for r in p["rows"] if len(r) > c} - {None}) >= 5]
+        L = [c for c in range(nc) if len(set(places([r[c] for r in p["rows"] if len(r) > c])) - {None}) >= 5]
         w = L[1] - L[0] if len(L) >= 2 else 0
         if len(L) >= 2 and all(L[k + 1] - L[k] == w for k in range(len(L) - 1)) and nc - L[-1] == w:
-            sets = [{place(r[c]) for r in p["rows"] if len(r) > c} - {None} for c in L]
+            sets = [set(places([r[c] for r in p["rows"] if len(r) > c])) - {None} for c in L]
             u = set().union(*sets)
             if len({x for x in u if x.isdigit()}) >= MIN_PREF:
                 e, why = entry_for(book, tid, t, pi, L[0], len(u), list(range(L[0] + 1, L[1])))
                 if e:
-                    e["also"] = [{"table": tid, "part": pi, "label_col": c, "columns": [j + (c - L[0]) for j in e["columns"]]}
+                    e["also"] = [{"table": tid, "part": pi, "label_col": c, "columns": [j + (c - L[0]) for j in e["columns"]], **pins(t, pi, c)}
                                  for c in L[1:]]
                     return e, why + f"; {len(L)} blocks side by side ({' + '.join(str(len(x)) for x in sets)} prefectures)"
     P = prefs(t)                                       # one table stored as several parts
@@ -404,7 +437,7 @@ def joined(book, tid, t):
         if rest and len(u) >= MIN_PREF:
             e, why = entry_for(book, tid, t, pi, lc, len(u))
             if e:
-                e["also"] = [{"table": tid, "part": qi, "label_col": qlc} for qi, qlc, _ in rest]
+                e["also"] = [{"table": tid, "part": qi, "label_col": qlc, **pins(t, qi, qlc)} for qi, qlc, _ in rest]
                 return e, why + f"; parts {[pi] + [q for q, _, _ in rest]} of one table"
         break
     order = list(_books[book])
@@ -420,7 +453,7 @@ def joined(book, tid, t):
                 if nc == onc and len(a | b) >= MIN_PREF and len(a) >= 5:
                     e, why = entry_for(book, tid, t, pi, lc, len(a | b))
                     if e:
-                        e["also"] = [{"table": order[j], "part": opi, "label_col": olc}]
+                        e["also"] = [{"table": order[j], "part": opi, "label_col": olc, **pins(o, opi, olc)}]
                         return e, why + f"; joined with {order[j]} ({len(a)} + {len(b)} prefectures)"
     return None, "no part names 30 prefectures down a column, and no neighbouring half to join"
 

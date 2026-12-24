@@ -67,7 +67,7 @@ def number(cell, mult=1):
     s = unicodedata.normalize("NFKC", str(cell)).strip()
     if not s or "[?]" in s or "?" in s:
         return None
-    s = re.sub(r"^[*†‡§¶#a-d()（）\s]+(?=\d)|(?<=\d)[*†‡§¶#()（）\s]+[a-d]?$", "", s)
+    s = re.sub(r"^(?:[*†‡§¶#a-d()（）\s]|(?<=\()[A-H](?=[)\s]))+(?=\d)|(?<=\d)[*†‡§¶#()（）\s]+[a-d]?$", "", s)
     s = re.sub(r"(?<=\d)\s+(?=\d{3}\b)", ",", s)          # "56 312 256"
     s = s.replace("，", ",").replace("·", ".")
     if mult == 1 and "." in s and re.match(r"^\d{1,3}(?:[.,]\d{3})+$", s):

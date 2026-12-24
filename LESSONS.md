@@ -219,3 +219,12 @@ wrong and what to do about it. Add a line when a book teaches something new.
   `work/batches/pending-<date>/b01.txt`, but `specs/pending-<date>/` may already hold `b01.json` … from an earlier run
   that day. A spec agent told to write `b01.json` overwrote 16 specs of another book. Always give the spec agent the next
   FREE `bNN.json` (list the folder first).
+- **Blocked commands reported as done** (2026-12-24): the shell hook blocks a whole command that contains bare `sed`/`grep`/`cp`/`mv`.
+  Two mission agents of 日本帝國統計年鑑 1932 put `grep` behind the script that writes the table, re-ran only the rest, and reported
+  tables 11 and 222 as written. Found by counting table numbers against the contents. `build/example/MISSION.md` (points 5, 6)
+  and `_pipeline/tokei/validate.py` (files a report names but that are missing) now guard against it; always compare the table
+  numbers with the contents before anything else, and add up joined tables: nine rows at a page foot were left out of table 140.
+- **Place names that never match** (2026-12-24): `finderlib.resolve` looks a label up after NFKC, so a key in `aliases.json` with
+  full-width brackets (`品川町（東京府）`) is dead: write `品川町(東京府)`. 130 such keys of the 1931/1932 yearbooks were converted. After
+  adding names, call `finderlib.resolve(label, "town", "Japan")` on a few, and check that same-named towns land in their own
+  prefecture (長崎町, 高田町, 平塚町 near Tokyo had gone to Nagasaki, Takada and Hiratsuka cities).

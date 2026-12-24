@@ -1902,6 +1902,54 @@ for _k, _v in _JT36.items():
     _t = SERIES["japan-tokei"]["topics"][_k]
     _o = [x for x in _b if x in _t or x == "japan-tokei-1936"]
     SERIES["japan-tokei"]["topics"][_k] = {x: (_v if x == "japan-tokei-1936" else _t[x]) for x in _o}
+# 1931 (第五十回), added 2026-12-24; chapters as 1930 (its 摘要表 has no topic of its own)
+_JT31 = {"Land and climate": ["1 土地及氣象"], "Population": ["2 人口"], "Agriculture, forestry and fisheries": ["3 農林及水産"],
+         "Mining and industry": ["4 鑛業及工業"], "Commerce and banking": ["5 商業及金融"], "Foreign trade": ["6 貿易"],
+         "Transport and communications": ["7 交通"], "Social work and welfare": ["8 社會事業"], "Labour": ["9 勞働"],
+         "Education, shrines and religion": ["10 敎育及宗敎"], "Police, public health and disasters": ["11 警察、衞生及災害"],
+         "Justice": ["12 司法"], "Public finance": ["13 財政"],
+         "Elections, officials, military, honours and pensions": ["14 選擧、官公吏、軍事及恩賞"], "International tables": ["國際統計表"]}
+_b.insert(_b.index("japan-tokei-1935"), "japan-tokei-1931")
+for _k, _v in _JT31.items():
+    _t = SERIES["japan-tokei"]["topics"][_k]
+    _o = [x for x in _b if x in _t or x == "japan-tokei-1931"]
+    SERIES["japan-tokei"]["topics"][_k] = {x: (_v if x == "japan-tokei-1931" else _t[x]) for x in _o}
+# 1932 (第五十一回), added 2026-12-24; chapters as 1931 (its 摘要表 has no topic of its own)
+_JT32 = {"Land and climate": ["1 土地及氣象"], "Population": ["2 人口"], "Agriculture, forestry and fisheries": ["3 農林及水産"],
+         "Mining and industry": ["4 鑛業及工業"], "Commerce and banking": ["5 商業及金融"], "Foreign trade": ["6 貿易"],
+         "Transport and communications": ["7 交通"], "Social work and welfare": ["8 社會事業"], "Labour": ["9 勞働"],
+         "Education, shrines and religion": ["10 敎育及宗敎"], "Police, public health and disasters": ["11 警察、衞生及災害"],
+         "Justice": ["12 司法"], "Public finance": ["13 財政"],
+         "Elections, officials, military, honours and pensions": ["14 選擧、官公吏、軍事及恩賞"], "International tables": ["國際統計表"]}
+_b.insert(_b.index("japan-tokei-1935"), "japan-tokei-1932")
+for _k, _v in _JT32.items():
+    _t = SERIES["japan-tokei"]["topics"][_k]
+    _o = [x for x in _b if x in _t or x == "japan-tokei-1932"]
+    SERIES["japan-tokei"]["topics"][_k] = {x: (_v if x == "japan-tokei-1932" else _t[x]) for x in _o}
+# 1933 (第五十二回), added 2026-12-24; chapters as 1932 (its 摘要表 has no topic of its own)
+_JT33 = {"Land and climate": ["1 土地及氣象"], "Population": ["2 人口"], "Agriculture, forestry and fisheries": ["3 農林及水産"],
+         "Mining and industry": ["4 鑛業及工業"], "Commerce and banking": ["5 商業及金融"], "Foreign trade": ["6 貿易"],
+         "Transport and communications": ["7 交通"], "Social work and welfare": ["8 社會事業"], "Labour": ["9 勞働"],
+         "Education, shrines and religion": ["10 敎育及宗敎"], "Police, public health and disasters": ["11 警察、衞生及災害"],
+         "Justice": ["12 司法"], "Public finance": ["13 財政"],
+         "Elections, officials, military, honours and pensions": ["14 選擧、官公吏、軍事及恩賞"], "International tables": ["國際統計表"]}
+_b.insert(_b.index("japan-tokei-1935"), "japan-tokei-1933")
+for _k, _v in _JT33.items():
+    _t = SERIES["japan-tokei"]["topics"][_k]
+    _o = [x for x in _b if x in _t or x == "japan-tokei-1933"]
+    SERIES["japan-tokei"]["topics"][_k] = {x: (_v if x == "japan-tokei-1933" else _t[x]) for x in _o}
+# 1934 (第五十三回), added 2026-12-24; chapters as 1933 (its 摘要表 has no topic of its own)
+_JT34 = {"Land and climate": ["1 土地及氣象"], "Population": ["2 人口"], "Agriculture, forestry and fisheries": ["3 農林及水産"],
+         "Mining and industry": ["4 鑛業及工業"], "Commerce and banking": ["5 商業及金融"], "Foreign trade": ["6 貿易"],
+         "Transport and communications": ["7 交通"], "Social work and welfare": ["8 社會事業"], "Labour": ["9 勞働"],
+         "Education, shrines and religion": ["10 敎育及宗敎"], "Police, public health and disasters": ["11 警察、衞生及災害"],
+         "Justice": ["12 司法"], "Public finance": ["13 財政"],
+         "Elections, officials, military, honours and pensions": ["14 選擧、官公吏、軍事及恩賞"], "International tables": ["國際統計表"]}
+_b.insert(_b.index("japan-tokei-1935"), "japan-tokei-1934")
+for _k, _v in _JT34.items():
+    _t = SERIES["japan-tokei"]["topics"][_k]
+    _o = [x for x in _b if x in _t or x == "japan-tokei-1934"]
+    SERIES["japan-tokei"]["topics"][_k] = {x: (_v if x == "japan-tokei-1934" else _t[x]) for x in _o}
 
 
 _NY = ["nanyo-tokei-1932", "nanyo-tokei-1933", "nanyo-tokei-1934", "nanyo-tokei-1935", "nanyo-tokei-1936", "nanyo-tokei-1937",
@@ -2154,6 +2202,12 @@ SERIES["korea-tokei"]["books"] = ["korea-tokanfu-1908", "korea-tokanfu-1913", "k
 for _top, _chs in SERIES["korea-tokei"]["topics"].items():
     if "korea-tokanfu-1928" in _chs:
         _chs["korea-tokanfu-1930"] = [{"17 衞生": "17 衛生"}.get(c, c) for c in _chs["korea-tokanfu-1928"]]
+
+# 2026-12-23: 統計年報 1925 (大正14) added to korea-tokei (update mode); chapters exactly as 1928
+SERIES["korea-tokei"]["books"] = ["korea-tokanfu-1908", "korea-tokanfu-1913", "korea-tokanfu-1916", "korea-tokanfu-1919", "korea-tokanfu-1922", "korea-tokanfu-1925", "korea-tokanfu-1928", "korea-tokanfu-1930", "korea-tokanfu-1939"]
+for _top, _chs in SERIES["korea-tokei"]["topics"].items():
+    if "korea-tokanfu-1928" in _chs:
+        _chs["korea-tokanfu-1925"] = list(_chs["korea-tokanfu-1928"])
 
 SERIES["taiwan-kyoiku"] = {"name": "臺灣の教育 / 臺灣の學校教育",
   "books": ["taiwan-kyoiku-1933", "taiwan-kyoiku-1936", "taiwan-gakko-kyoiku-1941"],

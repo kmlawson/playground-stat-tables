@@ -69,7 +69,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 # the tables site (this repository) and the map whose place names say what can be drawn
 DEFAULT_SITE = os.path.dirname(HERE)
 OUT = os.path.join(DEFAULT_SITE, "support", "candidates.html")
-ROOT = os.path.expanduser("~/shell/interactive-japan-map")
+ROOT = next((p for p in map(os.path.expanduser, ("~/shell/interactive-japan-map", "~/shell/projects/japan-empire-map"))
+             if os.path.isdir(p)), os.path.expanduser("~/shell/interactive-japan-map"))
 BOOK_URL = "https://kmlawson.github.io/playground-stat-tables/book/{slug}/#{id}"
 BEGIN = "<!-- candidates:begin (written by support/build_candidates.py; edits inside are lost) -->"
 END = "<!-- candidates:end -->"
@@ -314,7 +315,12 @@ def build_indexes(F, M):
 
     stations = set()
     for y in ("1930", "1942"):
-        g = json.load(open(os.path.join(ROOT, "data", "jp-rails", "japan-railway-stations-%s.geojson" % y)))
+        f_ = next((p for p in (os.path.join(ROOT, *d, "japan-railway-stations-%s.geojson" % y)
+                               for d in (("data", "jp-rails"), ("deploy", "gis", "source"))) if os.path.exists(p)), None)
+        if not f_:
+            print("build_candidates: no railway station list for %s in the map folder, left out" % y, file=sys.stderr)
+            continue
+        g = json.load(open(f_))
         for f in g["features"]:
             n = f["properties"].get("駅名")
             if n:
