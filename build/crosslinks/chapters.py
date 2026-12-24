@@ -1950,6 +1950,30 @@ for _k, _v in _JT34.items():
     _t = SERIES["japan-tokei"]["topics"][_k]
     _o = [x for x in _b if x in _t or x == "japan-tokei-1934"]
     SERIES["japan-tokei"]["topics"][_k] = {x: (_v if x == "japan-tokei-1934" else _t[x]) for x in _o}
+# 1927 (第四十六回), added 2026-12-24; chapters as 1926, with international tables (its 摘要表 and the colonies chapter have
+# no topic of their own)
+_JT27 = dict(_JT26, **{"International tables": ["國際統計表"]})
+_b.insert(_b.index("japan-tokei-1930"), "japan-tokei-1927")
+for _k, _v in _JT27.items():
+    _t = SERIES["japan-tokei"]["topics"][_k]
+    _o = [x for x in _b if x in _t or x == "japan-tokei-1927"]
+    SERIES["japan-tokei"]["topics"][_k] = {x: (_v if x == "japan-tokei-1927" else _t[x]) for x in _o}
+# 1928 (第四十七回), added 2026-12-24; chapters as 1930 (衞 for 衛 in chapter 11)
+_JT28 = dict(_JT31, **{"Agriculture, forestry and fisheries": ["3 農林及水產"], "Police, public health and disasters": ["11 警察、衞生及災害"]})
+_b.insert(_b.index("japan-tokei-1930"), "japan-tokei-1928")
+for _k, _v in _JT28.items():
+    _t = SERIES["japan-tokei"]["topics"][_k]
+    _o = [x for x in _b if x in _t or x == "japan-tokei-1928"]
+    SERIES["japan-tokei"]["topics"][_k] = {x: (_v if x == "japan-tokei-1928" else _t[x]) for x in _o}
+
+
+# 1929 (第四十八回), added 2026-12-24
+_JT29 = dict(_JT31, **{"Agriculture, forestry and fisheries": ["3 農林及水產"], "Police, public health and disasters": ["11 警察、衛生及災害"]})
+_b.insert(_b.index("japan-tokei-1930"), "japan-tokei-1929")
+for _k, _v in _JT29.items():
+    _t = SERIES["japan-tokei"]["topics"][_k]
+    _o = [x for x in _b if x in _t or x == "japan-tokei-1929"]
+    SERIES["japan-tokei"]["topics"][_k] = {x: (_v if x == "japan-tokei-1929" else _t[x]) for x in _o}
 
 
 _NY = ["nanyo-tokei-1932", "nanyo-tokei-1933", "nanyo-tokei-1934", "nanyo-tokei-1935", "nanyo-tokei-1936", "nanyo-tokei-1937",
@@ -2300,3 +2324,41 @@ SERIES["japan-shakai-eisei"] = {"name": "日本社會衛生年鑑 (Japan Social 
                             "japan-shakai-eisei-1938": ["第二章 公布されたる重なる法令", "第四章 社會衞生に關する諸文獻", "附錄 參考資料"],
                             "japan-shakai-eisei-1939": ["第4章 社會衞生に關する諸文獻", "附錄 參考資料"],
                             "japan-shakai-eisei-1940": ["第6章 統計資料"]}}}
+
+
+# 1924 (第四十三回), added 2026-12-24: 34 chapters as in 1921 (Arabic numbers); the colonies chapter 34 has no topic
+_JT24 = {"Weights, measures and currency": ["16 貨幣及度量衡"], "Land and climate": ["1 土地", "2 氣象"],
+         "Population": ["3 人口"],
+         "Agriculture, forestry and fisheries": ["4 農業", "5 家畜及家禽", "6 山林及狩獵", "7 漁業及製鹽"],
+         "Mining and industry": ["8 鑛業", "9 工業及賃金", "13 電氣事業及瓦斯事業"],
+         "Commerce and banking": ["11 內國商業及會社", "12 產業組合及同業組合", "17 銀行及金融", "18 保險"],
+         "Foreign trade": ["10 外國貿易"], "Transport and communications": ["14 交通", "15 通信及郵便爲替貯金"],
+         "Social work and welfare": ["19 官廳現業員共濟組合", "20 救育及慈惠"],
+         "Education, shrines and religion": ["23 敎育", "24 社寺及敎會"],
+         "Police, public health and disasters": ["21 災害", "22 衛生", "25 警察"],
+         "Justice": ["26 裁判及登記", "27 行刑"], "Public finance": ["30 財政"],
+         "Elections, officials, military, honours and pensions": ["28 陸軍", "29 海軍", "31 爵位勳章及褒章", "32 議員選擧",
+                                                                 "33 官吏公吏及恩給"]}
+_b.insert(_b.index("japan-tokei-1926"), "japan-tokei-1924")
+for _k, _v in _JT24.items():
+    _t = SERIES["japan-tokei"]["topics"][_k]
+    _o = [x for x in _b if x in _t or x == "japan-tokei-1924"]
+    SERIES["japan-tokei"]["topics"][_k] = {x: (_v if x == "japan-tokei-1924" else _t[x]) for x in _o}
+_JT25 = {"Weights, measures and currency": ["16 貨幣及度量衡"], "Land and climate": ["1 土地", "2 氣象"],
+         "Population": ["3 人口"],
+         "Agriculture, forestry and fisheries": ["4 農業", "5 家畜及家禽", "6 山林及狩獵", "7 漁業及製鹽"],
+         "Mining and industry": ["8 鑛業", "9 工業及賃金", "13 電氣事業及瓦斯事業"],
+         "Commerce and banking": ["11 內國商業及會社", "12 產業組合及同業組合", "17 銀行及金融", "18 保險"],
+         "Foreign trade": ["10 外國貿易"], "Transport and communications": ["14 交通", "15 通信及郵便爲替貯金"],
+         "Social work and welfare": ["19 官廳現業員共濟組合", "20 救育及慈惠"],
+         "Labour": ["25 職業紹介", "26 勞働爭議及小作爭議"],
+         "Education, shrines and religion": ["23 敎育", "24 社寺及敎會"],
+         "Police, public health and disasters": ["21 災害", "22 衞生", "27 警察"],
+         "Justice": ["28 裁判及登記", "29 行刑"], "Public finance": ["32 財政"],
+         "Elections, officials, military, honours and pensions": ["30 陸軍", "31 海軍", "33 爵位勳章及褒章", "34 議員選擧",
+                                                                 "35 官吏公吏及恩給"]}
+_b.insert(_b.index("japan-tokei-1926"), "japan-tokei-1925")
+for _k, _v in _JT25.items():
+    _t = SERIES["japan-tokei"]["topics"][_k]
+    _o = [x for x in _b if x in _t or x == "japan-tokei-1925"]
+    SERIES["japan-tokei"]["topics"][_k] = {x: (_v if x == "japan-tokei-1925" else _t[x]) for x in _o}

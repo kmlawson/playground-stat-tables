@@ -16,6 +16,9 @@
 4. Note the number of rows you read for every table/part.
 5. Save each table as soon as it is done; keep tool calls small; no sub-agents; helper scripts only in your
    own `crops/<mission id>/` folder.
+6. **One image per turn, always:** open ONE crop with the Read tool, write down what it shows (into the table's JSON or a helper file),
+   and only then open the next. Never send two image reads in the same turn, not even two halves of one page or the two
+   scans of one cell: reading several images together produces invented and shifted figures.
 
 Working dir: `<ABSOLUTE PATH TO BookFolder>/_work`
 
