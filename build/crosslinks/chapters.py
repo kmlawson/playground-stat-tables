@@ -2362,3 +2362,34 @@ for _k, _v in _JT25.items():
     _t = SERIES["japan-tokei"]["topics"][_k]
     _o = [x for x in _b if x in _t or x == "japan-tokei-1925"]
     SERIES["japan-tokei"]["topics"][_k] = {x: (_v if x == "japan-tokei-1925" else _t[x]) for x in _o}
+_JT22 = {"Weights, measures and currency": ["16 貨幣及度量衡"], "Land and climate": ["1 土地", "2 氣象"],
+         "Population": ["3 人口"],
+         "Agriculture, forestry and fisheries": ["4 農業", "5 家畜及家禽", "6 山林及狩獵", "7 漁業及製鹽"],
+         "Mining and industry": ["8 鑛業", "9 工業及賃金", "13 電氣事業及瓦斯事業"],
+         "Commerce and banking": ["11 內國商業及會社", "12 產業組合及同業組合", "17 銀行及金融", "18 保險"],
+         "Foreign trade": ["10 外國貿易"], "Transport and communications": ["14 交通", "15 通信及郵便爲替貯金"],
+         "Social work and welfare": ["19 官廳現業員共濟組合", "20 救育及慈惠"],
+         "Education, shrines and religion": ["23 敎育", "24 社寺及敎會"],
+         "Police, public health and disasters": ["21 災害", "22 衞生", "25 警察"],
+         "Justice": ["26 裁判及登記", "27 監獄"], "Public finance": ["30 財政"],
+         "Elections, officials, military, honours and pensions": ["28 陸軍", "29 海軍", "31 爵位勳章及褒章", "32 議員選擧",
+                                                                 "33 官吏公吏及恩給"]}
+_b.insert(_b.index("japan-tokei-1924"), "japan-tokei-1922")
+for _k, _v in _JT22.items():
+    _t = SERIES["japan-tokei"]["topics"][_k]
+    _o = [x for x in _b if x in _t or x == "japan-tokei-1922"]
+    SERIES["japan-tokei"]["topics"][_k] = {x: (_v if x == "japan-tokei-1922" else _t[x]) for x in _o}
+# the 1923 volume has the same 34 chapter names as 1922
+_b.insert(_b.index("japan-tokei-1924"), "japan-tokei-1923")
+for _k, _v in _JT22.items():
+    _t = SERIES["japan-tokei"]["topics"][_k]
+    _o = [x for x in _b if x in _t or x == "japan-tokei-1923"]
+    SERIES["japan-tokei"]["topics"][_k] = {x: (_v if x == "japan-tokei-1923" else _t[x]) for x in _o}
+# No. 40 (December 1921): the same 34 chapters, six of them spelled differently in its contents
+_J40 = {"11 內國商業及會社": "11 内國商業及會社", "12 產業組合及同業組合": "12 産業組合及同業組合", "15 通信及郵便爲替貯金": "15 通信及郵便爲替貯金事業",
+        "19 官廳現業員共濟組合": "19 官廳使用現業員共濟組合", "23 敎育": "23 教育"}
+_b.insert(_b.index("japan-tokei-1922"), "japan-tokei-1921-40")
+for _k, _v in _JT22.items():
+    _t = SERIES["japan-tokei"]["topics"][_k]
+    _o = [x for x in _b if x in _t or x == "japan-tokei-1921-40"]
+    SERIES["japan-tokei"]["topics"][_k] = {x: ([_J40.get(c, c) for c in _v] if x == "japan-tokei-1921-40" else _t[x]) for x in _o}
