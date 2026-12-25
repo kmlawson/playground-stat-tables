@@ -2400,3 +2400,26 @@ for _k, _v in _JT22.items():
     _t = SERIES["japan-tokei"]["topics"][_k]
     _o = [x for x in _b if x in _t or x == "japan-tokei-1920"]
     SERIES["japan-tokei"]["topics"][_k] = {x: ([_J38.get(c, c) for c in _v] if x == "japan-tokei-1920" else _t[x]) for x in _o}
+
+_J37 = {"15 通信及郵便爲替貯金": "15 通信及郵便爲替貯金事業", "19 官廳現業員共濟組合": "19 官廳使用現業員共濟組合"}
+_b.insert(_b.index("japan-tokei-1920"), "japan-tokei-1918")
+for _k, _v in _JT22.items():
+    _t = SERIES["japan-tokei"]["topics"][_k]
+    _o = [x for x in _b if x in _t or x == "japan-tokei-1918"]
+    SERIES["japan-tokei"]["topics"][_k] = {x: ([_J37.get(c, c) for c in _v] if x == "japan-tokei-1918" else _t[x]) for x in _o}
+
+# No. 36: its separate chapters 34-38 (Hokkaido, Korea, Taiwan, Karafuto, Kwantung) have no topic of their own (as in 1915)
+_J36 = {"15 通信及郵便爲替貯金": "15 通信及郵便爲替貯金事業", "19 官廳現業員共濟組合": "19 官廳使用現業員共濟組合"}
+_b.insert(_b.index("japan-tokei-1918"), "japan-tokei-1918-36")
+for _k, _v in _JT22.items():
+    _t = SERIES["japan-tokei"]["topics"][_k]
+    _o = [x for x in _b if x in _t or x == "japan-tokei-1918-36"]
+    SERIES["japan-tokei"]["topics"][_k] = {x: ([_J36.get(c, c) for c in _v] if x == "japan-tokei-1918-36" else _t[x]) for x in _o}
+
+# No. 35: its separate chapters 34-38 (Hokkaido, Korea, Taiwan, Karafuto, Kwantung) have no topic of their own (as in 1915 and No. 36)
+_J35 = {"15 通信及郵便爲替貯金": "15 通信及郵便爲替貯金事業", "19 官廳現業員共濟組合": "19 官廳使用現業員共濟組合"}
+_b.insert(_b.index("japan-tokei-1918-36"), "japan-tokei-1916")
+for _k, _v in _JT22.items():
+    _t = SERIES["japan-tokei"]["topics"][_k]
+    _o = [x for x in _b if x in _t or x == "japan-tokei-1916"]
+    SERIES["japan-tokei"]["topics"][_k] = {x: ([_J35.get(c, c) for c in _v] if x == "japan-tokei-1916" else _t[x]) for x in _o}
