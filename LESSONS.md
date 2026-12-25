@@ -21,6 +21,9 @@ wrong and what to do about it. Add a line when a book teaches something new.
 - **Vertical Japanese with kanji (stacked-stroke) numerals** (NDL 統計書, 行政年報, 朝鮮年鑑): Opus. A Sonnet trial on a dense
   kanji page (1925) got 15 of 39 count cells right and modernised characters; Opus got 84/84. The 一/二/三 grouping
   rule exists for these tables. Tell agents to keep old forms (數, 縣, 淸).
+  **Sonnet 5.6 (2026-12-25): as good as Opus on clean pages.** Two dense pages of 日本帝國統計年鑑 No. 23 (1904) read by both,
+  independently: 1,025 of 1,025 figures the same. Sonnet 5.6 reads that series; worn or faint pages are not yet tested:
+  re-read a sample with Opus and compare.
 - **Why kanji figures are hard to read** (user, 2026-11-12: record the challenge). In a vertical column the digits of
   one number stack top to bottom, so 一, 二 and 三 become one ladder of horizontal strokes: 三一, 二二, 一三 and 一二一
   all show four strokes and differ only in where the gaps fall, and 一一 / 二 differ only by spacing. Broken or faint
