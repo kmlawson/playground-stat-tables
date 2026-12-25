@@ -1,0 +1,3433 @@
+[
+ {
+  "t": "japan-tokei-1903:p0034_1",
+  "x": [
+   {
+    "part": 0,
+    "rows": "dates",
+    "p": "Japan proper",
+    "b": "registered",
+    "n": "registered (本籍) population of Japan proper (Taiwan not included); to 1898 the registers' figure plus unregistered prisoners; Dec. 31",
+    "rd": {
+     "0": "1901-12-31",
+     "1": "1900-12-31",
+     "2": "1899-12-31",
+     "3": "1898-12-31",
+     "4": "1897-12-31",
+     "5": "1896-12-31",
+     "6": "1895-12-31",
+     "7": "1894-12-31",
+     "8": "1893-12-31",
+     "9": "1892-12-31"
+    },
+    "cols": [
+     {
+      "c": 3
+     },
+     {
+      "c": 1,
+      "m": "male"
+     },
+     {
+      "c": 2,
+      "m": "female"
+     }
+    ]
+   },
+   {
+    "part": 1,
+    "rows": "dates",
+    "p": "Japan proper",
+    "b": "registered",
+    "n": "registered (本籍) population of Japan proper revised for births and deaths learned in the following year (second series under the table); Dec. 31",
+    "rd": {
+     "0": "1900-12-31",
+     "1": "1899-12-31",
+     "2": "1898-12-31",
+     "3": "1897-12-31",
+     "4": "1896-12-31"
+    },
+    "cols": [
+     {
+      "c": 3
+     },
+     {
+      "c": 1,
+      "m": "male"
+     },
+     {
+      "c": 2,
+      "m": "female"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-tokei-1903:p0035_1",
+  "skip": "density only"
+ },
+ {
+  "t": "japan-tokei-1903:p0035_2",
+  "x": [
+   {
+    "rows": "cells",
+    "b": "resident",
+    "n": "total of all cities, towns and villages (size-class table); present population (現住)",
+    "cells": [
+     {
+      "r": 13,
+      "c": 6,
+      "p": "Japan proper",
+      "d": "1898-12-31"
+     },
+     {
+      "r": 13,
+      "c": 7,
+      "p": "Japan proper",
+      "d": "1897-12-31"
+     },
+     {
+      "r": 13,
+      "c": 8,
+      "p": "Japan proper",
+      "d": "1896-12-31"
+     },
+     {
+      "r": 13,
+      "c": 9,
+      "p": "Japan proper",
+      "d": "1895-12-31"
+     },
+     {
+      "r": 13,
+      "c": 10,
+      "p": "Japan proper",
+      "d": "1894-12-31"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-tokei-1903:p0035_3",
+  "x": [
+   {
+    "part": 0,
+    "pt": "prefecture",
+    "in": "Japan",
+    "only": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     41,
+     42,
+     43,
+     44,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     55,
+     56
+    ],
+    "cols": [
+     {
+      "c": 3,
+      "d": "1898-12-31",
+      "b": "registered",
+      "n": "registered (本籍) population incl. unregistered prisoners"
+     },
+     {
+      "c": 1,
+      "d": "1898-12-31",
+      "m": "male",
+      "b": "registered",
+      "n": "registered (本籍) population incl. unregistered prisoners"
+     },
+     {
+      "c": 2,
+      "d": "1898-12-31",
+      "m": "female",
+      "b": "registered",
+      "n": "registered (本籍) population incl. unregistered prisoners"
+     },
+     {
+      "c": 6,
+      "d": "1898-12-31",
+      "b": "resident",
+      "n": "present population (現住), class 甲種 (sum of municipal figures, overstated)"
+     },
+     {
+      "c": 4,
+      "d": "1898-12-31",
+      "m": "male",
+      "b": "resident",
+      "n": "present population (現住), class 甲種 (sum of municipal figures, overstated)"
+     },
+     {
+      "c": 5,
+      "d": "1898-12-31",
+      "m": "female",
+      "b": "resident",
+      "n": "present population (現住), class 甲種 (sum of municipal figures, overstated)"
+     },
+     {
+      "c": 7,
+      "d": "1898-12-31",
+      "b": "estimate",
+      "n": "present population (現住), class 乙種 (corrected for 1898; 1899-1902 estimated from it by growth rates)"
+     },
+     {
+      "c": 8,
+      "d": "1899-12-31",
+      "b": "estimate",
+      "n": "present population (現住), class 乙種 (corrected for 1898; 1899-1902 estimated from it by growth rates)"
+     },
+     {
+      "c": 9,
+      "d": "1900-12-31",
+      "b": "estimate",
+      "n": "present population (現住), class 乙種 (corrected for 1898; 1899-1902 estimated from it by growth rates)"
+     },
+     {
+      "c": 10,
+      "d": "1901-12-31",
+      "b": "estimate",
+      "n": "present population (現住), class 乙種 (corrected for 1898; 1899-1902 estimated from it by growth rates)"
+     },
+     {
+      "c": 11,
+      "d": "1902-12-31",
+      "b": "estimate",
+      "n": "present population (現住), class 乙種 (corrected for 1898; 1899-1902 estimated from it by growth rates)"
+     }
+    ]
+   },
+   {
+    "part": 0,
+    "pt": "region",
+    "in": "Japan",
+    "only": [
+     18,
+     27,
+     39,
+     45,
+     54
+    ],
+    "rp": {
+     "18": "本州中區",
+     "27": "本州北區",
+     "39": "本州西區",
+     "45": "四國區",
+     "54": "九州區"
+    },
+    "cols": [
+     {
+      "c": 3,
+      "d": "1898-12-31",
+      "b": "registered",
+      "n": "registered (本籍) population incl. unregistered prisoners"
+     },
+     {
+      "c": 1,
+      "d": "1898-12-31",
+      "m": "male",
+      "b": "registered",
+      "n": "registered (本籍) population incl. unregistered prisoners"
+     },
+     {
+      "c": 2,
+      "d": "1898-12-31",
+      "m": "female",
+      "b": "registered",
+      "n": "registered (本籍) population incl. unregistered prisoners"
+     },
+     {
+      "c": 6,
+      "d": "1898-12-31",
+      "b": "resident",
+      "n": "present population (現住), class 甲種 (sum of municipal figures, overstated)"
+     },
+     {
+      "c": 4,
+      "d": "1898-12-31",
+      "m": "male",
+      "b": "resident",
+      "n": "present population (現住), class 甲種 (sum of municipal figures, overstated)"
+     },
+     {
+      "c": 5,
+      "d": "1898-12-31",
+      "m": "female",
+      "b": "resident",
+      "n": "present population (現住), class 甲種 (sum of municipal figures, overstated)"
+     },
+     {
+      "c": 7,
+      "d": "1898-12-31",
+      "b": "estimate",
+      "n": "present population (現住), class 乙種 (corrected for 1898; 1899-1902 estimated from it by growth rates)"
+     },
+     {
+      "c": 8,
+      "d": "1899-12-31",
+      "b": "estimate",
+      "n": "present population (現住), class 乙種 (corrected for 1898; 1899-1902 estimated from it by growth rates)"
+     },
+     {
+      "c": 9,
+      "d": "1900-12-31",
+      "b": "estimate",
+      "n": "present population (現住), class 乙種 (corrected for 1898; 1899-1902 estimated from it by growth rates)"
+     },
+     {
+      "c": 10,
+      "d": "1901-12-31",
+      "b": "estimate",
+      "n": "present population (現住), class 乙種 (corrected for 1898; 1899-1902 estimated from it by growth rates)"
+     },
+     {
+      "c": 11,
+      "d": "1902-12-31",
+      "b": "estimate",
+      "n": "present population (現住), class 乙種 (corrected for 1898; 1899-1902 estimated from it by growth rates)"
+     }
+    ]
+   },
+   {
+    "part": 0,
+    "pt": "country",
+    "in": "Japan",
+    "only": [
+     57
+    ],
+    "rp": {
+     "57": "Japan proper"
+    },
+    "cols": [
+     {
+      "c": 3,
+      "d": "1898-12-31",
+      "b": "registered",
+      "n": "registered (本籍) population incl. unregistered prisoners"
+     },
+     {
+      "c": 1,
+      "d": "1898-12-31",
+      "m": "male",
+      "b": "registered",
+      "n": "registered (本籍) population incl. unregistered prisoners"
+     },
+     {
+      "c": 2,
+      "d": "1898-12-31",
+      "m": "female",
+      "b": "registered",
+      "n": "registered (本籍) population incl. unregistered prisoners"
+     },
+     {
+      "c": 6,
+      "d": "1898-12-31",
+      "b": "resident",
+      "n": "present population (現住), class 甲種 (sum of municipal figures, overstated)"
+     },
+     {
+      "c": 4,
+      "d": "1898-12-31",
+      "m": "male",
+      "b": "resident",
+      "n": "present population (現住), class 甲種 (sum of municipal figures, overstated)"
+     },
+     {
+      "c": 5,
+      "d": "1898-12-31",
+      "m": "female",
+      "b": "resident",
+      "n": "present population (現住), class 甲種 (sum of municipal figures, overstated)"
+     },
+     {
+      "c": 7,
+      "d": "1898-12-31",
+      "b": "estimate",
+      "n": "present population (現住), class 乙種 (corrected for 1898; 1899-1902 estimated from it by growth rates)"
+     },
+     {
+      "c": 8,
+      "d": "1899-12-31",
+      "b": "estimate",
+      "n": "present population (現住), class 乙種 (corrected for 1898; 1899-1902 estimated from it by growth rates)"
+     },
+     {
+      "c": 9,
+      "d": "1900-12-31",
+      "b": "estimate",
+      "n": "present population (現住), class 乙種 (corrected for 1898; 1899-1902 estimated from it by growth rates)"
+     },
+     {
+      "c": 10,
+      "d": "1901-12-31",
+      "b": "estimate",
+      "n": "present population (現住), class 乙種 (corrected for 1898; 1899-1902 estimated from it by growth rates)"
+     },
+     {
+      "c": 11,
+      "d": "1902-12-31",
+      "b": "estimate",
+      "n": "present population (現住), class 乙種 (corrected for 1898; 1899-1902 estimated from it by growth rates)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-tokei-1903:p0037_1",
+  "x": [
+   {
+    "rows": "cells",
+    "b": "registered",
+    "n": "age table, 總計 rows (registered 本籍 population of Japan proper)",
+    "cells": [
+     {
+      "r": 44,
+      "c": 2,
+      "p": "Japan proper",
+      "d": "1884-12-31"
+     },
+     {
+      "r": 42,
+      "c": 2,
+      "p": "Japan proper",
+      "d": "1884-12-31",
+      "m": "male"
+     },
+     {
+      "r": 43,
+      "c": 2,
+      "p": "Japan proper",
+      "d": "1884-12-31",
+      "m": "female"
+     },
+     {
+      "r": 44,
+      "c": 3,
+      "p": "Japan proper",
+      "d": "1886-12-31"
+     },
+     {
+      "r": 42,
+      "c": 3,
+      "p": "Japan proper",
+      "d": "1886-12-31",
+      "m": "male"
+     },
+     {
+      "r": 43,
+      "c": 3,
+      "p": "Japan proper",
+      "d": "1886-12-31",
+      "m": "female"
+     },
+     {
+      "r": 44,
+      "c": 4,
+      "p": "Japan proper",
+      "d": "1888-12-31"
+     },
+     {
+      "r": 42,
+      "c": 4,
+      "p": "Japan proper",
+      "d": "1888-12-31",
+      "m": "male"
+     },
+     {
+      "r": 43,
+      "c": 4,
+      "p": "Japan proper",
+      "d": "1888-12-31",
+      "m": "female"
+     },
+     {
+      "r": 44,
+      "c": 5,
+      "p": "Japan proper",
+      "d": "1893-12-31"
+     },
+     {
+      "r": 42,
+      "c": 5,
+      "p": "Japan proper",
+      "d": "1893-12-31",
+      "m": "male"
+     },
+     {
+      "r": 43,
+      "c": 5,
+      "p": "Japan proper",
+      "d": "1893-12-31",
+      "m": "female"
+     },
+     {
+      "r": 44,
+      "c": 6,
+      "p": "Japan proper",
+      "d": "1898-12-31"
+     },
+     {
+      "r": 42,
+      "c": 6,
+      "p": "Japan proper",
+      "d": "1898-12-31",
+      "m": "male"
+     },
+     {
+      "r": 43,
+      "c": 6,
+      "p": "Japan proper",
+      "d": "1898-12-31",
+      "m": "female"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-tokei-1903:p0038_1",
+  "skip": "no total column"
+ },
+ {
+  "t": "japan-tokei-1903:p0198_1",
+  "x": [
+   {
+    "rows": "cells",
+    "d": "1898-12-31",
+    "b": "resident",
+    "n": "total of the regimental/garrison district table; present population, survey of 31 Dec 1898 (as footnote)",
+    "cells": [
+     {
+      "r": 83,
+      "c": 8,
+      "p": "Japan proper"
+     },
+     {
+      "r": 83,
+      "c": 7,
+      "p": "Japan proper",
+      "m": "households"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-tokei-1903:p0607_1",
+  "x": [
+   {
+    "rows": "cells",
+    "pt": "town",
+    "in": "Japan",
+    "d": "1902-12-31",
+    "b": "other",
+    "n": "colonist militia (屯田兵) settlement; households and population (soldiers plus families) only",
+    "cells": [
+     {
+      "r": 1,
+      "c": 8,
+      "p": "野付牛村（北海道）"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "p": "野付牛村（北海道）",
+      "m": "households"
+     },
+     {
+      "r": 2,
+      "c": 8,
+      "p": "湧別村（北海道）"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "p": "湧別村（北海道）",
+      "m": "households"
+     },
+     {
+      "r": 4,
+      "c": 8,
+      "p": "劍淵村（北海道）"
+     },
+     {
+      "r": 4,
+      "c": 1,
+      "p": "劍淵村（北海道）",
+      "m": "households"
+     },
+     {
+      "r": 5,
+      "c": 8,
+      "p": "士別村（北海道）"
+     },
+     {
+      "r": 5,
+      "c": 1,
+      "p": "士別村（北海道）",
+      "m": "households"
+     }
+    ]
+   },
+   {
+    "rows": "cells",
+    "b": "other",
+    "n": "colonist militia (屯田兵) settlements of Hokkaido only; 1902, 1901 and 1897 serving militia only, 1900-1898 reserves included",
+    "cells": [
+     {
+      "r": 6,
+      "c": 8,
+      "p": "Hokkaido",
+      "d": "1902-12-31"
+     },
+     {
+      "r": 6,
+      "c": 1,
+      "p": "Hokkaido",
+      "d": "1902-12-31",
+      "m": "households"
+     },
+     {
+      "r": 7,
+      "c": 8,
+      "p": "Hokkaido",
+      "d": "1901-12-31"
+     },
+     {
+      "r": 7,
+      "c": 1,
+      "p": "Hokkaido",
+      "d": "1901-12-31",
+      "m": "households"
+     },
+     {
+      "r": 8,
+      "c": 8,
+      "p": "Hokkaido",
+      "d": "1900-12-31"
+     },
+     {
+      "r": 8,
+      "c": 1,
+      "p": "Hokkaido",
+      "d": "1900-12-31",
+      "m": "households"
+     },
+     {
+      "r": 9,
+      "c": 8,
+      "p": "Hokkaido",
+      "d": "1899-12-31"
+     },
+     {
+      "r": 9,
+      "c": 1,
+      "p": "Hokkaido",
+      "d": "1899-12-31",
+      "m": "households"
+     },
+     {
+      "r": 10,
+      "c": 8,
+      "p": "Hokkaido",
+      "d": "1898-12-31"
+     },
+     {
+      "r": 10,
+      "c": 1,
+      "p": "Hokkaido",
+      "d": "1898-12-31",
+      "m": "households"
+     },
+     {
+      "r": 11,
+      "c": 8,
+      "p": "Hokkaido",
+      "d": "1897-12-31"
+     },
+     {
+      "r": 11,
+      "c": 1,
+      "p": "Hokkaido",
+      "d": "1897-12-31",
+      "m": "households"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-tokei-1903:p0607_2",
+  "x": [
+   {
+    "rows": "dates",
+    "in": "Japan",
+    "g": "ainu",
+    "b": "other",
+    "n": "Ainu (土人) of Hokkaido by province; 1897 Chishima incomplete (Shana office missing)",
+    "only": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     10,
+     12,
+     14,
+     16,
+     18,
+     20
+    ],
+    "rd": {
+     "0": "1902-12-31",
+     "1": "1902-12-31",
+     "2": "1901-12-31",
+     "3": "1901-12-31",
+     "4": "1900-12-31",
+     "5": "1900-12-31",
+     "6": "1899-12-31",
+     "7": "1899-12-31",
+     "8": "1898-12-31",
+     "9": "1898-12-31",
+     "10": "1897-12-31",
+     "11": "1897-12-31",
+     "12": "1892-12-31",
+     "13": "1892-12-31",
+     "14": "1887-12-31",
+     "15": "1887-12-31",
+     "16": "1882-12-31",
+     "17": "1882-12-31",
+     "18": "1877-12-31",
+     "19": "1877-12-31",
+     "20": "1872-12-31",
+     "21": "1872-12-31"
+    },
+    "cols": [
+     {
+      "c": 2,
+      "p": "渡島國",
+      "m": "male"
+     },
+     {
+      "c": 3,
+      "p": "後志國",
+      "m": "male"
+     },
+     {
+      "c": 4,
+      "p": "石狩國",
+      "m": "male"
+     },
+     {
+      "c": 5,
+      "p": "天鹽國",
+      "m": "male"
+     },
+     {
+      "c": 6,
+      "p": "北見國",
+      "m": "male"
+     },
+     {
+      "c": 7,
+      "p": "膽振國",
+      "m": "male"
+     },
+     {
+      "c": 8,
+      "p": "日高國",
+      "m": "male"
+     },
+     {
+      "c": 9,
+      "p": "十勝國",
+      "m": "male"
+     },
+     {
+      "c": 10,
+      "p": "釧路國",
+      "m": "male"
+     },
+     {
+      "c": 11,
+      "p": "根室國",
+      "m": "male"
+     },
+     {
+      "c": 12,
+      "p": "千島國",
+      "m": "male"
+     },
+     {
+      "c": 13,
+      "p": "Hokkaido",
+      "m": "male"
+     },
+     {
+      "c": 14,
+      "p": "Hokkaido"
+     }
+    ]
+   },
+   {
+    "rows": "dates",
+    "in": "Japan",
+    "g": "ainu",
+    "b": "other",
+    "n": "Ainu (土人) of Hokkaido by province; 1897 Chishima incomplete (Shana office missing)",
+    "only": [
+     1,
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15,
+     17,
+     19,
+     21
+    ],
+    "rd": {
+     "0": "1902-12-31",
+     "1": "1902-12-31",
+     "2": "1901-12-31",
+     "3": "1901-12-31",
+     "4": "1900-12-31",
+     "5": "1900-12-31",
+     "6": "1899-12-31",
+     "7": "1899-12-31",
+     "8": "1898-12-31",
+     "9": "1898-12-31",
+     "10": "1897-12-31",
+     "11": "1897-12-31",
+     "12": "1892-12-31",
+     "13": "1892-12-31",
+     "14": "1887-12-31",
+     "15": "1887-12-31",
+     "16": "1882-12-31",
+     "17": "1882-12-31",
+     "18": "1877-12-31",
+     "19": "1877-12-31",
+     "20": "1872-12-31",
+     "21": "1872-12-31"
+    },
+    "cols": [
+     {
+      "c": 2,
+      "p": "渡島國",
+      "m": "female"
+     },
+     {
+      "c": 3,
+      "p": "後志國",
+      "m": "female"
+     },
+     {
+      "c": 4,
+      "p": "石狩國",
+      "m": "female"
+     },
+     {
+      "c": 5,
+      "p": "天鹽國",
+      "m": "female"
+     },
+     {
+      "c": 6,
+      "p": "北見國",
+      "m": "female"
+     },
+     {
+      "c": 7,
+      "p": "膽振國",
+      "m": "female"
+     },
+     {
+      "c": 8,
+      "p": "日高國",
+      "m": "female"
+     },
+     {
+      "c": 9,
+      "p": "十勝國",
+      "m": "female"
+     },
+     {
+      "c": 10,
+      "p": "釧路國",
+      "m": "female"
+     },
+     {
+      "c": 11,
+      "p": "根室國",
+      "m": "female"
+     },
+     {
+      "c": 12,
+      "p": "千島國",
+      "m": "female"
+     },
+     {
+      "c": 13,
+      "p": "Hokkaido",
+      "m": "female"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-tokei-1903:p0614_2",
+  "x": [
+   {
+    "pt": "district",
+    "in": "Taiwan",
+    "only": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "rp": {
+     "4": "桃園",
+     "14": "蕃薯寮"
+    },
+    "g": "taiwanese",
+    "d": "1901-12-31",
+    "b": "registered",
+    "n": "registered (本籍) population of Taiwanese (本島人)",
+    "cols": [
+     {
+      "c": 3
+     },
+     {
+      "c": 1,
+      "m": "male"
+     },
+     {
+      "c": 2,
+      "m": "female"
+     }
+    ]
+   },
+   {
+    "pt": "country",
+    "in": "Taiwan",
+    "only": [
+     20
+    ],
+    "rp": {
+     "20": "Taiwan"
+    },
+    "g": "taiwanese",
+    "d": "1901-12-31",
+    "b": "registered",
+    "n": "registered (本籍) population of Taiwanese (本島人)",
+    "cols": [
+     {
+      "c": 3
+     },
+     {
+      "c": 1,
+      "m": "male"
+     },
+     {
+      "c": 2,
+      "m": "female"
+     }
+    ]
+   },
+   {
+    "rows": "dates",
+    "p": "Taiwan",
+    "only": [
+     21,
+     22,
+     23,
+     24
+    ],
+    "rd": {
+     "21": "1900-12-31",
+     "22": "1899-12-31",
+     "23": "1898-12-31",
+     "24": "1897-12-31"
+    },
+    "g": "taiwanese",
+    "b": "registered",
+    "n": "registered (本籍) population of Taiwanese (本島人); 1898 without Kotosho and part of Taichung; 1897 without parts of Taipei, Tainan and Taitung",
+    "cols": [
+     {
+      "c": 3
+     },
+     {
+      "c": 1,
+      "m": "male"
+     },
+     {
+      "c": 2,
+      "m": "female"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-tokei-1903:p0615_1",
+  "x": [
+   {
+    "part": 0,
+    "pt": "district",
+    "in": "Taiwan",
+    "only": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "rp": {
+     "4": "桃園",
+     "14": "蕃薯寮"
+    },
+    "d": "1901-12-31",
+    "b": "resident",
+    "n": "present population (現住), garrison excluded; civilized and wild aborigines are counted in separate parts of the table (not in these columns); ※ = includes persons of unknown sex",
+    "cols": [
+     {
+      "c": 12
+     },
+     {
+      "c": 10,
+      "m": "male"
+     },
+     {
+      "c": 11,
+      "m": "female"
+     },
+     {
+      "c": 3,
+      "m": "households"
+     },
+     {
+      "c": 6,
+      "g": "japanese"
+     },
+     {
+      "c": 4,
+      "g": "japanese",
+      "m": "male"
+     },
+     {
+      "c": 5,
+      "g": "japanese",
+      "m": "female"
+     },
+     {
+      "c": 1,
+      "g": "japanese",
+      "m": "households"
+     },
+     {
+      "c": 9,
+      "g": "taiwanese"
+     },
+     {
+      "c": 7,
+      "g": "taiwanese",
+      "m": "male"
+     },
+     {
+      "c": 8,
+      "g": "taiwanese",
+      "m": "female"
+     },
+     {
+      "c": 2,
+      "g": "taiwanese",
+      "m": "households"
+     }
+    ]
+   },
+   {
+    "part": 0,
+    "pt": "country",
+    "in": "Taiwan",
+    "only": [
+     20
+    ],
+    "rp": {
+     "20": "Taiwan"
+    },
+    "d": "1901-12-31",
+    "b": "resident",
+    "n": "present population (現住), garrison excluded; civilized and wild aborigines are counted in separate parts of the table (not in these columns); ※ = includes persons of unknown sex",
+    "cols": [
+     {
+      "c": 12
+     },
+     {
+      "c": 10,
+      "m": "male"
+     },
+     {
+      "c": 11,
+      "m": "female"
+     },
+     {
+      "c": 3,
+      "m": "households"
+     },
+     {
+      "c": 6,
+      "g": "japanese"
+     },
+     {
+      "c": 4,
+      "g": "japanese",
+      "m": "male"
+     },
+     {
+      "c": 5,
+      "g": "japanese",
+      "m": "female"
+     },
+     {
+      "c": 1,
+      "g": "japanese",
+      "m": "households"
+     },
+     {
+      "c": 9,
+      "g": "taiwanese"
+     },
+     {
+      "c": 7,
+      "g": "taiwanese",
+      "m": "male"
+     },
+     {
+      "c": 8,
+      "g": "taiwanese",
+      "m": "female"
+     },
+     {
+      "c": 2,
+      "g": "taiwanese",
+      "m": "households"
+     }
+    ]
+   },
+   {
+    "part": 0,
+    "rows": "dates",
+    "p": "Taiwan",
+    "only": [
+     21,
+     22,
+     23,
+     24
+    ],
+    "rd": {
+     "21": "1900-12-31",
+     "22": "1899-12-31",
+     "23": "1898-12-31",
+     "24": "1897-12-31"
+    },
+    "b": "resident",
+    "n": "present population (現住), garrison excluded; civilized and wild aborigines are counted in separate parts of the table (not in these columns); ※ = includes persons of unknown sex",
+    "cols": [
+     {
+      "c": 12
+     },
+     {
+      "c": 10,
+      "m": "male"
+     },
+     {
+      "c": 11,
+      "m": "female"
+     },
+     {
+      "c": 3,
+      "m": "households"
+     },
+     {
+      "c": 6,
+      "g": "japanese"
+     },
+     {
+      "c": 4,
+      "g": "japanese",
+      "m": "male"
+     },
+     {
+      "c": 5,
+      "g": "japanese",
+      "m": "female"
+     },
+     {
+      "c": 1,
+      "g": "japanese",
+      "m": "households"
+     },
+     {
+      "c": 9,
+      "g": "taiwanese"
+     },
+     {
+      "c": 7,
+      "g": "taiwanese",
+      "m": "male"
+     },
+     {
+      "c": 8,
+      "g": "taiwanese",
+      "m": "female"
+     },
+     {
+      "c": 2,
+      "g": "taiwanese",
+      "m": "households"
+     }
+    ]
+   },
+   {
+    "part": 1,
+    "pt": "district",
+    "in": "Taiwan",
+    "only": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "rp": {
+     "7": "蕃薯寮"
+    },
+    "g": "aborigine",
+    "d": "1901-12-31",
+    "b": "resident",
+    "n": "present population of civilized aborigines (熟蕃)",
+    "cols": [
+     {
+      "c": 4
+     },
+     {
+      "c": 2,
+      "m": "male"
+     },
+     {
+      "c": 3,
+      "m": "female"
+     },
+     {
+      "c": 1,
+      "m": "households"
+     }
+    ]
+   },
+   {
+    "part": 1,
+    "pt": "country",
+    "in": "Taiwan",
+    "only": [
+     11
+    ],
+    "rp": {
+     "11": "Taiwan"
+    },
+    "g": "aborigine",
+    "d": "1901-12-31",
+    "b": "resident",
+    "n": "present population of civilized aborigines (熟蕃)",
+    "cols": [
+     {
+      "c": 4
+     },
+     {
+      "c": 2,
+      "m": "male"
+     },
+     {
+      "c": 3,
+      "m": "female"
+     },
+     {
+      "c": 1,
+      "m": "households"
+     }
+    ]
+   },
+   {
+    "part": 1,
+    "rows": "dates",
+    "p": "Taiwan",
+    "only": [
+     12,
+     13,
+     14,
+     15
+    ],
+    "rd": {
+     "12": "1900-12-31",
+     "13": "1899-12-31",
+     "14": "1898-12-31",
+     "15": "1897-12-31"
+    },
+    "g": "aborigine",
+    "b": "resident",
+    "n": "present population of civilized aborigines (熟蕃)",
+    "cols": [
+     {
+      "c": 4
+     },
+     {
+      "c": 2,
+      "m": "male"
+     },
+     {
+      "c": 3,
+      "m": "female"
+     },
+     {
+      "c": 1,
+      "m": "households"
+     }
+    ]
+   },
+   {
+    "part": 2,
+    "pt": "district",
+    "in": "Taiwan",
+    "only": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "rp": {
+     "2": "桃園",
+     "9": "蕃薯寮"
+    },
+    "g": "aborigine",
+    "d": "1901-12-31",
+    "b": "resident",
+    "n": "present population of aboriginal villages (蕃社)",
+    "cols": [
+     {
+      "c": 6
+     },
+     {
+      "c": 3,
+      "m": "male"
+     },
+     {
+      "c": 4,
+      "m": "female"
+     },
+     {
+      "c": 2,
+      "m": "households"
+     }
+    ]
+   },
+   {
+    "part": 2,
+    "pt": "country",
+    "in": "Taiwan",
+    "only": [
+     13
+    ],
+    "rp": {
+     "13": "Taiwan"
+    },
+    "g": "aborigine",
+    "d": "1901-12-31",
+    "b": "resident",
+    "n": "present population of aboriginal villages (蕃社)",
+    "cols": [
+     {
+      "c": 6
+     },
+     {
+      "c": 3,
+      "m": "male"
+     },
+     {
+      "c": 4,
+      "m": "female"
+     },
+     {
+      "c": 2,
+      "m": "households"
+     }
+    ]
+   },
+   {
+    "part": 2,
+    "rows": "dates",
+    "p": "Taiwan",
+    "only": [
+     14,
+     15,
+     16,
+     17
+    ],
+    "rd": {
+     "14": "1900-12-31",
+     "15": "1899-12-31",
+     "16": "1898-12-31",
+     "17": "1897-12-31"
+    },
+    "g": "aborigine",
+    "b": "resident",
+    "n": "present population of aboriginal villages (蕃社); 1899 and 1898 incomplete (no sex split); 1897 includes 6,397 of unknown sex in the total only",
+    "cols": [
+     {
+      "c": 6
+     },
+     {
+      "c": 3,
+      "m": "male"
+     },
+     {
+      "c": 4,
+      "m": "female"
+     },
+     {
+      "c": 2,
+      "m": "households"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-tokei-1903:p0616_1",
+  "x": [
+   {
+    "lc": 1,
+    "pt": "town",
+    "in": "Taiwan",
+    "d": "1901-12-31",
+    "b": "resident",
+    "n": "present population of town (市街) of 10,000 or more; garrison excluded; Dadaocheng and Bangka are quarters of Taipei",
+    "rp": {
+     "0": "Dadaocheng (Taipei)",
+     "1": "Tainan",
+     "2": "Bangka (Taipei)",
+     "3": "Chiayi",
+     "4": "Hsinchu",
+     "5": "Lukang",
+     "6": "Changhua",
+     "7": "Yilan",
+     "8": "Keelung"
+    },
+    "cols": [
+     {
+      "c": 13
+     },
+     {
+      "c": 11,
+      "m": "male"
+     },
+     {
+      "c": 12,
+      "m": "female"
+     },
+     {
+      "c": 10,
+      "m": "households"
+     },
+     {
+      "c": 5,
+      "g": "japanese"
+     },
+     {
+      "c": 3,
+      "g": "japanese",
+      "m": "male"
+     },
+     {
+      "c": 4,
+      "g": "japanese",
+      "m": "female"
+     },
+     {
+      "c": 2,
+      "g": "japanese",
+      "m": "households"
+     },
+     {
+      "c": 9,
+      "g": "taiwanese"
+     },
+     {
+      "c": 7,
+      "g": "taiwanese",
+      "m": "male"
+     },
+     {
+      "c": 8,
+      "g": "taiwanese",
+      "m": "female"
+     },
+     {
+      "c": 6,
+      "g": "taiwanese",
+      "m": "households"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-tokei-1903:p0616_2",
+  "x": [
+   {
+    "rows": "cells",
+    "d": "1901-12-31",
+    "b": "resident",
+    "n": "present population, total row of age table; excludes ages of aborigines in aboriginal villages (蕃社)",
+    "cells": [
+     {
+      "r": 14,
+      "c": 9,
+      "p": "Taiwan"
+     },
+     {
+      "r": 14,
+      "c": 7,
+      "p": "Taiwan",
+      "m": "male"
+     },
+     {
+      "r": 14,
+      "c": 8,
+      "p": "Taiwan",
+      "m": "female"
+     },
+     {
+      "r": 14,
+      "c": 3,
+      "p": "Taiwan",
+      "g": "japanese"
+     },
+     {
+      "r": 14,
+      "c": 1,
+      "p": "Taiwan",
+      "g": "japanese",
+      "m": "male"
+     },
+     {
+      "r": 14,
+      "c": 2,
+      "p": "Taiwan",
+      "g": "japanese",
+      "m": "female"
+     },
+     {
+      "r": 14,
+      "c": 6,
+      "p": "Taiwan",
+      "g": "taiwanese"
+     },
+     {
+      "r": 14,
+      "c": 4,
+      "p": "Taiwan",
+      "g": "taiwanese",
+      "m": "male"
+     },
+     {
+      "r": 14,
+      "c": 5,
+      "p": "Taiwan",
+      "g": "taiwanese",
+      "m": "female"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-tokei-1903:p0617_1",
+  "x": [
+   {
+    "part": 0,
+    "pt": "district",
+    "in": "Taiwan",
+    "only": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "g": "foreign",
+    "d": "1901-12-31",
+    "b": "other",
+    "n": "foreign residents in Taiwan",
+    "cols": [
+     {
+      "c": 4
+     },
+     {
+      "c": 2,
+      "m": "male"
+     },
+     {
+      "c": 3,
+      "m": "female"
+     },
+     {
+      "c": 1,
+      "m": "households"
+     }
+    ]
+   },
+   {
+    "part": 0,
+    "pt": "country",
+    "in": "Taiwan",
+    "only": [
+     9
+    ],
+    "rp": {
+     "9": "Taiwan"
+    },
+    "g": "foreign",
+    "d": "1901-12-31",
+    "b": "other",
+    "n": "foreign residents in Taiwan",
+    "cols": [
+     {
+      "c": 4
+     },
+     {
+      "c": 2,
+      "m": "male"
+     },
+     {
+      "c": 3,
+      "m": "female"
+     },
+     {
+      "c": 1,
+      "m": "households"
+     }
+    ]
+   },
+   {
+    "part": 0,
+    "rows": "dates",
+    "p": "Taiwan",
+    "only": [
+     10,
+     11
+    ],
+    "rd": {
+     "10": "1900-12-31",
+     "11": "1899-12-31"
+    },
+    "g": "foreign",
+    "b": "other",
+    "n": "foreign residents in Taiwan",
+    "cols": [
+     {
+      "c": 4
+     },
+     {
+      "c": 2,
+      "m": "male"
+     },
+     {
+      "c": 3,
+      "m": "female"
+     },
+     {
+      "c": 1,
+      "m": "households"
+     }
+    ]
+   },
+   {
+    "part": 1,
+    "rows": "cells",
+    "b": "other",
+    "n": "foreign residents in Taiwan by nationality (population; households)",
+    "cells": [
+     {
+      "r": 0,
+      "c": 2,
+      "p": "Taiwan",
+      "g": "chinese",
+      "d": "1901-12-31"
+     },
+     {
+      "r": 0,
+      "c": 1,
+      "p": "Taiwan",
+      "g": "chinese",
+      "d": "1901-12-31",
+      "m": "households"
+     },
+     {
+      "r": 0,
+      "c": 4,
+      "p": "Taiwan",
+      "g": "chinese",
+      "d": "1900-12-31"
+     },
+     {
+      "r": 0,
+      "c": 3,
+      "p": "Taiwan",
+      "g": "chinese",
+      "d": "1900-12-31",
+      "m": "households"
+     },
+     {
+      "r": 0,
+      "c": 6,
+      "p": "Taiwan",
+      "g": "chinese",
+      "d": "1899-12-31"
+     },
+     {
+      "r": 0,
+      "c": 5,
+      "p": "Taiwan",
+      "g": "chinese",
+      "d": "1899-12-31",
+      "m": "households"
+     },
+     {
+      "r": 1,
+      "c": 2,
+      "p": "Taiwan",
+      "g": "british",
+      "d": "1901-12-31"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "p": "Taiwan",
+      "g": "british",
+      "d": "1901-12-31",
+      "m": "households"
+     },
+     {
+      "r": 1,
+      "c": 4,
+      "p": "Taiwan",
+      "g": "british",
+      "d": "1900-12-31"
+     },
+     {
+      "r": 1,
+      "c": 3,
+      "p": "Taiwan",
+      "g": "british",
+      "d": "1900-12-31",
+      "m": "households"
+     },
+     {
+      "r": 1,
+      "c": 6,
+      "p": "Taiwan",
+      "g": "british",
+      "d": "1899-12-31"
+     },
+     {
+      "r": 1,
+      "c": 5,
+      "p": "Taiwan",
+      "g": "british",
+      "d": "1899-12-31",
+      "m": "households"
+     },
+     {
+      "r": 2,
+      "c": 2,
+      "p": "Taiwan",
+      "g": "american",
+      "d": "1901-12-31"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "p": "Taiwan",
+      "g": "american",
+      "d": "1901-12-31",
+      "m": "households"
+     },
+     {
+      "r": 2,
+      "c": 4,
+      "p": "Taiwan",
+      "g": "american",
+      "d": "1900-12-31"
+     },
+     {
+      "r": 2,
+      "c": 3,
+      "p": "Taiwan",
+      "g": "american",
+      "d": "1900-12-31",
+      "m": "households"
+     },
+     {
+      "r": 2,
+      "c": 6,
+      "p": "Taiwan",
+      "g": "american",
+      "d": "1899-12-31"
+     },
+     {
+      "r": 2,
+      "c": 5,
+      "p": "Taiwan",
+      "g": "american",
+      "d": "1899-12-31",
+      "m": "households"
+     },
+     {
+      "r": 3,
+      "c": 2,
+      "p": "Taiwan",
+      "g": "german",
+      "d": "1901-12-31"
+     },
+     {
+      "r": 3,
+      "c": 1,
+      "p": "Taiwan",
+      "g": "german",
+      "d": "1901-12-31",
+      "m": "households"
+     },
+     {
+      "r": 3,
+      "c": 4,
+      "p": "Taiwan",
+      "g": "german",
+      "d": "1900-12-31"
+     },
+     {
+      "r": 3,
+      "c": 3,
+      "p": "Taiwan",
+      "g": "german",
+      "d": "1900-12-31",
+      "m": "households"
+     },
+     {
+      "r": 3,
+      "c": 6,
+      "p": "Taiwan",
+      "g": "german",
+      "d": "1899-12-31"
+     },
+     {
+      "r": 3,
+      "c": 5,
+      "p": "Taiwan",
+      "g": "german",
+      "d": "1899-12-31",
+      "m": "households"
+     },
+     {
+      "r": 4,
+      "c": 2,
+      "p": "Taiwan",
+      "g": "dutch",
+      "d": "1901-12-31"
+     },
+     {
+      "r": 4,
+      "c": 1,
+      "p": "Taiwan",
+      "g": "dutch",
+      "d": "1901-12-31",
+      "m": "households"
+     },
+     {
+      "r": 4,
+      "c": 4,
+      "p": "Taiwan",
+      "g": "dutch",
+      "d": "1900-12-31"
+     },
+     {
+      "r": 4,
+      "c": 3,
+      "p": "Taiwan",
+      "g": "dutch",
+      "d": "1900-12-31",
+      "m": "households"
+     },
+     {
+      "r": 4,
+      "c": 6,
+      "p": "Taiwan",
+      "g": "dutch",
+      "d": "1899-12-31"
+     },
+     {
+      "r": 4,
+      "c": 5,
+      "p": "Taiwan",
+      "g": "dutch",
+      "d": "1899-12-31",
+      "m": "households"
+     },
+     {
+      "r": 5,
+      "c": 2,
+      "p": "Taiwan",
+      "g": "portuguese",
+      "d": "1901-12-31"
+     },
+     {
+      "r": 5,
+      "c": 1,
+      "p": "Taiwan",
+      "g": "portuguese",
+      "d": "1901-12-31",
+      "m": "households"
+     },
+     {
+      "r": 5,
+      "c": 4,
+      "p": "Taiwan",
+      "g": "portuguese",
+      "d": "1900-12-31"
+     },
+     {
+      "r": 5,
+      "c": 3,
+      "p": "Taiwan",
+      "g": "portuguese",
+      "d": "1900-12-31",
+      "m": "households"
+     },
+     {
+      "r": 5,
+      "c": 6,
+      "p": "Taiwan",
+      "g": "portuguese",
+      "d": "1899-12-31"
+     },
+     {
+      "r": 5,
+      "c": 5,
+      "p": "Taiwan",
+      "g": "portuguese",
+      "d": "1899-12-31",
+      "m": "households"
+     },
+     {
+      "r": 6,
+      "c": 2,
+      "p": "Taiwan",
+      "g": "spanish",
+      "d": "1901-12-31"
+     },
+     {
+      "r": 6,
+      "c": 1,
+      "p": "Taiwan",
+      "g": "spanish",
+      "d": "1901-12-31",
+      "m": "households"
+     },
+     {
+      "r": 6,
+      "c": 4,
+      "p": "Taiwan",
+      "g": "spanish",
+      "d": "1900-12-31"
+     },
+     {
+      "r": 6,
+      "c": 3,
+      "p": "Taiwan",
+      "g": "spanish",
+      "d": "1900-12-31",
+      "m": "households"
+     },
+     {
+      "r": 6,
+      "c": 6,
+      "p": "Taiwan",
+      "g": "spanish",
+      "d": "1899-12-31"
+     },
+     {
+      "r": 6,
+      "c": 5,
+      "p": "Taiwan",
+      "g": "spanish",
+      "d": "1899-12-31",
+      "m": "households"
+     },
+     {
+      "r": 7,
+      "c": 2,
+      "p": "Taiwan",
+      "g": "foreign",
+      "d": "1901-12-31"
+     },
+     {
+      "r": 7,
+      "c": 1,
+      "p": "Taiwan",
+      "g": "foreign",
+      "d": "1901-12-31",
+      "m": "households"
+     },
+     {
+      "r": 7,
+      "c": 4,
+      "p": "Taiwan",
+      "g": "foreign",
+      "d": "1900-12-31"
+     },
+     {
+      "r": 7,
+      "c": 3,
+      "p": "Taiwan",
+      "g": "foreign",
+      "d": "1900-12-31",
+      "m": "households"
+     },
+     {
+      "r": 7,
+      "c": 6,
+      "p": "Taiwan",
+      "g": "foreign",
+      "d": "1899-12-31"
+     },
+     {
+      "r": 7,
+      "c": 5,
+      "p": "Taiwan",
+      "g": "foreign",
+      "d": "1899-12-31",
+      "m": "households"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-tokei-1903:p0617_2",
+  "skip": "births only"
+ },
+ {
+  "t": "japan-tokei-1903:p0618_1",
+  "skip": "deaths only"
+ },
+ {
+  "t": "japan-tokei-1903:p0618_2",
+  "skip": "deaths only"
+ },
+ {
+  "t": "japan-tokei-1903:p0619_1",
+  "skip": "deaths only"
+ },
+ {
+  "t": "japan-tokei-1903:p0619_2",
+  "skip": "deaths only"
+ },
+ {
+  "t": "japan-tokei-1903:p0620_1",
+  "skip": "marriages divorces spouses"
+ },
+ {
+  "t": "japan-tokei-1903:p0063_1",
+  "x": [
+   {
+    "d": "1902-12-31",
+    "g": "japanese",
+    "b": "other",
+    "pt": "city",
+    "n": "Japanese resident abroad, reported to consulates (not complete); upper figure of stacked cells (Taiwanese ※ lower lines not included); city consular district, not the whole city or country",
+    "only": [
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "rp": {
+     "2": "Beijing",
+     "3": "Tianjin",
+     "4": "Shanghai",
+     "5": "Yantai",
+     "7": "Nanjing",
+     "8": "Suzhou",
+     "9": "Hangzhou",
+     "10": "Hankou",
+     "11": "Fuzhou",
+     "12": "Shashi",
+     "13": "Chongqing",
+     "14": "Guangzhou",
+     "15": "Xiamen"
+    },
+    "cols": [
+     {
+      "c": 11
+     },
+     {
+      "c": 9,
+      "m": "male"
+     },
+     {
+      "c": 10,
+      "m": "female"
+     }
+    ],
+    "in": "China"
+   },
+   {
+    "d": "1902-12-31",
+    "g": "japanese",
+    "b": "other",
+    "pt": "city",
+    "n": "Japanese resident abroad, reported to consulates (not complete); upper figure of stacked cells (Taiwanese ※ lower lines not included); city consular district, not the whole city or country",
+    "only": [
+     6
+    ],
+    "rp": {
+     "6": "Newchwang"
+    },
+    "cols": [
+     {
+      "c": 11
+     },
+     {
+      "c": 9,
+      "m": "male"
+     },
+     {
+      "c": 10,
+      "m": "female"
+     }
+    ],
+    "in": "Manchuria"
+   },
+   {
+    "d": "1902-12-31",
+    "g": "japanese",
+    "b": "other",
+    "pt": "city",
+    "n": "Japanese resident abroad, reported to consulates (not complete); upper figure of stacked cells (Taiwanese ※ lower lines not included); city consular district, not the whole city or country",
+    "only": [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ],
+    "rp": {
+     "21": "Seoul",
+     "22": "Busan",
+     "23": "仁川",
+     "24": "Wonsan",
+     "25": "Mokpo",
+     "26": "Gunsan",
+     "27": "鎭南浦",
+     "28": "Pyongyang",
+     "29": "馬山",
+     "30": "城津"
+    },
+    "cols": [
+     {
+      "c": 11
+     },
+     {
+      "c": 9,
+      "m": "male"
+     },
+     {
+      "c": 10,
+      "m": "female"
+     }
+    ],
+    "in": "Korea"
+   },
+   {
+    "d": "1902-12-31",
+    "g": "japanese",
+    "b": "other",
+    "pt": "city",
+    "n": "Japanese resident abroad, reported to consulates (not complete); upper figure of stacked cells (Taiwanese ※ lower lines not included); city consular district, not the whole city or country",
+    "only": [
+     33,
+     36,
+     37,
+     38,
+     59,
+     60
+    ],
+    "rp": {
+     "33": "Vladivostok",
+     "36": "Khabarovsk",
+     "37": "Blagoveshchensk",
+     "38": "Nikolayevsk",
+     "59": "Saint Petersburg",
+     "60": "Moscow"
+    },
+    "cols": [
+     {
+      "c": 11
+     },
+     {
+      "c": 9,
+      "m": "male"
+     },
+     {
+      "c": 10,
+      "m": "female"
+     }
+    ],
+    "in": "Russia"
+   },
+   {
+    "d": "1902-12-31",
+    "g": "japanese",
+    "b": "other",
+    "pt": "island",
+    "n": "Japanese resident abroad, reported to consulates (not complete); upper figure of stacked cells (Taiwanese ※ lower lines not included); city consular district, not the whole city or country",
+    "only": [
+     34
+    ],
+    "rp": {
+     "34": "Russian Sakhalin"
+    },
+    "cols": [
+     {
+      "c": 11
+     },
+     {
+      "c": 9,
+      "m": "male"
+     },
+     {
+      "c": 10,
+      "m": "female"
+     }
+    ],
+    "in": "Russia"
+   },
+   {
+    "d": "1902-12-31",
+    "g": "japanese",
+    "b": "other",
+    "pt": "city",
+    "n": "Japanese resident abroad, reported to consulates (not complete); upper figure of stacked cells (Taiwanese ※ lower lines not included); city consular district, not the whole city or country",
+    "only": [
+     41
+    ],
+    "rp": {
+     "41": "Bangkok"
+    },
+    "cols": [
+     {
+      "c": 11
+     },
+     {
+      "c": 9,
+      "m": "male"
+     },
+     {
+      "c": 10,
+      "m": "female"
+     }
+    ],
+    "in": "Siam"
+   },
+   {
+    "d": "1902-12-31",
+    "g": "japanese",
+    "b": "other",
+    "pt": "city",
+    "n": "Japanese resident abroad, reported to consulates (not complete); upper figure of stacked cells (Taiwanese ※ lower lines not included); city consular district, not the whole city or country",
+    "only": [
+     43,
+     44,
+     45,
+     46,
+     47,
+     51,
+     55,
+     63,
+     64,
+     65,
+     69,
+     73,
+     74,
+     77,
+     78,
+     81,
+     86,
+     89,
+     91,
+     131,
+     138,
+     139
+    ],
+    "rp": {
+     "43": "Hong Kong",
+     "44": "Bombay",
+     "45": "Singapore",
+     "46": "Penang",
+     "47": "Malacca",
+     "51": "Macao",
+     "55": "Glasgow",
+     "63": "Paris",
+     "64": "Lyon",
+     "65": "Marseille",
+     "69": "Berlin",
+     "73": "Vienna",
+     "74": "Prague",
+     "77": "Geneva",
+     "78": "Zurich",
+     "81": "Rome",
+     "86": "Antwerp",
+     "89": "The Hague",
+     "91": "Copenhagen",
+     "131": "Mexico City",
+     "138": "Petropolis",
+     "139": "Santos"
+    },
+    "cols": [
+     {
+      "c": 11
+     },
+     {
+      "c": 9,
+      "m": "male"
+     },
+     {
+      "c": 10,
+      "m": "female"
+     }
+    ]
+   },
+   {
+    "d": "1902-12-31",
+    "g": "japanese",
+    "b": "other",
+    "pt": "city",
+    "n": "Japanese resident abroad, reported to consulates (not complete); upper figure of stacked cells (Taiwanese ※ lower lines not included); city consular district, not the whole city or country",
+    "only": [
+     95,
+     97,
+     98,
+     99,
+     103,
+     109,
+     110,
+     111
+    ],
+    "rp": {
+     "95": "New York",
+     "97": "Chicago",
+     "98": "San Francisco",
+     "99": "Oakland",
+     "103": "Portland",
+     "109": "Seattle",
+     "110": "Tacoma",
+     "111": "Spokane"
+    },
+    "cols": [
+     {
+      "c": 11
+     },
+     {
+      "c": 9,
+      "m": "male"
+     },
+     {
+      "c": 10,
+      "m": "female"
+     }
+    ],
+    "in": "United States"
+   },
+   {
+    "d": "1902-12-31",
+    "g": "japanese",
+    "b": "other",
+    "pt": "region",
+    "n": "Japanese resident abroad, reported to consulates (not complete); upper figure of stacked cells (Taiwanese ※ lower lines not included); city consular district, not the whole city or country",
+    "only": [
+     105,
+     106,
+     107,
+     108,
+     113,
+     114,
+     115,
+     116
+    ],
+    "rp": {
+     "105": "Arizona",
+     "106": "Utah",
+     "107": "Colorado",
+     "108": "Nevada",
+     "113": "Idaho",
+     "114": "Montana",
+     "115": "Wyoming",
+     "116": "Alaska"
+    },
+    "cols": [
+     {
+      "c": 11
+     },
+     {
+      "c": 9,
+      "m": "male"
+     },
+     {
+      "c": 10,
+      "m": "female"
+     }
+    ],
+    "in": "United States"
+   },
+   {
+    "d": "1902-12-31",
+    "g": "japanese",
+    "b": "other",
+    "pt": "city",
+    "n": "Japanese resident abroad, reported to consulates (not complete); upper figure of stacked cells (Taiwanese ※ lower lines not included); city consular district, not the whole city or country",
+    "only": [
+     120,
+     121
+    ],
+    "rp": {
+     "120": "Vancouver",
+     "121": "Victoria"
+    },
+    "cols": [
+     {
+      "c": 11
+     },
+     {
+      "c": 9,
+      "m": "male"
+     },
+     {
+      "c": 10,
+      "m": "female"
+     }
+    ],
+    "in": "Canada"
+   },
+   {
+    "d": "1902-12-31",
+    "g": "japanese",
+    "b": "other",
+    "pt": "island",
+    "n": "Japanese resident abroad, reported to consulates (not complete); upper figure of stacked cells (Taiwanese ※ lower lines not included); city consular district, not the whole city or country",
+    "only": [
+     144
+    ],
+    "rp": {
+     "144": "Hawaii"
+    },
+    "cols": [
+     {
+      "c": 11
+     },
+     {
+      "c": 9,
+      "m": "male"
+     },
+     {
+      "c": 10,
+      "m": "female"
+     }
+    ]
+   },
+   {
+    "d": "1902-12-31",
+    "g": "japanese",
+    "b": "other",
+    "pt": "city",
+    "n": "Japanese resident abroad, reported to consulates (not complete); upper figure of stacked cells (Taiwanese ※ lower lines not included); city consular district, not the whole city or country",
+    "only": [
+     145
+    ],
+    "rp": {
+     "145": "Manila"
+    },
+    "cols": [
+     {
+      "c": 11
+     },
+     {
+      "c": 9,
+      "m": "male"
+     },
+     {
+      "c": 10,
+      "m": "female"
+     }
+    ],
+    "in": "Philippines"
+   },
+   {
+    "d": "1902-12-31",
+    "g": "japanese",
+    "b": "other",
+    "pt": "city",
+    "n": "Japanese resident abroad, reported to consulates (not complete); upper figure of stacked cells (Taiwanese ※ lower lines not included); city consular district, not the whole city or country",
+    "only": [
+     148,
+     149,
+     150,
+     151,
+     152,
+     153,
+     154
+    ],
+    "rp": {
+     "148": "Townsville",
+     "149": "Brisbane",
+     "150": "Thursday Island",
+     "151": "Rockhampton",
+     "152": "Port Darwin",
+     "153": "Broome",
+     "154": "Cossack"
+    },
+    "cols": [
+     {
+      "c": 11
+     },
+     {
+      "c": 9,
+      "m": "male"
+     },
+     {
+      "c": 10,
+      "m": "female"
+     }
+    ],
+    "in": "Australia"
+   },
+   {
+    "d": "1902-12-31",
+    "g": "japanese",
+    "b": "other",
+    "pt": "region",
+    "n": "Japanese resident abroad, reported to consulates (not complete); upper figure of stacked cells (Taiwanese ※ lower lines not included); city consular district, not the whole city or country",
+    "only": [
+     155
+    ],
+    "rp": {
+     "155": "New South Wales"
+    },
+    "cols": [
+     {
+      "c": 11
+     },
+     {
+      "c": 9,
+      "m": "male"
+     },
+     {
+      "c": 10,
+      "m": "female"
+     }
+    ],
+    "in": "Australia"
+   },
+   {
+    "d": "1902-12-31",
+    "g": "japanese",
+    "b": "other",
+    "pt": "island",
+    "n": "Japanese resident abroad, reported to consulates (not complete); upper figure of stacked cells (Taiwanese ※ lower lines not included); city consular district, not the whole city or country",
+    "only": [
+     158
+    ],
+    "rp": {
+     "158": "New Caledonia"
+    },
+    "cols": [
+     {
+      "c": 11
+     },
+     {
+      "c": 9,
+      "m": "male"
+     },
+     {
+      "c": 10,
+      "m": "female"
+     }
+    ]
+   },
+   {
+    "d": "1902-12-31",
+    "g": "japanese",
+    "b": "other",
+    "pt": "country",
+    "n": "Japanese resident abroad, reported to consulates (not complete); total of the consular districts of the country (upper figures; Taiwanese ※ not included)",
+    "only": [
+     19,
+     31,
+     57,
+     67,
+     71,
+     79,
+     83,
+     87,
+     118,
+     129,
+     134,
+     140,
+     156
+    ],
+    "rp": {
+     "19": "China",
+     "31": "Korea",
+     "57": "United Kingdom",
+     "67": "France",
+     "71": "Germany",
+     "79": "Switzerland",
+     "83": "Italy",
+     "87": "Belgium",
+     "118": "United States",
+     "129": "Canada",
+     "134": "Mexico",
+     "140": "Brazil",
+     "156": "Australia"
+    },
+    "cols": [
+     {
+      "c": 11
+     },
+     {
+      "c": 9,
+      "m": "male"
+     },
+     {
+      "c": 10,
+      "m": "female"
+     }
+    ]
+   },
+   {
+    "d": "1902-12-31",
+    "g": "japanese",
+    "b": "other",
+    "pt": "other",
+    "n": "Japanese resident abroad, reported to consulates (not complete); grand total (upper figures; Taiwanese ※ not included)",
+    "only": [
+     160
+    ],
+    "rp": {
+     "160": "World"
+    },
+    "cols": [
+     {
+      "c": 11
+     },
+     {
+      "c": 9,
+      "m": "male"
+     },
+     {
+      "c": 10,
+      "m": "female"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-tokei-1903:p0066_1",
+  "x": [
+   {
+    "pt": "prefecture",
+    "in": "Japan",
+    "only": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     40,
+     41,
+     42,
+     43,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     54,
+     55
+    ],
+    "d": "1902-12-31",
+    "g": "foreign",
+    "b": "other",
+    "n": "foreign residents, excluding legation and consulate staff",
+    "cols": [
+     {
+      "c": 3
+     },
+     {
+      "c": 1,
+      "m": "male"
+     },
+     {
+      "c": 2,
+      "m": "female"
+     }
+    ]
+   },
+   {
+    "pt": "region",
+    "in": "Japan",
+    "only": [
+     17,
+     26,
+     38,
+     44,
+     53
+    ],
+    "rp": {
+     "17": "本州中區",
+     "26": "本州北區",
+     "38": "本州西區",
+     "44": "四國區",
+     "53": "九州區"
+    },
+    "d": "1902-12-31",
+    "g": "foreign",
+    "b": "other",
+    "n": "foreign residents, excluding legation and consulate staff",
+    "cols": [
+     {
+      "c": 3
+     },
+     {
+      "c": 1,
+      "m": "male"
+     },
+     {
+      "c": 2,
+      "m": "female"
+     }
+    ]
+   },
+   {
+    "pt": "country",
+    "in": "Japan",
+    "only": [
+     56
+    ],
+    "rp": {
+     "56": "Japan proper"
+    },
+    "d": "1902-12-31",
+    "g": "foreign",
+    "b": "other",
+    "n": "foreign residents, excluding legation and consulate staff",
+    "cols": [
+     {
+      "c": 3
+     },
+     {
+      "c": 1,
+      "m": "male"
+     },
+     {
+      "c": 2,
+      "m": "female"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-tokei-1903:p0067_1",
+  "x": [
+   {
+    "rows": "cells",
+    "d": "1902-12-31",
+    "b": "other",
+    "n": "foreign residents by nationality (small groups without a group name on this page left out)",
+    "cells": [
+     {
+      "r": 0,
+      "c": 3,
+      "p": "Japan proper",
+      "g": "chinese"
+     },
+     {
+      "r": 0,
+      "c": 1,
+      "p": "Japan proper",
+      "g": "chinese",
+      "m": "male"
+     },
+     {
+      "r": 0,
+      "c": 2,
+      "p": "Japan proper",
+      "g": "chinese",
+      "m": "female"
+     },
+     {
+      "r": 1,
+      "c": 3,
+      "p": "Japan proper",
+      "g": "korean"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "p": "Japan proper",
+      "g": "korean",
+      "m": "male"
+     },
+     {
+      "r": 1,
+      "c": 2,
+      "p": "Japan proper",
+      "g": "korean",
+      "m": "female"
+     },
+     {
+      "r": 2,
+      "c": 3,
+      "p": "Japan proper",
+      "g": "persian"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "p": "Japan proper",
+      "g": "persian",
+      "m": "male"
+     },
+     {
+      "r": 2,
+      "c": 2,
+      "p": "Japan proper",
+      "g": "persian",
+      "m": "female"
+     },
+     {
+      "r": 4,
+      "c": 3,
+      "p": "Japan proper",
+      "g": "turkish"
+     },
+     {
+      "r": 4,
+      "c": 1,
+      "p": "Japan proper",
+      "g": "turkish",
+      "m": "male"
+     },
+     {
+      "r": 4,
+      "c": 2,
+      "p": "Japan proper",
+      "g": "turkish",
+      "m": "female"
+     },
+     {
+      "r": 5,
+      "c": 3,
+      "p": "Japan proper",
+      "g": "british"
+     },
+     {
+      "r": 5,
+      "c": 1,
+      "p": "Japan proper",
+      "g": "british",
+      "m": "male"
+     },
+     {
+      "r": 5,
+      "c": 2,
+      "p": "Japan proper",
+      "g": "british",
+      "m": "female"
+     },
+     {
+      "r": 6,
+      "c": 3,
+      "p": "Japan proper",
+      "g": "canadian",
+      "n": "British subjects of Canada (英領加拿太)"
+     },
+     {
+      "r": 6,
+      "c": 1,
+      "p": "Japan proper",
+      "g": "canadian",
+      "m": "male",
+      "n": "British subjects of Canada (英領加拿太)"
+     },
+     {
+      "r": 6,
+      "c": 2,
+      "p": "Japan proper",
+      "g": "canadian",
+      "m": "female",
+      "n": "British subjects of Canada (英領加拿太)"
+     },
+     {
+      "r": 7,
+      "c": 3,
+      "p": "Japan proper",
+      "g": "indian",
+      "n": "British subjects of India (英領印度)"
+     },
+     {
+      "r": 7,
+      "c": 1,
+      "p": "Japan proper",
+      "g": "indian",
+      "m": "male",
+      "n": "British subjects of India (英領印度)"
+     },
+     {
+      "r": 7,
+      "c": 2,
+      "p": "Japan proper",
+      "g": "indian",
+      "m": "female",
+      "n": "British subjects of India (英領印度)"
+     },
+     {
+      "r": 8,
+      "c": 3,
+      "p": "Japan proper",
+      "g": "australian",
+      "n": "British subjects of Australia (英領濠洲)"
+     },
+     {
+      "r": 8,
+      "c": 1,
+      "p": "Japan proper",
+      "g": "australian",
+      "m": "male",
+      "n": "British subjects of Australia (英領濠洲)"
+     },
+     {
+      "r": 8,
+      "c": 2,
+      "p": "Japan proper",
+      "g": "australian",
+      "m": "female",
+      "n": "British subjects of Australia (英領濠洲)"
+     },
+     {
+      "r": 9,
+      "c": 3,
+      "p": "Japan proper",
+      "g": "french"
+     },
+     {
+      "r": 9,
+      "c": 1,
+      "p": "Japan proper",
+      "g": "french",
+      "m": "male"
+     },
+     {
+      "r": 9,
+      "c": 2,
+      "p": "Japan proper",
+      "g": "french",
+      "m": "female"
+     },
+     {
+      "r": 11,
+      "c": 3,
+      "p": "Japan proper",
+      "g": "german"
+     },
+     {
+      "r": 11,
+      "c": 1,
+      "p": "Japan proper",
+      "g": "german",
+      "m": "male"
+     },
+     {
+      "r": 11,
+      "c": 2,
+      "p": "Japan proper",
+      "g": "german",
+      "m": "female"
+     },
+     {
+      "r": 12,
+      "c": 3,
+      "p": "Japan proper",
+      "g": "russian"
+     },
+     {
+      "r": 12,
+      "c": 1,
+      "p": "Japan proper",
+      "g": "russian",
+      "m": "male"
+     },
+     {
+      "r": 12,
+      "c": 2,
+      "p": "Japan proper",
+      "g": "russian",
+      "m": "female"
+     },
+     {
+      "r": 13,
+      "c": 3,
+      "p": "Japan proper",
+      "g": "austrian",
+      "n": "Austria-Hungary"
+     },
+     {
+      "r": 13,
+      "c": 1,
+      "p": "Japan proper",
+      "g": "austrian",
+      "m": "male",
+      "n": "Austria-Hungary"
+     },
+     {
+      "r": 13,
+      "c": 2,
+      "p": "Japan proper",
+      "g": "austrian",
+      "m": "female",
+      "n": "Austria-Hungary"
+     },
+     {
+      "r": 14,
+      "c": 3,
+      "p": "Japan proper",
+      "g": "swiss"
+     },
+     {
+      "r": 14,
+      "c": 1,
+      "p": "Japan proper",
+      "g": "swiss",
+      "m": "male"
+     },
+     {
+      "r": 14,
+      "c": 2,
+      "p": "Japan proper",
+      "g": "swiss",
+      "m": "female"
+     },
+     {
+      "r": 15,
+      "c": 3,
+      "p": "Japan proper",
+      "g": "italian"
+     },
+     {
+      "r": 15,
+      "c": 1,
+      "p": "Japan proper",
+      "g": "italian",
+      "m": "male"
+     },
+     {
+      "r": 15,
+      "c": 2,
+      "p": "Japan proper",
+      "g": "italian",
+      "m": "female"
+     },
+     {
+      "r": 16,
+      "c": 3,
+      "p": "Japan proper",
+      "g": "belgian"
+     },
+     {
+      "r": 16,
+      "c": 1,
+      "p": "Japan proper",
+      "g": "belgian",
+      "m": "male"
+     },
+     {
+      "r": 16,
+      "c": 2,
+      "p": "Japan proper",
+      "g": "belgian",
+      "m": "female"
+     },
+     {
+      "r": 17,
+      "c": 3,
+      "p": "Japan proper",
+      "g": "spanish"
+     },
+     {
+      "r": 17,
+      "c": 1,
+      "p": "Japan proper",
+      "g": "spanish",
+      "m": "male"
+     },
+     {
+      "r": 17,
+      "c": 2,
+      "p": "Japan proper",
+      "g": "spanish",
+      "m": "female"
+     },
+     {
+      "r": 18,
+      "c": 3,
+      "p": "Japan proper",
+      "g": "dutch"
+     },
+     {
+      "r": 18,
+      "c": 1,
+      "p": "Japan proper",
+      "g": "dutch",
+      "m": "male"
+     },
+     {
+      "r": 18,
+      "c": 2,
+      "p": "Japan proper",
+      "g": "dutch",
+      "m": "female"
+     },
+     {
+      "r": 19,
+      "c": 3,
+      "p": "Japan proper",
+      "g": "portuguese"
+     },
+     {
+      "r": 19,
+      "c": 1,
+      "p": "Japan proper",
+      "g": "portuguese",
+      "m": "male"
+     },
+     {
+      "r": 19,
+      "c": 2,
+      "p": "Japan proper",
+      "g": "portuguese",
+      "m": "female"
+     },
+     {
+      "r": 20,
+      "c": 3,
+      "p": "Japan proper",
+      "g": "danish"
+     },
+     {
+      "r": 20,
+      "c": 1,
+      "p": "Japan proper",
+      "g": "danish",
+      "m": "male"
+     },
+     {
+      "r": 20,
+      "c": 2,
+      "p": "Japan proper",
+      "g": "danish",
+      "m": "female"
+     },
+     {
+      "r": 21,
+      "c": 3,
+      "p": "Japan proper",
+      "g": "swedish",
+      "n": "Sweden-Norway (瑞典諾威)"
+     },
+     {
+      "r": 21,
+      "c": 1,
+      "p": "Japan proper",
+      "g": "swedish",
+      "m": "male",
+      "n": "Sweden-Norway (瑞典諾威)"
+     },
+     {
+      "r": 21,
+      "c": 2,
+      "p": "Japan proper",
+      "g": "swedish",
+      "m": "female",
+      "n": "Sweden-Norway (瑞典諾威)"
+     },
+     {
+      "r": 22,
+      "c": 3,
+      "p": "Japan proper",
+      "g": "greek"
+     },
+     {
+      "r": 22,
+      "c": 1,
+      "p": "Japan proper",
+      "g": "greek",
+      "m": "male"
+     },
+     {
+      "r": 22,
+      "c": 2,
+      "p": "Japan proper",
+      "g": "greek",
+      "m": "female"
+     },
+     {
+      "r": 23,
+      "c": 3,
+      "p": "Japan proper",
+      "g": "romanian"
+     },
+     {
+      "r": 23,
+      "c": 1,
+      "p": "Japan proper",
+      "g": "romanian",
+      "m": "male"
+     },
+     {
+      "r": 23,
+      "c": 2,
+      "p": "Japan proper",
+      "g": "romanian",
+      "m": "female"
+     },
+     {
+      "r": 24,
+      "c": 3,
+      "p": "Japan proper",
+      "g": "american"
+     },
+     {
+      "r": 24,
+      "c": 1,
+      "p": "Japan proper",
+      "g": "american",
+      "m": "male"
+     },
+     {
+      "r": 24,
+      "c": 2,
+      "p": "Japan proper",
+      "g": "american",
+      "m": "female"
+     },
+     {
+      "r": 28,
+      "c": 3,
+      "p": "Japan proper",
+      "g": "filipino",
+      "n": "US Philippines (米領比律賓)"
+     },
+     {
+      "r": 28,
+      "c": 1,
+      "p": "Japan proper",
+      "g": "filipino",
+      "m": "male",
+      "n": "US Philippines (米領比律賓)"
+     },
+     {
+      "r": 28,
+      "c": 2,
+      "p": "Japan proper",
+      "g": "filipino",
+      "m": "female",
+      "n": "US Philippines (米領比律賓)"
+     },
+     {
+      "r": 30,
+      "c": 3,
+      "p": "Japan proper",
+      "g": "foreign"
+     },
+     {
+      "r": 30,
+      "c": 1,
+      "p": "Japan proper",
+      "g": "foreign",
+      "m": "male"
+     },
+     {
+      "r": 30,
+      "c": 2,
+      "p": "Japan proper",
+      "g": "foreign",
+      "m": "female"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "t": "japan-tokei-1903:p0409_1",
+  "skip": "seamen's certificates only"
+ }
+]
