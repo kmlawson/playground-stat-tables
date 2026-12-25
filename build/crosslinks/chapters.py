@@ -2423,3 +2423,25 @@ for _k, _v in _JT22.items():
     _t = SERIES["japan-tokei"]["topics"][_k]
     _o = [x for x in _b if x in _t or x == "japan-tokei-1916"]
     SERIES["japan-tokei"]["topics"][_k] = {x: ([_J35.get(c, c) for c in _v] if x == "japan-tokei-1916" else _t[x]) for x in _o}
+
+# No. 33: its separate chapters 34-38 (Hokkaido, Korea, Taiwan, Karafuto, Kwantung) have no topic of their own (as in 1915, No. 36 and No. 35)
+_J33 = {"15 通信及郵便爲替貯金": "15 通信及郵便爲替貯金事業", "19 官廳現業員共濟組合": "19 官廳使用現業員共濟組合"}
+_b.insert(_b.index("japan-tokei-1915"), "japan-tokei-1914")
+for _k, _v in _JT22.items():
+    _t = SERIES["japan-tokei"]["topics"][_k]
+    _o = [x for x in _b if x in _t or x == "japan-tokei-1914"]
+    SERIES["japan-tokei"]["topics"][_k] = {x: ([_J33.get(c, c) for c in _v] if x == "japan-tokei-1914" else _t[x]) for x in _o}
+
+# No. 30 (December 1911): 34 chapters of its own order; 30-34 (Hokkaido, Korea, Taiwan, Karafuto, Kwantung) have no topic of their own
+_J30 = {"Land and climate": ["1 土地", "2 氣象"], "Population": ["3 人口"],
+        "Agriculture, forestry and fisheries": ["4 農業", "5 山林及狩獵", "6 漁業及製鹽"], "Mining and industry": ["7 鑛業", "8 工業及賃金"],
+        "Commerce and banking": ["10 内國商業及會社", "20 銀行及金融", "21 貯金及保險"], "Foreign trade": ["9 外國貿易"],
+        "Transport and communications": ["16 築造", "17 陸運", "18 水運", "19 郵便及電信電話"], "Social work and welfare": ["22 救育及慈惠"],
+        "Education, shrines and religion": ["11 敎育", "12 社寺及敎會"], "Police, public health and disasters": ["14 警察", "23 衞生"],
+        "Justice": ["13 裁判及登記", "15 監獄"], "Public finance": ["26 財政"],
+        "Elections, officials, military, honours and pensions": ["24 陸軍", "25 海軍", "27 爵位勳章及褒章", "28 議員選擧", "29 官吏公吏及恩給"]}
+_b.insert(_b.index("japan-tokei-1914"), "japan-tokei-1911")
+for _k, _v in _J30.items():
+    _t = SERIES["japan-tokei"]["topics"][_k]
+    _o = [x for x in _b if x in _t or x == "japan-tokei-1911"]
+    SERIES["japan-tokei"]["topics"][_k] = {x: (_v if x == "japan-tokei-1911" else _t[x]) for x in _o}
