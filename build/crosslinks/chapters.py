@@ -2445,3 +2445,31 @@ for _k, _v in _J30.items():
     _t = SERIES["japan-tokei"]["topics"][_k]
     _o = [x for x in _b if x in _t or x == "japan-tokei-1911"]
     SERIES["japan-tokei"]["topics"][_k] = {x: (_v if x == "japan-tokei-1911" else _t[x]) for x in _o}
+
+# No. 29 (December 1910): 33 chapters of its own order; 30-33 (Hokkaido, Korea, Taiwan, Karafuto) have no topic of their own
+_J29 = {"Land and climate": ["1 土地", "2 氣象"], "Population": ["3 人口"],
+        "Agriculture, forestry and fisheries": ["4 農業", "5 山林及狩獵", "6 漁業及製鹽"], "Mining and industry": ["7 鑛業", "8 工業及賃金"],
+        "Commerce and banking": ["10 內國商業及會社", "11 銀行及金融", "23 貯金及保險"], "Foreign trade": ["9 外國貿易"],
+        "Transport and communications": ["12 陸運", "13 水運", "14 郵便及電信電話", "15 築造"], "Social work and welfare": ["22 救育及慈惠"],
+        "Education, shrines and religion": ["16 敎育", "17 社寺及敎會"], "Police, public health and disasters": ["19 警察", "21 衞生"],
+        "Justice": ["18 裁判及登記", "20 監獄"], "Public finance": ["26 財政"],
+        "Elections, officials, military, honours and pensions": ["24 陸軍", "25 海軍", "27 爵位勳章及褒章", "28 議員選擧", "29 官吏公吏及恩給"]}
+_b.insert(_b.index("japan-tokei-1911"), "japan-tokei-1910")
+for _k, _v in _J29.items():
+    _t = SERIES["japan-tokei"]["topics"][_k]
+    _o = [x for x in _b if x in _t or x == "japan-tokei-1910"]
+    SERIES["japan-tokei"]["topics"][_k] = {x: (_v if x == "japan-tokei-1910" else _t[x]) for x in _o}
+
+# No. 32 (January 1914): 36 chapters of its own order; 32-36 (Hokkaido, Korea, Taiwan, Karafuto, Kwantung) have no topic of their own
+_J32 = {"Land and climate": ["1 土地", "2 氣象"], "Population": ["3 人口"],
+        "Agriculture, forestry and fisheries": ["4 農業", "5 家畜及家禽", "6 山林及狩獵", "7 漁業及製鹽"], "Mining and industry": ["8 鑛業", "9 工業及賃金", "12 電氣事業及瓦斯事業"],
+        "Commerce and banking": ["11 內國商業及會社", "15 銀行及金融", "16 貯金及保險"], "Foreign trade": ["10 外國貿易"],
+        "Transport and communications": ["13 交通", "14 郵便及電信電話"], "Social work and welfare": ["17 官廳使用現業員共濟組合", "18 救育及慈惠"],
+        "Education, shrines and religion": ["21 教育", "22 社寺及敎會"], "Police, public health and disasters": ["19 災害", "20 衞生", "24 警察"],
+        "Justice": ["23 裁判及登記", "25 監獄"], "Public finance": ["28 財政"],
+        "Elections, officials, military, honours and pensions": ["26 陸軍", "27 海軍", "29 爵位勳章及褒章", "30 議員選擧", "31 官吏、公吏及恩給"]}
+_b.insert(_b.index("japan-tokei-1914"), "japan-tokei-1914-32")
+for _k, _v in _J32.items():
+    _t = SERIES["japan-tokei"]["topics"][_k]
+    _o = [x for x in _b if x in _t or x == "japan-tokei-1914-32"]
+    SERIES["japan-tokei"]["topics"][_k] = {x: (_v if x == "japan-tokei-1914-32" else _t[x]) for x in _o}
