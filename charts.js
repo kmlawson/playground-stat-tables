@@ -45,6 +45,7 @@
   function isTotal(label) {
     const s = String(label || "").replace(/[\s　]/g, "").normalize("NFKC");
     if (!s) return false;
+    if (s.includes("\u2060")) return true;   // a printed total shown in English (book pages' Labels switch marks it so)
     if (TOT.test(s)) return true;
     const sp = s.replace(/[(（][^()（）]*[)）]/g, "");      // 總數(內地), 計（内地人）: a total with a note on what it covers
     if (sp && sp !== s && TOT.test(sp)) return true;
@@ -461,6 +462,12 @@
       let b = -1; V.forEach((v, k) => { if (main(v) && (b < 0 || v.series.length > V[b].series.length)) b = k; });
       if (b > 0) V.unshift(V.splice(b, 1)[0]);
     }
+    // labels in English (book pages' Labels switch): the chart is planned from the printed labels, only its words change
+    if (opt && opt.tr) {
+      const L = opt.tr(table), g = x => { const e = L(x); return !e ? x : isTotal(x) ? e + "\u2060" : e; }, f = x => typeof x === "string" && x ? seg(x).map(g).join(" — ") : x;
+      V.forEach(v => { v.name = f(v.name);
+        [...new Set([...(v.cats || []), ...(v.x || []), ...v.series])].forEach(o => ["label", "short", "group", "pre", "col"].forEach(k => { if (o[k] != null) o[k] = f(o[k]); })); });
+    }
     let p, S, st;
     host.innerHTML = "";
     const tabs = document.createElement("div"); tabs.className = "tc-tabs"; host.appendChild(tabs);
@@ -794,10 +801,11 @@
     const els = [...(root || document).querySelectorAll(".tchart[data-id]:not([data-done])")];
     const go = e => { e.dataset.done = "1"; const t = getTable(e.dataset.id); if (t) mount(e, t, +e.dataset.p, opt); };
     if (!window.IntersectionObserver) { els.forEach(go); return; }
-    if (!IO) IO = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { IO.unobserve(x.target); go(x.target); } }), { rootMargin: "400px" });
-    els.forEach(e => { if (e.offsetParent === null && !e.closest("[hidden]")) IO.observe(e); else IO.observe(e); });
+    if (!IO) IO = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { IO.unobserve(x.target); x.target._go(x.target); } }), { rootMargin: "400px" });
+    // one observer serves every call, so each chart keeps the options of the call that asked for it
+    els.forEach(e => { e._go = go; IO.observe(e); });
   }
   // Whether a table has anything to chart (decides if the Table/Chart switch is shown).
   const chartable = t => (t.parts || []).some(p => !!model(p));
-  window.TableCharts = { mount, mountAll, chartable, _cell: cell, _year: yearOf, _model: model, _plan: plan, _views: views, _defaults: defaults };
+  window.TableCharts = { mount, mountAll, chartable, isTotal, _cell: cell, _year: yearOf, _model: model, _plan: plan, _views: views, _defaults: defaults };
 })();

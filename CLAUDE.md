@@ -12,7 +12,7 @@ Other files to read when the task needs them:
 - **`docs/ndl.md`** — rules for every NDL request: page-image downloads (`../_pipeline/ndl_dl.sh`) and catalogue
   searches (one request at a time, ≥ 5 s apart, back-off, non-identifying User-Agent). Read it before touching NDL.
 - `docs/reference.md` — llm/Codex/agy pipelines, toolkits, kanji numerals, directories, charts, Search, map links.
-- `docs/stages/` — one file per later stage (translations, tags, similar tables, topics and maps, finder pages):
+- `docs/stages/` — one file per later stage (translations, tags, similar tables, topics and maps, finder pages, English labels):
   read the one for the stage you are at.
 - `../queue.md` — the book log (what is done, where, which model, special instructions per book).
 - `docs/later-tasks.md` — agreed tasks not yet done; check it when idle.

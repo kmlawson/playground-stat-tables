@@ -68,8 +68,11 @@ td.nw,th.nw{white-space:nowrap}.ver{color:var(--muted);font-size:12px}.vrow{disp
 .xlc a{margin-right:12px;white-space:nowrap}
 .xlo{display:inline-flex;align-items:stretch;margin:2px 8px 2px 0;border:1px solid var(--line);border-radius:5px;background:var(--panel);white-space:nowrap;line-height:1.7;overflow:hidden;vertical-align:middle}
 .xlo a{padding:1px 9px;display:flex;align-items:center}
-.cmpb{font-size:12px;padding:1px 9px;border:0;border-left:1px solid var(--line);border-radius:0;background:var(--hi);color:var(--ink)}
+.cmpi,.cmpb::before{content:"";display:inline-block;box-sizing:border-box;width:15px;height:11px;border:1.5px solid currentColor;border-radius:2px;background:linear-gradient(currentColor,currentColor) center/1.5px 100% no-repeat}
+.cmpb{display:flex;align-items:center;cursor:pointer;font-size:12px;padding:1px 7px;border:0;border-left:1px solid var(--line);border-radius:0;background:var(--hi);color:var(--ink)}
 .cmpb:hover{background:var(--accent);color:var(--accent-ink)}
+th.wen:not([colspan]){min-width:7.5em;max-width:10.5em;white-space:normal}td.wen{max-width:24em;white-space:normal}.lsw{align-items:center}.lsw i{font-style:normal;font-size:13px;color:var(--muted);padding:0 8px;border-right:1px solid var(--line)}
+.le{display:block;font-size:.86em;color:var(--muted);font-weight:normal;line-height:1.25}
 .xln{font-style:italic;line-height:1.4;margin-top:2px}
 #cmp{overflow:auto;padding:18px 22px;border-left:1px solid var(--line);min-width:0;background:var(--panel)}
 #cmp .cmphead{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
@@ -246,6 +249,7 @@ function cells(s){
 const ONE=/^[一二三四五六七八九]$/;
 return (s,full)=>full==="cells"?cells(s):full==="digits"?(typeof s==="string"&&ONE.test(s.trim())?pos(s.trim()):conv(s,false)):conv(s,full)})();
 
+const LABS=false,THISBOOK="china-smc-1882";
 const KNFULL=false;let NF="a";try{NF=localStorage.getItem("numform")||"a"}catch(e){}
 const kn=(s,q)=>NF==="a"?KN(s,KNFULL):s;
 const ORIG={"u": "https://archive.org/details/Shanghai-Municipal-Council-Report-for-the-Year-1882-and-Budget-for-the-Year-1883", "l": "the Internet Archive"};const CITE={"a": "", "t": "Shanghai Municipal Council Report 1882", "p": "Shanghai Municipal Council, Shanghai, 1883", "u": "https://archive.org/details/Shanghai-Municipal-Council-Report-for-the-Year-1882-and-Budget-for-the-Year-1883"};
@@ -293,8 +297,12 @@ function hasChart(t){return CHARTIDS.has(t.id)&&window.TableCharts&&TableCharts.
 function vsw(){return `<div class="vsw" role="group" aria-label="Show table, chart or both">${[["table","Table"],["chart","Chart"],["both","Both"]].map(([v,l])=>`<button type="button" data-vw="${v}" class="${VW===v?"on":""}">${l}</button>`).join("")}</div>`}
 function knHas(t){if(t._kn===undefined)t._kn=(t.parts||[]).some(p=>[...p.columns,...p.rows.flat()].some(c=>typeof c==="string"&&KN(c,KNFULL)!==c));return t._kn}
 function nsw(){return `<div class="vsw nsw" role="group" aria-label="Numerals" title="Kanji numerals are shown as Arabic numerals for reading; the data, the downloads and the CSV keep them as printed">${[["a","Arabic"],["p","As printed"]].map(([v,l])=>`<button type="button" data-nf="${v}" class="${NF===v?"on":""}">${l}</button>`).join("")}</div>`}
-function setVW(v){VW=v;try{localStorage.setItem("tview",v)}catch(e){}document.body.classList.remove("vw-table","vw-chart","vw-both");document.body.classList.add("vw-"+v);document.querySelectorAll(".vsw button").forEach(b=>b.classList.toggle("on",b.dataset.vw===v));chartsGo()}
-function chartsGo(){if(window.TableCharts)TableCharts.mountAll(document.getElementById("main"),id=>T.find(x=>x.id===id),{marked:MARKED});if(window.DayChart)DayChart.mountAll(document.getElementById("main"),id=>T.find(x=>x.id===id),()=>T)}
+// Labels switch (Original / English / Both): the English of a volume's headings and row labels is in data/labels/<slug>.json
+let LV="o";try{LV=localStorage.getItem("lablang")||"o"}catch(e){}const LABD={};
+function loadLabs(s){return LABD[s]||(LABD[s]=fetch("../../data/labels/"+s+".json").then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>LABD[s]=d).catch(()=>LABD[s]={}))}
+function lsw(){return `<div class="vsw lsw" role="group" aria-label="Language of row and column labels" title="Row and column labels: as printed, in English, or both. The English is an LLM translation; downloads keep the labels as printed"><i>Labels</i>${[["o","Original"],["e","English"],["b","Both"]].map(([v,l])=>`<button type="button" data-lv="${v}" class="${LV===v?"on":""}">${l}</button>`).join("")}</div>`}
+function setVW(v){VW=v;try{localStorage.setItem("tview",v)}catch(e){}document.body.classList.remove("vw-table","vw-chart","vw-both");document.body.classList.add("vw-"+v);document.querySelectorAll(".vsw button[data-vw]").forEach(b=>b.classList.toggle("on",b.dataset.vw===v));chartsGo()}
+function chartsGo(){if(window.TableCharts)TableCharts.mountAll(document.getElementById("main"),id=>T.find(x=>x.id===id),{marked:MARKED,tr:LV==="e"&&LABS?(t=>{labSet(t,THISBOOK);return LAB}):null});if(window.DayChart)DayChart.mountAll(document.getElementById("main"),id=>T.find(x=>x.id===id),()=>T)}
 // 1, 2, 3: Table, Chart, Both, on views that offer the choice (ignored while typing in a field)
 // Immediate English tooltip for [data-en] (book-specific label translations): one fixed box, so the table's scroll frame never clips it
 (function(){let tip=null,cur=null;const show=el=>{if(!tip){tip=document.createElement("div");tip.id="entip";tip.setAttribute("role","tooltip");document.body.appendChild(tip)}
@@ -307,7 +315,14 @@ function chartsGo(){if(window.TableCharts)TableCharts.mountAll(document.getEleme
 document.addEventListener("keydown",e=>{const v={"1":"table","2":"chart","3":"both"}[e.key];if(!v||e.altKey||e.ctrlKey||e.metaKey||e.repeat)return;
  const ae=document.activeElement;if(ae&&(/INPUT|SELECT|TEXTAREA/.test(ae.tagName)||ae.isContentEditable))return;
  if(document.querySelector(".vsw button[data-vw]"))setVW(v)});
-document.addEventListener("click",e=>{const n=e.target.closest(".nsw button");if(n){NF=n.dataset.nf;try{localStorage.setItem("numform",NF)}catch(x){}const m=$("#main"),y=m.scrollTop,w=scrollY;route();m.scrollTop=y;scrollTo(0,w);return}const b=e.target.closest(".vsw button");if(b)setVW(b.dataset.vw)});
+// draw the tables on the page again after a change of the Labels switch, keeping the first one in view where it is
+function lvDraw(){if(location.hash.includes("~")){route();return}const q=$("#q").value.trim(),S=()=>[...document.querySelectorAll("#main section.tbl")],top=x=>x.getBoundingClientRect().top;
+ const k=S().findIndex(x=>x.getBoundingClientRect().bottom>60);const y=k<0?0:top(S()[k]);
+ S().forEach(x=>{const t=T.find(z=>"t-"+z.id===x.id);if(t)x.outerHTML=tableHTML(t,q)});
+ document.querySelectorAll("#main table").forEach(initSort);chartsGo();mark();anSync();
+ if(k>=0){const d=top(S()[k])-y;(matchMedia("(max-width:760px)").matches?window:$("#main")).scrollBy(0,d)}
+ if(cmpS)showCmp()}
+document.addEventListener("click",e=>{const l=e.target.closest(".lsw button");if(l){LV=l.dataset.lv;try{localStorage.setItem("lablang",LV)}catch(x){}lvDraw();return}const n=e.target.closest(".nsw button");if(n){NF=n.dataset.nf;try{localStorage.setItem("numform",NF)}catch(x){}const m=$("#main"),y=m.scrollTop,w=scrollY;route();m.scrollTop=y;scrollTo(0,w);return}const b=e.target.closest(".vsw button");if(b)setVW(b.dataset.vw)});
 // Column headings flattened as "Upper — Lower" are drawn as a multi-row header: neighbouring columns with the same
 // upper heading share one cell spanning them, as printed. Display only: the column names themselves are unchanged.
 function wcls(c,n,w){return shortLab(c,n,w)?" nw":CJK.test(String(c??""))?" w6":""}
@@ -315,10 +330,13 @@ function tcls(c){const s=String(c??"").trim();if(!s)return"";if(CJK.test(s)){con
 function mapHref(u){const L="https://froginawell.net/reference/japanese-empire/",G="https://kmlawson.github.io/japanese-empire-student-map/";let o=null;try{o=new URLSearchParams(location.search).get("map")}catch(e){}const gh=o?o==="gh":/github\.io$/.test(location.hostname);return gh?u.replace(L,G):u}
 function shortLab(c,n,w){const s=String(c??"").trim();if(!s)return false;return CJK.test(s)?s.replace(/\s/g,"").length<=n:s.split(/\s+/).length<=w}
 // English hover labels (translations _labels; set per table in tableHTML): data-en on headings, row labels, text cells
-let LAB={};const enA=x=>{const e=LAB[String(x??"").trim()];return e?` data-en="${esc(e)}"`:""};
+let LAB=()=>"";const enA=x=>{const e=LAB(x);return e?` data-en="${esc(LV==="e"?String(x).trim():e)}"`:""};
+function labSet(t,s){const d=LABD[s]&&!LABD[s].then?LABD[s]:{},a=t.lab||{},l=d.l||{},p=(d.t||{})[t.id]||{};LAB=x=>{x=String(x??"").trim();return a[x]||(x in p?p[x]:l[x])||""}}
+// a label as the switch wants it: text (for the column width) and HTML
+const lvT=x=>{const e=LV==="e"&&LAB(x);return e||x},lvW=x=>LV!=="o"&&String(LAB(x)||"").length>14?" wen":"",lvH=(x,q)=>{const e=LV!=="o"&&LAB(x);return !e?hl(kn(x),q):LV==="e"?hl(e,q):`${hl(kn(x),q)}<span class="le">${hl(e,q)}</span>`};
 function headHTML(cols,q){const L=cols.map(c=>{const x=String(c??"").split(" — ").filter(y=>y.trim());return x.length?x:[""]}),D=Math.max(1,...L.map(x=>x.length));
- const leaf=(c,j,rs)=>`<th class="sortable${wcls(L[j][L[j].length-1],6,2)}" data-col="${j}"${rs>1?` rowspan="${rs}"`:""}${enA(L[j][L[j].length-1])||` title="${esc(c)} — click to sort"`}>${hl(kn(L[j][L[j].length-1]),q)}</th>`;
- if(D===1)return `<thead><tr>${cols.map((c,j)=>`<th class="sortable${wcls(c,6,2)}" data-col="${j}"${enA(c)||' title="Click to sort"'}>${hl(kn(c),q)}</th>`).join("")}</tr></thead>`;
+ const leaf=(c,j,rs)=>`<th class="sortable${wcls(lvT(L[j][L[j].length-1]),6,2)}${lvW(L[j][L[j].length-1])}" data-col="${j}"${rs>1?` rowspan="${rs}"`:""}${enA(L[j][L[j].length-1])||` title="${esc(c)} — click to sort"`}>${lvH(L[j][L[j].length-1],q)}</th>`;
+ if(D===1)return `<thead><tr>${cols.map((c,j)=>`<th class="sortable${wcls(lvT(c),6,2)}${lvW(c)}" data-col="${j}"${enA(c)||' title="Click to sort"'}>${lvH(c,q)}</th>`).join("")}</tr></thead>`;
  let h=`<thead class="ml">`;
  for(let r=0;r<D;r++){h+="<tr>";let j=0;
   while(j<L.length){const n=L[j].length;
@@ -326,19 +344,19 @@ function headHTML(cols,q){const L=cols.map(c=>{const x=String(c??"").split(" —
    if(r>n-1){j++;continue}
    const key=L[j].slice(0,r+1).join(" — ");let k=j+1;
    while(k<L.length&&L[k].length-1>r&&L[k].slice(0,r+1).join(" — ")===key)k++;
-   h+=`<th class="grp${wcls(L[j][r],6,2)}"${k-j>1?` colspan="${k-j}"`:""}${enA(L[j][r])}>${hl(kn(L[j][r]),q)}</th>`;j=k}
+   h+=`<th class="grp${wcls(lvT(L[j][r]),6,2)}${lvW(L[j][r])}"${k-j>1?` colspan="${k-j}"`:""}${enA(L[j][r])}>${lvH(L[j][r],q)}</th>`;j=k}
   h+="</tr>"}
  return h+"</thead>"}
 // links to the scan leaves of a table (top line and foot of every table)
 const scanLinks=t=>(t.scans||[]).map(s=>s.url?`<a class="scanlink" href="${s.url}" target="_blank" rel="noopener" title="Open this page of the original scan">${esc(s.label)} ↗</a>`:esc(s.label)).join(" ");
-function tableHTML(t,q,other){LAB=t.lab||{};const dy=!other&&!!window.DayChart&&DayChart.applies(t),ch=!other&&(hasChart(t)||dy);let h=`<section class="tbl${ch?" hasch":""}" id="t-${t.id}"><h2><a href="#${t.id}">${hl(label(t),q)}</a></h2>${!other?TableTags.render(TABLE_TAG_DATA[t.id],"../../"):""}${t.en?`<p class="en"><b>${hl(t.en.t,q)}</b>: ${hl(t.en.d,q)} <span class="enn">(Note: LLM translation)</span></p>`:""}<div class="sub">${esc(t.chapter||"")} · printed page${(t.printed_pages||[]).length>1?"s":""} ${esc((t.printed_pages||[]).join(", "))}${HIDEIMG?"":(t.scans||[]).some(s=>s.url)?` · ${scanLinks(t)}`:` · ${/^p\d/.test(t.image||"")?"scan leaf":"photo"} ${esc((t.images||[t.image]).join(", "))}`}</div>`+((ch||t.map||knHas(t)||(!other&&FL[t.id]))?`<div class="vrow">${ch?vsw():""}${knHas(t)?nsw():""}${t.map?`<a class="mapbtn" href="${esc(mapHref(t.map))}" target="_blank" rel="noopener" title="Opens the Japanese Empire map in a new tab, with this table's figures by prefecture">View as Map ↗</a>`:""}${(!other&&FL[t.id]||[]).map(f=>`<a class="mapbtn" href="${esc(f[1])}" title="${esc(f[2])}">${esc(f[0])} →</a>`).join("")}</div>`:"");
+function tableHTML(t,q,other){labSet(t,other||THISBOOK);const hasL=LABS&&!!(LABD[other||THISBOOK]||{}).l;const dy=!other&&!!window.DayChart&&DayChart.applies(t),ch=!other&&(hasChart(t)||dy);let h=`<section class="tbl${ch?" hasch":""}" id="t-${t.id}"><h2><a href="#${t.id}">${hl(label(t),q)}</a></h2>${!other?TableTags.render(TABLE_TAG_DATA[t.id],"../../"):""}${t.en?`<p class="en"><b>${hl(t.en.t,q)}</b>: ${hl(t.en.d,q)} <span class="enn">(Note: LLM translation)</span></p>`:""}<div class="sub">${esc(t.chapter||"")} · printed page${(t.printed_pages||[]).length>1?"s":""} ${esc((t.printed_pages||[]).join(", "))}${HIDEIMG?"":(t.scans||[]).some(s=>s.url)?` · ${scanLinks(t)}`:` · ${/^p\d/.test(t.image||"")?"scan leaf":"photo"} ${esc((t.images||[t.image]).join(", "))}`}</div>`+((ch||t.map||knHas(t)||hasL||(!other&&FL[t.id]))?`<div class="vrow">${ch?vsw():""}${knHas(t)?nsw():""}${hasL?lsw():""}${t.map?`<a class="mapbtn" href="${esc(mapHref(t.map))}" target="_blank" rel="noopener" title="Opens the Japanese Empire map in a new tab, with this table's figures by prefecture">View as Map ↗</a>`:""}${(!other&&FL[t.id]||[]).map(f=>`<a class="mapbtn" href="${esc(f[1])}" title="${esc(f[2])}">${esc(f[0])} →</a>`).join("")}</div>`:"");
  if(!other)h+=xlTable(t);
  if(t.caption_extra)h+=CJK.test(t.caption_extra)?`<div class="sub">${hl(t.caption_extra,q)}</div>`:`<div class="sub"><i>${hl(t.caption_extra,q)}</i></div>`;
  if(t.context)h+=`<p class="ctx"><b>Context.</b> ${hl(t.context,q)}</p>`;
  if(dy)h+=`<div class="tchart tday" data-day="${esc(t.id)}"></div>`;
- (t.parts||[]).forEach((p,pi)=>{if(p.label)h+=`<div class="part"${enA(p.label)}>${hl(p.label,q)}</div>`;
+ (t.parts||[]).forEach((p,pi)=>{if(p.label)h+=`<div class="part"${enA(p.label)}>${lvH(p.label,q)}</div>`;
   h+=`<div class="tw" data-p="${pi}" tabindex="0"><table>${headHTML(p.columns,q)}<tbody>`;
-  const INF=new Set((p.inferred||[]).map(x=>x[0]+","+x[1]));p.rows.forEach((r,ri)=>{const sec=r.length>1&&r.slice(1).every(c=>c==="");h+=`<tr data-i="${ri}"${sec?(CJK.test(r[0])?' class="sec cjk"':' class="sec"'):""}>`+r.map((c,j)=>c==="[?]"?`<td class="illeg" title="Unreadable in the scan" aria-label="unreadable"></td>`:`<td class="${j&&isNum(kn(c))?"num":""}${!j?wcls(c,12,3):isNum(kn(c))?"":tcls(c)}${j&&c===""&&!sec&&!MARKED?" blank":""}${INF.has(ri+","+j)?" inf":""}"${j&&c===""&&!sec&&MARKED?' title="Blank in the original"':""}${INF.has(ri+","+j)?' title="Not legible in the scan: inferred from a printed total (only one value fits)"':""}${isNum(kn(c))?"":enA(c)}>${/^https:\/\/archive\.org\/details\/\S+$/.test(c)?`<a href="${esc(c)}" target="_blank" rel="noopener">scan ↗</a>`:hl(kn(c),q)}</td>`).join("")+"</tr>"});
+  const INF=new Set((p.inferred||[]).map(x=>x[0]+","+x[1]));p.rows.forEach((r,ri)=>{const sec=r.length>1&&r.slice(1).every(c=>c==="");h+=`<tr data-i="${ri}"${sec?(CJK.test(r[0])?' class="sec cjk"':' class="sec"'):""}>`+r.map((c,j)=>c==="[?]"?`<td class="illeg" title="Unreadable in the scan" aria-label="unreadable"></td>`:`<td class="${j&&isNum(kn(c))?"num":""}${!j?wcls(lvT(c),12,3)+lvW(c):isNum(kn(c))?"":tcls(lvT(c))+lvW(c)}${j&&c===""&&!sec&&!MARKED?" blank":""}${INF.has(ri+","+j)?" inf":""}"${j&&c===""&&!sec&&MARKED?' title="Blank in the original"':""}${INF.has(ri+","+j)?' title="Not legible in the scan: inferred from a printed total (only one value fits)"':""}${isNum(kn(c))?"":enA(c)}>${/^https:\/\/archive\.org\/details\/\S+$/.test(c)?`<a href="${esc(c)}" target="_blank" rel="noopener">scan ↗</a>`:lvH(c,q)}</td>`).join("")+"</tr>"});
   h+="</tbody></table></div>";if(ch&&!dy)h+=`<div class="tchart" data-id="${esc(t.id)}" data-p="${pi}"></div>`});
  if((t.footnotes||[]).length){const fn=t.footnotes.map(n=>hl(n,q)),hit=fn.some(x=>x.includes("<mark>"));h+=`<details class="notes"${hit?" open":""}><summary>Printed notes (${fn.length})</summary><ul>${fn.map(x=>`<li>${x}</li>`).join("")}</ul></details>`;}
  if((t.transcriber_notes||[]).length)h+=`<details class="notes"><summary${t._warn?' class="warn"':""}>Transcriber's notes (${t.transcriber_notes.length})${t._warn?" — includes unreadable or doubtful cells":""}</summary><ul>${t.transcriber_notes.map(n=>`<li class="${warnRe.test(n)?"warn":""}">${esc(n)}</li>`).join("")}</ul></details>`;
@@ -351,8 +369,8 @@ function xlChapter(ch){const L=XL.ch[ch];if(!L)return "";
  return `<div class="xl xlc">`+L.map(x=>`<div>${L.length>1?esc(x.t)+" in other editions":"This chapter in other editions"}: `+
   x.o.map(o=>o.c.map(c=>`<a href="../${o.s}/#ch=${encodeURIComponent(c)}">${esc(o.e)}${o.c.length>1?" · "+esc(c):""}</a>`).join("")).join("")+`</div>`).join("")+`</div>`}
 function xlTable(t){const x=XL.tb[t.id];if(!x||!x.o.length)return "";const g=[];x.o.forEach(o=>{const l=g.find(z=>z.s===o.s);if(l)l.n++;else g.push({...o,n:1})});
- return `<div class="xl">Similar table in other editions: `+g.map(o=>{const lab=o.e+(o.n>1?` (${o.n} parts)`:"");
-  return `<span class="xlo"><a href="../${o.s}/#${encodeURIComponent(o.id)}" title="${esc(o.t)}">${esc(lab)}</a><button class="cmpb" data-cmp="${o.s}/${esc(o.id)}" data-for="${esc(t.id)}" title="Show the ${esc(o.e)} table side by side">Compare</button></span>`}).join("")+
+ return `<div class="xl">Similar table in other editions (<span class="cmpi" role="img" aria-label="icon"></span> compares side by side): `+g.map(o=>{const lab=o.e+(o.n>1?` (${o.n} parts)`:"");
+  return `<span class="xlo"><a href="../${o.s}/#${encodeURIComponent(o.id)}" title="${esc(o.t)}">${esc(lab)}</a><button class="cmpb" data-cmp="${o.s}/${esc(o.id)}" data-for="${esc(t.id)}" title="Show the ${esc(o.e)} table side by side" aria-label="Compare with the ${esc(o.e)} table side by side"></button></span>`}).join("")+
   (x.n?`<div class="xln">${esc(x.n)}</div>`:"")+`</div>`}
 // Side-by-side comparison with a table from another edition (loaded from ../../data/<slug>.json)
 const BOOKDATA={};let cmpS=null,cmpId=null,cmpT=null,cmpE="",cmpJump=false;
@@ -364,9 +382,9 @@ async function showCmp(){if(!cmpS||mode!=="one"){closeCmp();return}
  const head=`<div class="cmphead"><select id="cmpsel" aria-label="Compare with">${opts.map(o=>`<option value="${o.s}/${esc(o.id)}"${pick&&o.s===pick.s&&o.id===pick.id?" selected":""}>${esc(o.e)} — ${esc(o.t)}${o.p?` (p. ${esc(o.p.split(", ")[0])})`:""}</option>`).join("")}${pick?"":`<option selected>—</option>`}</select><button id="cmpx">Close ✕</button></div>`;
  if(!pick){pane.innerHTML=head+`<p class="sub">${opts.length?`This table has no counterpart in the ${esc(cmpE)} edition; choose another edition above.`:"This table has no counterpart in other editions."}</p>`;return}
  cmpId=pick.id;cmpE=pick.e;pane.innerHTML=head+`<p class="sub">Loading…</p>`;
- try{const T2=await loadBook(pick.s);const t2=T2.find(z=>z.id===pick.id);if(!t2)throw 0;cmpT=t2;
+ try{const [T2]=await Promise.all([loadBook(pick.s),LABS?loadLabs(pick.s):0]);const t2=T2.find(z=>z.id===pick.id);if(!t2)throw 0;cmpT=t2;
   if(cmpS!==pick.s||cmpId!==pick.id)return;
-  pane.innerHTML=head+`<div class="chhead">${esc(pick.e)} edition · <a href="../${pick.s}/#${encodeURIComponent(pick.id)}">open in that book</a></div>`+tableHTML(t2,"",true).replace(' id="t-',' data-x="');
+  pane.innerHTML=head+`<div class="chhead">${esc(pick.e)} edition · <a href="../${pick.s}/#${encodeURIComponent(pick.id)}">open in that book</a></div>`+tableHTML(t2,"",pick.s).replace(' id="t-',' data-x="');
   pane.scrollTop=0;pane.querySelectorAll("table").forEach(initSort);if(innerWidth<=760&&cmpJump){cmpJump=false;pane.scrollIntoView({block:"start"})}}
  catch(e){pane.innerHTML=head+`<p class="sub">Could not load that table (the page must be served from a web server).</p>`}}
 $("#cmp").addEventListener("change",e=>{if(e.target.id!=="cmpsel")return;const v=e.target.value,i=v.indexOf("/");cmpS=v.slice(0,i);cmpId=v.slice(i+1);showCmp()});
@@ -467,6 +485,7 @@ function sortVal(s){s=(s||"").trim();if(s===""||/^[—–\-.…]+$/.test(s))retu
  if(/^\d+(\.\d+)?$/.test(n))return (neg?-1:1)*parseFloat(n);return s.toLowerCase()}
 function cmp(a,b){if(a===null&&b===null)return 0;if(a===null)return 1;if(b===null)return -1;
  if(typeof a==="number"&&typeof b==="number")return a-b;return String(a).localeCompare(String(b),undefined,{numeric:true})}
+if(LABS)loadLabs(THISBOOK).then(()=>{if(mode!=="home"&&LABD[THISBOOK].l)lvDraw()});
 function initSort(tbl){const ths=[...tbl.querySelectorAll("th.sortable")];
  ths.forEach(th=>th.addEventListener("click",()=>{const col=+th.dataset.col;const cur=th.getAttribute("aria-sort");
   const next=cur==="ascending"?"descending":cur==="descending"?null:"ascending";
