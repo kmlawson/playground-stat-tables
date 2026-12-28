@@ -5010,7 +5010,13 @@ td.nw,th.nw{white-space:nowrap}.ver{color:var(--muted);font-size:12px}.vrow{disp
 .chhead a{color:inherit}
 .xl{font-size:13.5px;margin:4px 0 12px;color:var(--muted);line-height:1.9}
 .xl a{color:var(--accent)}
-.xlc a{margin-right:12px;white-space:nowrap}
+.xlc{display:flex;flex-wrap:wrap;gap:6px 8px}.xld{position:relative;max-width:100%}
+.xld summary{cursor:pointer;list-style:none;border:1px solid var(--line);border-radius:5px;background:var(--panel);color:var(--ink);padding:2px 10px;line-height:1.7}
+.xld summary::-webkit-details-marker{display:none}.xld summary::after{content:"";display:inline-block;margin-left:8px;border:4px solid transparent;border-top-color:currentColor;border-bottom:0;vertical-align:middle}
+.xld summary:hover,.xld[open] summary{border-color:var(--accent)}
+.xlm{position:absolute;z-index:20;top:100%;left:0;margin-top:3px;display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));width:380px;max-width:calc(100vw - 48px);max-height:320px;overflow:auto;padding:6px;border:1px solid var(--line);border-radius:5px;background:var(--panel);box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.xlm a{padding:2px 8px;border-radius:3px;line-height:1.6;overflow-wrap:anywhere}.xlm a:hover{background:var(--hi)}
+.xl1{display:block}.xl1 div{display:flex;flex-wrap:wrap}.xlm span{padding:2px 8px;line-height:1.6;color:var(--ink)}
 .xlo{display:inline-flex;align-items:stretch;margin:2px 8px 2px 0;border:1px solid var(--line);border-radius:5px;background:var(--panel);white-space:nowrap;line-height:1.7;overflow:hidden;vertical-align:middle}
 .xlo a{padding:1px 9px;display:flex;align-items:center}
 .cmpi,.cmpb::before{content:"";display:inline-block;box-sizing:border-box;width:15px;height:11px;border:1.5px solid currentColor;border-radius:2px;background:linear-gradient(currentColor,currentColor) center/1.5px 100% no-repeat}
@@ -5249,8 +5255,10 @@ function tableHTML(t,q,other){labSet(t,other||THISBOOK);const hasL=LABS&&!!(LABD
  return h}
 // Links to the same chapter / the same recurring table in other editions of the series
 function xlChapter(ch){const L=XL.ch[ch];if(!L)return "";
- return `<div class="xl xlc">`+L.map(x=>`<div>${L.length>1?esc(x.t)+" in other editions":"This chapter in other editions"}: `+
-  x.o.map(o=>o.c.map(c=>`<a href="../${o.s}/#ch=${encodeURIComponent(c)}">${esc(o.e)}${o.c.length>1?" · "+esc(c):""}</a>`).join("")).join("")+`</div>`).join("")+`</div>`}
+ return `<div class="xl xlc">`+L.map(x=>`<details class="xld"><summary>${L.length>1?esc(x.t)+" in other editions":"This chapter in other editions"} (${x.o.length})</summary><div class="xlm${x.o.some(o=>o.c.length>1)?" xl1":""}">`+
+  x.o.map(o=>{const h=c=>`../${o.s}/#ch=${encodeURIComponent(c)}`;return o.c.length>1?`<div><span>${esc(o.e)}</span>${o.c.map(c=>`<a href="${h(c)}">${esc(c)}</a>`).join("")}</div>`:`<div><a href="${h(o.c[0])}">${esc(o.e)}</a></div>`}).join("")+`</div></details>`).join("")+`</div>`}
+document.addEventListener("click",e=>document.querySelectorAll("details.xld[open]").forEach(d=>{if(!d.contains(e.target))d.open=false}));
+document.addEventListener("keydown",e=>{if(e.key==="Escape")document.querySelectorAll("details.xld[open]").forEach(d=>{const f=d.contains(document.activeElement);d.open=false;if(f)d.querySelector("summary").focus()})});
 function xlTable(t){const x=XL.tb[t.id];if(!x||!x.o.length)return "";const g=[];x.o.forEach(o=>{const l=g.find(z=>z.s===o.s);if(l)l.n++;else g.push({...o,n:1})});
  return `<div class="xl">Similar table in other editions (<span class="cmpi" role="img" aria-label="icon"></span> compares side by side): `+g.map(o=>{const lab=o.e+(o.n>1?` (${o.n} parts)`:"");
   return `<span class="xlo"><a href="../${o.s}/#${encodeURIComponent(o.id)}" title="${esc(o.t)}">${esc(lab)}</a><button class="cmpb" data-cmp="${o.s}/${esc(o.id)}" data-for="${esc(t.id)}" title="Show the ${esc(o.e)} table side by side" aria-label="Compare with the ${esc(o.e)} table side by side"></button></span>`}).join("")+

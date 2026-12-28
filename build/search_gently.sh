@@ -38,6 +38,7 @@ for n in pagefind pagefind-titles; do
   fi
   [ -L "$SITE/$n" ] || ln -s "_search.noindex/$n" "$SITE/$n"
 done
-taskpolicy -b nice -n 19 tar -czf "$SITE/../search-index-upload.tar.gz" -C "$OUT" pagefind pagefind-titles
+# no macOS attributes in the archive: tar on the server warns about each one (LIBARCHIVE.xattr.com.apple.provenance)
+COPYFILE_DISABLE=1 taskpolicy -b nice -n 19 tar --no-xattrs --no-mac-metadata --exclude .DS_Store -czf "$SITE/../search-index-upload.tar.gz" -C "$OUT" pagefind pagefind-titles
 grep -E '^pagefind' "$LOG"
 echo "packed $(du -h "$SITE/../search-index-upload.tar.gz" | cut -f1) → $(cd "$SITE/.." && pwd)/search-index-upload.tar.gz; took $(( ($(date +%s)-start)/60 )) min"
