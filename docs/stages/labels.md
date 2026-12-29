@@ -12,6 +12,8 @@ Only the display changes: the data, downloads and CSV keep the labels as printed
   labels the translator marked as doubtful.
 - **Correct a word:** change it in `dict.json` (or add an exception), then build. `build_site.py` runs `label_make.py`, which
   writes `data/labels/<slug>.json` for the volumes whose data, dictionary or rules are newer.
+- **New translations always go into the dictionary** (user, 2026-12-29): merge them with `label_merge.py` and commit `dict.json` with
+  the book, so that later volumes reuse them.
 - **A new volume of the series:** build it once, then
   `python3 build/labels/label_collect.py japan-tokei --out <work>/missing.json`,
   `label_batches.py japan-tokei <work>/missing.json <work>/in` (1,350 labels a batch), one Sonnet agent per batch with

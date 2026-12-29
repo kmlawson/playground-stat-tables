@@ -1,4 +1,4 @@
-# Task: English for the row and column labels of a Japanese statistical yearbook series (1903–1940)
+# Task: English for the row and column labels of a Japanese statistical yearbook series (1900–1940)
 
 You translate short labels (column headings, row labels, words in table cells) from Japanese to English, from text only.
 Do not open images, do not use the internet, do not run `rm`. Write your own words; do not generate them with a script.
