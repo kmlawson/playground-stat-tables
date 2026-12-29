@@ -2233,6 +2233,15 @@ for _top, _chs in SERIES["korea-tokei"]["topics"].items():
     if "korea-tokanfu-1928" in _chs:
         _chs["korea-tokanfu-1925"] = list(_chs["korea-tokanfu-1928"])
 
+# 2026-12-29: 統計年報 1942 (昭和17) added to korea-tokei (update mode); the small two-year tables of the written summary (統計摘要 — N ...) have no counterpart in other editions and are left out
+SERIES["korea-tokei"]["books"] = SERIES["korea-tokei"]["books"] + ["korea-tokanfu-1942"]
+for _top, _chs in {"Land and climate": ["1 土地"], "Population": ["2 戶口"], "Agriculture": ["3 農業"], "Forestry": ["4 林業"], "Fisheries": ["5 水產業"],
+                   "Mining and industry": ["6 鑛業"], "Banking and commerce": ["7 商業・金融"], "Foreign trade": ["8 貿易"], "Prices and wages": ["9 賃銀"],
+                   "Public works and shipping": ["10 土木・水運"], "Communications": ["11 遞信"], "Railways": ["12 鐵道"], "Monopolies": ["13 專賣"],
+                   "Education": ["14 神社・敎育"], "Social affairs": ["15 宗敎・社會事業"], "Police": ["16 警察"], "Public health": ["17 衛生", "17 衞生"],
+                   "Justice": ["18 裁判・登記・供託"], "Prisons": ["19 監獄"], "Public finance": ["20 財政"], "Officials": ["21 官公吏・恩給", "21 官公吏"]}.items():
+    SERIES["korea-tokei"]["topics"][_top]["korea-tokanfu-1942"] = _chs
+
 SERIES["taiwan-kyoiku"] = {"name": "臺灣の教育 / 臺灣の學校教育",
   "books": ["taiwan-kyoiku-1933", "taiwan-kyoiku-1936", "taiwan-gakko-kyoiku-1941"],
   "topics": {
