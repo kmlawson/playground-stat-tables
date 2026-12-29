@@ -209,3 +209,4 @@ SE9 | done | japan-shakai-eisei 1935 added (update mode, 2026-12-10, by the book
 | KYA1–KYA4 | done | korea-tokanfu-1942 added to korea-tokei (update mode; 21 topics; 195 tables linked by script, 237 more by 4 agents, new families mostly pairs 1939–1942; not linked: the 435 small tables of the written summary 統計摘要, left out on purpose, 總括表, and 3 with no counterpart) — 2026-12-29 |
 | KZA1–KZA4 | done | korea-tokanfu-1936 and -1935 added to korea-tokei (update mode; 773 tables linked by script, 260 more by 4 agents, 8 new families) — 2026-12-29 |
 | KNA–KNC | done | korea-nenkan-1936 added to korea-nenkan (update mode; 16 topics, 3 agents); three weak new families (civil cases, criminal cases, post offices by year) dropped: different breakdowns — 2026-12-29 |
+| KW1–KW4 | done | korea-tokanfu-1933 added to korea-tokei (update mode; 366 tables linked by script, 188 table entries more by 4 agents, 1 new family) — 2026-12-29 |

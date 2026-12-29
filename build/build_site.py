@@ -894,6 +894,16 @@ BOOKS = [
      "scan": "https://dl.ndl.go.jp/pid/14472133/1/{leaf}",
      "item": "https://dl.ndl.go.jp/pid/14472133",
      "blank_marking": True},
+    {"slug": "korea-tokanfu-1933", "dir": "Chosen_Sotokufu_Tokei_1933",
+     "title": "朝鮮總督府統計年報 1933", "subtitle": "Chōsen Sōtokufu tōkei nenpō (Statistical Annual of the Government-General of Korea), 昭和八年 (Shōwa 8), published 1935",
+     "publisher": "朝鮮總督府, 京城, 1935 (昭和十年三月發行)",
+     "blurb": "The Government-General of Korea's statistical annual for 1933 (昭和8年), published in March 1935: 517 numbered tables in 25 chapters — land, weather, population, agriculture, forestry and hunting, fisheries, mining, commerce and manufacturing, prices and wages, banking, trade, railways, water transport, posts and telegraphs, public works and harbours, police, public health, courts, registration and deposits, prisons, education, religion, social work, officials and pensions, public finance, and the government monopolies. Most tables give the ten years from 1924 and a breakdown by province for 1933; fishery and manufacturing output is given item by item and province by province. Tables are given in Japanese with the old character forms as printed and Arabic numerals.",
+     "source": "LLM-transcribed from the National Diet Library scan (NDL pid 1443729).",
+     "gaps": "All 517 numbered tables are transcribed, with the summary boxes on the chapter title pages (542 tables, about 338,000 cells), and the contents; the 凡例, the prose survey (概說) before the tables and the table of weights and measures are not. Tables printed across both pages of a spread are joined into one; long tables were read in sections by different readers and joined. Each spread was read once by a Claude Sonnet agent from tight crops, with no second reading. 105 cells could not be read and are marked [?]. Printed totals were re-added; those that do not add up are kept as printed and noted, and where a digit was ambiguous only between 3 and 8 and exactly one reading made a printed total reconcile, that reading is used and noted. The corrections on the book's errata slip (正誤表) are applied and noted on each table. A literal ? printed in the book is kept as ?.",
+     "scan": "https://dl.ndl.go.jp/pid/1443729/1/{leaf}",
+     "item": "https://dl.ndl.go.jp/pid/1443729",
+     "model": "Sonnet 5.6",
+     "blank_marking": True},
     {"slug": "korea-tokanfu-1935", "dir": "Chosen_Sotokufu_Tokei_1935",
      "title": "朝鮮總督府統計年報 1935", "subtitle": "Chōsen Sōtokufu tōkei nenpō (Statistical Annual of the Government-General of Korea), 昭和十年 (Shōwa 10), published 1937",
      "publisher": "朝鮮總督府, 京城, 1937 (昭和十二年三月發行)",
@@ -1218,13 +1228,13 @@ BOOKS = [
      "model": "Sonnet 5.5",
      "blank_marking": True},
     {"slug": "korea-nenkan-1936",
-     "dir": "Chosen_Nenkan_1936",
+     "dir": "Chosen_Nenkan_1936", "dir_group": True,
      "title": "朝鮮年鑑 1936",
      "subtitle": "Chōsen nenkan (Korea Yearbook), 昭和十一年度版 (Shōwa 11 edition), published 1935",
      "publisher": "京城日報社・每日申報社, 京城, 1935 (昭和十年九月十三日發行)",
      "blurb": "Chōsen nenkan (朝鮮年鑑), 1936 (Shōwa 11) edition, compiled and published in September 1935 by the Keijō nippō and Maeil sinbo newspapers in Seoul, is a Japanese-language annual of colonial Korea. Its many short tables, mostly with figures for 1933–35, cover land and climate, population and occupations, the courts, police and border patrols, public finance and taxes, the monopolies, banks, insurance, prices and wages, foreign trade, railways, buses, shipping and air routes, the post and radio, rice and other farming, silk, livestock, mining, fisheries, forestry, manufacturing, electricity, public works, health, schools, religion, the city of Seoul, sport, and everyday reference (postage, fares, currencies). The appendix lists banks and companies with their address, head and capital, and about 4,700 office holders and members: officials of the Government-General, the provinces and counties, police chiefs, headmasters, army officers, provincial and city councillors, chambers of commerce, lawyers, doctors and photographers. Its chronologies (375 events) run from the annexation in 1910 to the summer of 1935.",
      "source": "LLM-transcribed from the National Diet Library scan (NDL pid 1708309).",
-     "gaps": "The tables, the name lists of the appendix and the chronologies are transcribed; the running text, the laws, advertisements, photographs and organisation charts are not. The type is very small and often broken. Tables of figures were read once by Claude Sonnet agents, the name lists, company lists and last fare tables by Claude Opus agents, from enlarged crops and with no second reading, after a test in which both models read the same four difficult sections. 886 of about 43,900 table cells could not be read and are marked [?], as are single characters of names; a few places are covered by the library's repair strips. Printed totals were re-added; those that do not add up are kept as printed and noted. Ditto marks under an office or place in the name lists are written out; in the list of the Korean peerage they are printed under the office for nearly every person and may often mean only that no office is given.",
+     "gaps": "The tables, the name lists of the appendix and the chronologies are transcribed; the running text, the laws, advertisements, photographs and organisation charts are not. The type is very small and often broken. Tables of figures were read once by Claude Sonnet agents, the name lists, company lists and last fare tables by Claude Opus agents, from enlarged crops and with no second reading, after a test in which both models read the same four difficult sections. 886 of about 43,900 table cells could not be read and are marked [?], as are single characters of names; a few places are covered by the library's repair strips. Printed totals were re-added; those that do not add up are kept as printed and noted. Ditto marks under an office or place in the name lists are written out; the county magistrates of each province, company offices with only one person, and army units with only one officer are put together in one list each; in the list of the Korean peerage they are printed under the office for nearly every person and may often mean only that no office is given.",
      "scan": "https://dl.ndl.go.jp/pid/1708309/1/{leaf}",
      "item": "https://dl.ndl.go.jp/pid/1708309",
      "model": "Sonnet 5.6 and Opus 5.6",
@@ -5532,13 +5542,12 @@ def dir_key(f):
     return int(m.group(1)) if m else 0
 
 
-def section_summary(names, last=False):
+def section_summary(names):
     """': A, B, C.' from appendix/chapter names, shortened to their top-level part, at most four."""
     parts = []
     for a in names:
         a = re.sub(r"^(Appendix|App\.|Chapter|Ch\.|Table)\s*[A-Z0-9]+\s*[:.—-]\s*", "", a or "").strip()
-        if not last:
-            a = re.split(r" — |: ", a)[0]
+        a = re.split(r" — |: ", a)[0]
         a = a.strip("[] .")
         if a and a not in parts:
             parts.append(a)
@@ -5644,6 +5653,11 @@ def build_directory(book):
             entries = json.load(fh)
     if not entries:
         return 0
+    if book.get("dir_group"):  # keep the entries of one section together, sections in order of first appearance
+        first = {}
+        for e in entries:
+            first.setdefault((e["a"], e["s"]), len(first))
+        entries.sort(key=lambda e: first[(e["a"], e["s"])])
     if DIR_FIELDS.get(book["slug"]):
         n = split_fields(entries, DIR_FIELDS[book["slug"]])
         print(f"  {book['slug']}: {n:,} directory entries shown as labelled fields")
@@ -5656,7 +5670,8 @@ def build_directory(book):
            .replace("__BOOK__", html.escape(book["title"])).replace("__SLUG__", book["slug"]).replace("__MODEL__", book.get("model", "Opus 5.5"))
            .replace("__PROG__", " · <i>transcription in progress</i>" if book.get("dir_in_progress") else "")
            .replace("__MD__", f' · <a href="../../{dl(book["slug"], "directory.md")}" download>Markdown</a>' if dl(book["slug"], "directory.md") else ""))
-    if book.get("dir_only"):  # no tables page: drop the link to it and give the book's description here instead
+    if book.get("dir_only"):  # no tables page: drop the links to it and give the book's description here instead
+        doc = re.sub(r'<h1><a href="\./"[^>]*>(.*?)</a>', r"<h1>\1", doc, count=1)
         doc = doc.replace('<a href="./" style="text-decoration:none;font-size:14px">← Tables</a><a href="../../" style="text-decoration:none;font-size:14px">All books</a>',
                           '<a href="../../" style="text-decoration:none;font-size:14px">← All books</a>', 1)
         about = "".join(f"<p>{html.escape(book[k])}</p>" for k in ("blurb", "gaps") if book.get(k))
@@ -5695,7 +5710,7 @@ def build_chronology(book):
         except (FileNotFoundError, json.JSONDecodeError):
             continue
         scan = scan_links(book, {"images": [c.get("image") or os.path.basename(f)[:-5].split("_")[0]]})[0]
-        head = " — ".join(x for x in (c.get("chapter"), c.get("title")) if x)
+        head = " — ".join(dict.fromkeys(x for x in (c.get("chapter"), c.get("title")) if x))
         for e in c.get("events", []):
             events.append({"a": head, "s": "", "n": e.get("date") or "", "t": e.get("text") or "",
                            "p": e.get("page") or ", ".join(c.get("printed_pages") or []), "l": scan["label"], "u": scan["url"]})
@@ -5716,7 +5731,7 @@ def build_chronology(book):
            .replace(" entries", " events").replace("Filter names, places, firms, words…", "Filter dates, names, places, words…")
            .replace("> names only<", "> dates only<").replace("These entries were", "These events were")
            .replace("__MD__", f' · <a href="../../{dl(book["slug"], "chronology.md")}" download>Markdown</a>' if dl(book["slug"], "chronology.md") else "")
-           .replace("__DESC__", html.escape(f"{len(events):,} events" + section_summary((e["a"].split(" — ")[-1] for e in events), last=True))))
+           .replace("__DESC__", f"{len(events):,} events"))
     if book["slug"].startswith("japan-"):
         doc = doc.replace('<main><div id="out">', '<main><p style="margin:0 0 14px;font-size:15px">See also <a style="color:var(--accent)" href="https://froginawell.net/reference/empire-chronicle/">Chronicles of the Japanese Empire</a>.</p><div id="out">', 1)
     with open(os.path.join(HERE, "book", book["slug"], "chronology.html"), "w", encoding="utf-8") as fh:
@@ -5769,7 +5784,7 @@ mark{background:#f3e3a0;color:inherit}
 .an-unanchored-pill{display:none!important}
 @media (max-width:640px){html body #__an_bar.an-right,html body #__an_bar.an-left{flex-direction:row;left:0;right:0;margin:0 auto;width:max-content;max-width:calc(100vw - 12px);transform:none;bottom:10px;gap:2px;padding:5px}html body #__an_bar .an-btn,html body #__an_colorbtn{width:min(36px,calc((100vw - 44px)/9.5));height:36px}html body #__an_bar .an-sep{width:1px;height:24px;margin:0 2px}html body #__an_bar #__an_colorpop{right:auto;left:50%;transform:translateX(-50%);bottom:52px;top:auto;width:max-content}body.notes-on{padding-bottom:70px}}
 </style></head><body>
-<header><a href="./" style="text-decoration:none;font-size:14px">← Tables</a><a href="../../" style="text-decoration:none;font-size:14px">All books</a><h1>__BOOK__ · Directories</h1>
+<header><a href="./" style="text-decoration:none;font-size:14px">← Tables</a><a href="../../" style="text-decoration:none;font-size:14px">All books</a><h1><a href="./" style="color:inherit" title="To this volume's home page">__BOOK__</a> · Directories</h1>
 <span class="meta">__DESC____PROG__ · LLM-transcribed · <a href="../../data/__SLUG__-directory.json">JSON</a>__MD__</span>
 <button id="annot" class="anbtn" aria-pressed="false" title="Private notes: highlight and comment on entries. Saved only in this browser.">Notes</button><button id="toggle" title="Toggle light/dark">◐</button></header>
 <div class="bar"><div>
