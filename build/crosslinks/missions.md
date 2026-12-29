@@ -210,3 +210,4 @@ SE9 | done | japan-shakai-eisei 1935 added (update mode, 2026-12-10, by the book
 | KZA1–KZA4 | done | korea-tokanfu-1936 and -1935 added to korea-tokei (update mode; 773 tables linked by script, 260 more by 4 agents, 8 new families) — 2026-12-29 |
 | KNA–KNC | done | korea-nenkan-1936 added to korea-nenkan (update mode; 16 topics, 3 agents); three weak new families (civil cases, criminal cases, post offices by year) dropped: different breakdowns — 2026-12-29 |
 | KW1–KW4 | done | korea-tokanfu-1933 added to korea-tokei (update mode; 366 tables linked by script, 188 table entries more by 4 agents, 1 new family) — 2026-12-29 |
+| KX1–KX4 | done | korea-tokanfu-1931 added to korea-tokei (update mode; 444 tables linked by script, 92 table entries more by 4 agents, 5 new families; post office simple life insurance 1930/1931 stands apart from the Communications family of 1933 and later, because the older volumes print it under commerce) — 2026-12-29 |
